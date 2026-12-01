@@ -1,5 +1,940 @@
 {
-  "generated_at": "2026-11-29T19:41:05.003710",
-  "papers": [],
-  "articles": []
+  "generated_at": "2026-12-01T00:34:45.614705",
+  "papers": [
+    {
+      "title": "Ecocriticism in poetry and its role in raising eco-consciousness: a review of themes, research gaps and challenges",
+      "url": "https://www.semanticscholar.org/paper/1e270bc1ea6467035c28bc27954cb1bbb76c0c00",
+      "item_type": "paper",
+      "source_type": "semantic_scholar",
+      "date_published": "2025-03-12T00:00:00",
+      "date_fetched": "2026-12-01T00:33:58.434956",
+      "doi": "10.1007/s40622-025-00430-6",
+      "authors": [
+        {
+          "name": "Anjali Sahoo",
+          "author_id": "2349842721",
+          "affiliation": null
+        }
+      ],
+      "abstract": null,
+      "journal": "Decision",
+      "year": 2025,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": [
+        "consciousness research"
+      ]
+    },
+    {
+      "title": "Assessing the Efficacy of Security Awareness Training in Mitigating Phishing Attacks: A Review",
+      "url": "https://www.semanticscholar.org/paper/1b6828d72d4287747ef359775f4614f1fa45ae01",
+      "item_type": "paper",
+      "source_type": "semantic_scholar",
+      "date_published": "2025-06-10T00:00:00",
+      "date_fetched": "2026-12-01T00:33:59.489990",
+      "doi": "10.30534/ijatcse/2025/081432025",
+      "authors": [],
+      "abstract": "Phishing remains one of the most common and advanced forms of cybercrime with serious consequences for individuals, organizations, and national infrastructures. This article offers a comprehensive literature review of recent research (2021\u20132024) into phishing attack vectors and the impact of security awareness training (SAT) in mitigating such threats. Grounded in empirical studies, simulation-based experiments, personality-based vulnerability analysis, and AI-driven detection models, the research synthesizes evidence from 30+ peer-reviewed articles to assess the effectiveness, limitations, and best practices of awareness interventions. Key findings indicate that simulation-based SAT significantly reduces user susceptibility, particularly when training is adaptive, behavior-aware, and reinforced over time. Studies confirm that demographic variables such as age and gender, as well as personality traits like neuroticism and agreeableness, influence phishing vulnerability and training success. The most prominent topics analyzed include the lifecycle and anatomy of phishing attacks, psychological and behavioral drivers of risk, demographic influences, and the integration of technical and policy-based countermeasures. The research highlights gaps in training design, fatigue-related limitations, and the need for context-sensitive delivery. It concludes by proposing a multi-dimensional solution involving personalized simulation, leadership-driven security culture, and integration with emerging technologies. This paper offers practical insights for cybersecurity practitioners, educators, and policy-makers working to reinforce the human firewall.",
+      "journal": "International Journal of Advanced Trends in Computer Science and Engineering",
+      "year": 2025,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": [
+        "awareness training"
+      ]
+    },
+    {
+      "title": "Generative AI for Cybersecurity Awareness Training",
+      "url": "https://www.semanticscholar.org/paper/6d476aff346cfc2fc7904989905e735a651dc8bb",
+      "item_type": "paper",
+      "source_type": "semantic_scholar",
+      "date_published": "2025-10-14T00:00:00",
+      "date_fetched": "2026-12-01T00:33:59.490012",
+      "doi": "10.1109/IECON58223.2025.11221870",
+      "authors": [
+        {
+          "name": "A. Ahmed",
+          "author_id": "2309665240",
+          "affiliation": null
+        },
+        {
+          "name": "M. Mejri",
+          "author_id": "144753702",
+          "affiliation": null
+        }
+      ],
+      "abstract": "Human errors remain one of the leading causes of cybersecurity breaches during the rapid growth of cyber-attack techniques recently, underscoring the need for adaptive and personalized training programs. Traditional Cybersecurity Awareness Training (CSAT) programs often rely on static content, lack of personalization, and struggle remain in the face of evolving threats. This study presents an AI driven CSAT framework that integrates Generative Artificial Intelligence (GAI), Online Machine Learning, and adaptive data processing to deliver personalized, scalable, and real-time training contents. The proposed model utilizes GAI to dynamically generate interactive training contents tailored to individual user profiles based on job roles, behavioural risk indicators, impact assessment scores, and the pre-assessment outcomes. An online Na\u00efve Bayes algorithm enables continuous risk profiling and content adaptation according to user performance, while windowing technique and integrated search engine ensure up-to-date and contextually relevant training materials. The proposed system aligns with Bloom\u2019s Taxonomy and MITRE ATT&CK framework to ensure cognitive depth and real-world attack vector relevance. The research demonstrates that the integration of GAI with adaptive learning technologies significantly improves knowledge retention, enhance user engagement, and delivers cost-effective training solution. Further this study highlights the potential of GAI in revolutionizing cybersecurity training, ensuring resilience against evolving cyber-threats.",
+      "journal": "Annual Conference of the IEEE Industrial Electronics Society",
+      "year": 2025,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": [
+        "awareness training"
+      ]
+    },
+    {
+      "title": "Mitigating Social Engineering Attacks Through Cost-Effective Security Awareness Training Policy",
+      "url": "https://www.semanticscholar.org/paper/dbf581af76e68a9e346d31bf72b24284ea557393",
+      "item_type": "paper",
+      "source_type": "semantic_scholar",
+      "date_published": "2025-07-01T00:00:00",
+      "date_fetched": "2026-12-01T00:33:59.490031",
+      "doi": "10.1109/TNSE.2025.3556927",
+      "authors": [
+        {
+          "name": "Yang Qin",
+          "author_id": "2277689028",
+          "affiliation": null
+        },
+        {
+          "name": "Xiao-Fan Yang",
+          "author_id": "2197159013",
+          "affiliation": null
+        },
+        {
+          "name": "Lu-Xing Yang",
+          "author_id": "2266358605",
+          "affiliation": null
+        },
+        {
+          "name": "Kaifan Huang",
+          "author_id": "150172868",
+          "affiliation": null
+        }
+      ],
+      "abstract": "Human beings are often considered the weakest link in cybersecurity. Social engineering attacks exploit this vulnerability, posing significant threats to the digital assets of organizations. A highly effective strategy to protect users from falling into traps set by attackers is to implement comprehensive security awareness training focused on social engineering. In this context, the organization needs to find a cost-effective policy of allocating the security awareness training cost. We refer to the problem of finding such a policy as the security awareness training (SAT) problem. This paper addresses the SAT problem. First, an opinion dynamics-based security awareness evolution model is introduced. On this basis, the SAT problem is reduced to an optimal control model (the SAT model). Second, by deriving the optimality system for the SAT problem, an algorithm of solving the SAT model is proposed. Next, the feasibility of the proposed algorithm is validated through numerical experiments. Additionally, further exploration of the SAT algorithm are conducted. Finally, for greater versatility, the problem is formulated as a discrete-time problem (the discrete SAT problem), and the discrete SAT algorithm is proposed to solve it. This work takes the first step toward the prevention of social engineering attack through optimal control approach.",
+      "journal": "IEEE Transactions on Network Science and Engineering",
+      "year": 2025,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": [
+        "awareness training"
+      ]
+    },
+    {
+      "title": "An Adaptive Phishing Awareness Training Environment Based on LLMs and Interactive Learning",
+      "url": "https://www.semanticscholar.org/paper/c948272240fd7a793554cf5f863994f241f9a6c2",
+      "item_type": "paper",
+      "source_type": "semantic_scholar",
+      "date_published": "2025-08-24T00:00:00",
+      "date_fetched": "2026-12-01T00:33:59.490039",
+      "doi": "10.1109/RTSI64020.2025.11212360",
+      "authors": [
+        {
+          "name": "Kapischan Sriganthan",
+          "author_id": "2389331543",
+          "affiliation": null
+        },
+        {
+          "name": "Felix H\u00e4rer",
+          "author_id": "29434170",
+          "affiliation": null
+        }
+      ],
+      "abstract": "Phishing remains a major cybersecurity threat, exploiting human vulnerabilities through deceptive tactics. Traditional awareness training often involves simulated phishing campaigns via e-mail and similar channels, in addition to training materials for employees to complete. Prior work indicates limitations in effectiveness, highlighting the lack of interactivity and contextual factors. This paper explores an interactive, user-adaptive, LLM-based approach to phishing awareness training, combining simulated phishing campaigns with adaptive feedback mechanisms from interactive learning. A training environment was developed as a research prototype, supporting experiments on adaptive training methods, including modes of interaction, target customization, feedback, and adaptivity to user environments. The prototype demonstrates the potential of realizing these aspects with LLMs according to interactive learning principles, such as targeted user engagement and instantaneous feedback. It is intended to serve as a basis for studies on effectiveness, efficiency, and adaptive methods in corporate settings, education, or phishing prevention initiatives.",
+      "journal": "International Forum on Research and Technologies for Society and Industry Leveraging a better tomorrow",
+      "year": 2025,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": [
+        "awareness training"
+      ]
+    },
+    {
+      "title": "Professionals Need Information Too: Exploratory Data From the Family Employment Awareness Training (FEAT) in Kansas",
+      "url": "https://www.semanticscholar.org/paper/6df321f051f951d0bf8450125c17f196d4056c12",
+      "item_type": "paper",
+      "source_type": "semantic_scholar",
+      "date_published": "2025-05-21T00:00:00",
+      "date_fetched": "2026-12-01T00:33:59.490048",
+      "doi": "10.1352/2326-6988-13.2.87",
+      "authors": [
+        {
+          "name": "J. Gross",
+          "author_id": "51351957",
+          "affiliation": null
+        },
+        {
+          "name": "Grace L. Francis",
+          "author_id": "2360924040",
+          "affiliation": null
+        },
+        {
+          "name": "Jeong Hoon Choi",
+          "author_id": "2112183680",
+          "affiliation": null
+        },
+        {
+          "name": "Jared L. Stanley",
+          "author_id": "2154040772",
+          "affiliation": null
+        },
+        {
+          "name": "Ellie Bowen",
+          "author_id": "2542657011",
+          "affiliation": null
+        }
+      ],
+      "abstract": "\n For this exploratory study, we investigated the perceptions of professionals who attended Family Employment Awareness Training (FEAT), a family-focused program about competitive employment for people with disabilities. We used a pre-/post-survey design with matched respondents. We used repeated measures ANOVA, descriptive statistics, and basic interpretive qualitative analysis to analyze data. Results indicated that participants significantly improved their general expectations for the job prospects and abilities of people with disabilities and, while not statistically significant, increased their knowledge of employment resources. Participants became more confident that they could use their knowledge to address barriers to employment. They reported on accessing employment resources, professional barriers they experienced, and their perceptions of FEAT. Results indicated that attending FEAT can positively influence expectations for and knowledge of competitive employment. Results also indicated that professionals found attending FEAT worthwhile and that it improved professional confidence in addressing barriers.",
+      "journal": "Inclusion",
+      "year": 2025,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": [
+        "awareness training"
+      ]
+    },
+    {
+      "title": "The Impact of Phonological Awareness Training on Reading Ability in Lower Primary Students",
+      "url": "https://www.semanticscholar.org/paper/d18545cdee7fd34732ac2523a2df54a3c283c9d0",
+      "item_type": "paper",
+      "source_type": "semantic_scholar",
+      "date_published": "2025-12-04T00:00:00",
+      "date_fetched": "2026-12-01T00:33:59.490056",
+      "doi": "10.54254/2753-7064/2025.ht30274",
+      "authors": [
+        {
+          "name": "Yao-Qing Jiang",
+          "author_id": "2441866679",
+          "affiliation": null
+        }
+      ],
+      "abstract": "Phonological awareness, also referred to as phonemic awareness, means that children are able to identify and manipulate the sound structure of words, which is the most reliable factor predicting the effectiveness of young childrens early reading learning. Because it is important to teach literacy, Chinese character recognition, and form consciousness during the primary school lower grades, the article summarizes the impact of phonological awareness teaching on students reading, and attempts to discover this through a literature overview and a comprehensive case study. According to the literature review part, the relationship between phonological awareness and acquisition of reading ability has been confirmed to be close; among them, training phoneme skills like separation and synthesis is especially helpful for the decoding ability and reading smoothness of students. It can be seen through the cases that students had experienced remarkable improvements after the intervention of phonological awareness training in decoding skills or reading fluency. This paper argues that the earliest stage of teaching children to read and write is Phonological awareness. The author proposes suggestions based on this article that teachers may give systematic phonological awareness training and teaching activities for students in normal lessons to help children learn to read better. This research can be extended to subject field in future investigations of phonological awareness interventions on the reading abilities of children.",
+      "journal": "Communications in Humanities Research",
+      "year": 2025,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": [
+        "awareness training"
+      ]
+    },
+    {
+      "title": "Minding Well-Being: Validation of the Mindfulness-Based Strategic Awareness Training (MBSAT) for Non-Clinical Populations",
+      "url": "https://www.semanticscholar.org/paper/6b313dc829af943e51e86c35c907b55752bda9f0",
+      "item_type": "paper",
+      "source_type": "semantic_scholar",
+      "date_published": "2025-05-20T00:00:00",
+      "date_fetched": "2026-12-01T00:33:59.490066",
+      "doi": "10.1007/s12671-025-02581-0",
+      "authors": [
+        {
+          "name": "Eva K. Peters",
+          "author_id": "2131296504",
+          "affiliation": null
+        },
+        {
+          "name": "S. Sim",
+          "author_id": "2362814750",
+          "affiliation": null
+        },
+        {
+          "name": "J. Reb",
+          "author_id": "3761344",
+          "affiliation": null
+        },
+        {
+          "name": "Juan Humberto Young",
+          "author_id": "2363498675",
+          "affiliation": null
+        },
+        {
+          "name": "Monika Elser Young",
+          "author_id": "2363304465",
+          "affiliation": null
+        }
+      ],
+      "abstract": "This research assessed the effects of the Mindfulness-Based Strategic Awareness Training (MBSAT). MBSAT follows the 8-session structure of established mindfulness courses such as Mindfulness-Based Stress Reduction (MBSR) and Mindfulness-Based Cognitive Therapy (MBCT). However, it is a personal and professional development training for non-clinical contexts geared toward healthy individuals with the aim of improving their broadly defined well-being. We conducted an experimental intervention study with a waitlist control group with working adults in Switzerland. Most of the 43 participants were randomly assigned to participate either in the MBSAT (n\u2009=\u200923) or a waitlist (n\u2009=\u200920) for subsequent participation in the MBSAT after completion of the data collection. Compared to the control condition, the MBSAT training group participants scored lower on measures of negative well-being, such as stress, alexithymia, and worry, and higher on measures of positive well-being, such as sleep quality, non-attachment, psychological need satisfaction, flourishing, and work engagement after the intervention. Mediation analyses found that greater interoception in the training condition mediated these various well-being outcomes. The study provides quantitative evidence to validate MBSAT as an effective intervention for increasing well-being in a non-clinical setting with active working adult participants. The research highlights the role of interoception as a potential mediator of the benefits of mindfulness-based interventions. This study was not preregistered.",
+      "journal": "Mindfulness",
+      "year": 2025,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": [
+        "awareness training"
+      ]
+    },
+    {
+      "title": "Breaking the ice: How awareness training affects the treatment of domestic violence patients by health care professionals",
+      "url": "https://www.semanticscholar.org/paper/1b2ed6e0f38c17fa02b625a26e9d962c66003fe3",
+      "item_type": "paper",
+      "source_type": "semantic_scholar",
+      "date_published": "2025-04-01T00:00:00",
+      "date_fetched": "2026-12-01T00:33:59.490074",
+      "doi": "10.1097/HMR.0000000000000431",
+      "authors": [
+        {
+          "name": "T. Beck",
+          "author_id": "32835407",
+          "affiliation": null
+        },
+        {
+          "name": "C. F\u00f6rster",
+          "author_id": "2484525426",
+          "affiliation": null
+        },
+        {
+          "name": "Stefanie K\u00f6nig",
+          "author_id": "49359277",
+          "affiliation": null
+        },
+        {
+          "name": "M. Pavlic",
+          "author_id": "32835655",
+          "affiliation": null
+        }
+      ],
+      "abstract": "Background Domestic violence (DV) is a neglected topic in health care, resulting in delays in the identification of DV victims and suboptimal care. Purpose The attitudes of health care professionals (HCPs) toward stigmas associated with victims of DV can affect the care offered to the latter. The HCPs' attitude toward victims of DV is therefore an important but neglected topic in health care research. Therefore, the purpose of this study was to determine whether awareness training changes HCPs' attitudes toward victims of DV, especially with regard to their stigmatization. Methodology Problem-centered interviews were conducted with 12 health professionals (six women and six men, six with and six without previous awareness training) concerning their attitudes and approaches to DV and those affected by it. Results Our data analysis indicates a significant difference in HPC attitudes toward potential DV victims depending on whether or not HCPs have undergone awareness training. Conclusion Awareness training does not only improve theoretical knowledge about DV; it also changes staff attitudes toward DV victims, especially with regard to their stigmatization. Practice Implications Our study shows that awareness training changes the HCPs' attitudes toward victims of DV. This change in attitude might reduce pressure on both the HCP and the victim, which in turn might help the victim to accept the care offered. Therefore, awareness training can help to reduce barriers to helping victims of DV.",
+      "journal": "Health Care Management Review",
+      "year": 2025,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": [
+        "awareness training"
+      ]
+    },
+    {
+      "title": "Community Health Worker Diabetes Prevention Awareness Training in an Immersive Virtual World Environment: Mixed Methods Pilot Study",
+      "url": "https://www.semanticscholar.org/paper/a88648965d0cceda2aea30092b128a4fcd03763d",
+      "item_type": "paper",
+      "source_type": "semantic_scholar",
+      "date_published": "2025-06-10T00:00:00",
+      "date_fetched": "2026-12-01T00:33:59.490109",
+      "doi": "10.2196/64051",
+      "authors": [
+        {
+          "name": "L. Ruggiero",
+          "author_id": "145039952",
+          "affiliation": null
+        },
+        {
+          "name": "Lauretta Quinn",
+          "author_id": "2366200086",
+          "affiliation": null
+        },
+        {
+          "name": "A. Castillo",
+          "author_id": "40626024",
+          "affiliation": null
+        },
+        {
+          "name": "Colleen Monahan",
+          "author_id": "4682532",
+          "affiliation": null
+        },
+        {
+          "name": "Leticia Boughton Price",
+          "author_id": "2483983258",
+          "affiliation": null
+        },
+        {
+          "name": "Wandy Hernandez",
+          "author_id": "35259645",
+          "affiliation": null
+        }
+      ],
+      "abstract": "Abstract Background The burden of diabetes and obesity are greater for some racial-ethnic minority groups in the United States, including non-Hispanic blacks, underscoring the importance of raising community awareness of diabetes prevention. Community health workers (CHWs) play a critical role in extending our reach into communities to raise awareness of diabetes prevention. Systematic training and support are central to their work. Remote approaches have been helpful in delivering training to overcome common participation barriers. One remote approach, immersive 3D virtual worlds (VW) offer a unique approach to providing remote training incorporating engaging interactive contextual learning opportunities. Objective This study aimed to implement and evaluate an internet-based 3D VW model to remotely deliver an adapted CHW training program on diabetes prevention awareness for racial-ethnic minority communities. Methods A sequential mixed methods design, including a pre-post pilot and explanatory phase, examined the feasibility, acceptability, and impact of the VW training. Female CHWs who self-identified as African American or Black or African Ancestry, between 21\u201065 years of age, fluent in English, and with risk factors for diabetes were recruited. CHW input was gathered to adapt a Centers for Disease Control and Prevention\u2019s CHW diabetes prevention awareness training and the VW environment for this study. The final adapted training was standardized for delivery over 10 weeks. Quantitative and qualitative data were collected to examine acceptability, feasibility, and impact of the training model. Primary quantitative pre-post outcomes included training content knowledge and confidence; and secondary behavioral outcomes included motivation for lifestyle change and eating habits. Focus group feedback was collected on acceptability and feasibility during the explanatory phase. Quantitative descriptive and qualitative thematic analysis approaches were used to examine the acceptability, feasibility, and impact of the VW training model. Results A total of 26 CHWs initiated the study and 22 completed the postassessment. The majority of participants reported that their expectations were met across all sessions and content topics. Participants generally reported satisfaction with the information provided (20/22, 91% rated very good-excellent) and high levels of interactivity in the training (17/22, 77% rated very good-excellent). Results of the posttraining acceptability and feasibility quantitative survey and qualitative feedback were generally positive. Mean pre-post values improved across all quantitative outcomes for the VW training group (eg, 92% [11/12] improved in knowledge; 62% [8/13]\u201077% [10/13] improved across eating habits measures). Explanatory focus group findings were generally positive, highlighting satisfaction with the overall training, its interactivity, and content. The main constructive feedback was related to providing more training and support in using the avatar. Conclusions Findings on the acceptability, feasibility, and preliminary impact of the VW training model are promising and support continued use, development, and research on this approach.",
+      "journal": "JMIR Formative Research",
+      "year": 2025,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": [
+        "awareness training"
+      ]
+    },
+    {
+      "title": "Addressing Disparities in Psychological First Aid Awareness, Training, and Practice Among First Repsonders in Nigeria",
+      "url": "https://www.semanticscholar.org/paper/7348412c8e1b5af6c9e996a3b01e4ce3a44b2bda",
+      "item_type": "paper",
+      "source_type": "semantic_scholar",
+      "date_published": "2025-06-26T00:00:00",
+      "date_fetched": "2026-12-01T00:33:59.490131",
+      "doi": "10.1017/dmp.2025.10101",
+      "authors": [
+        {
+          "name": "O. Adewunmi",
+          "author_id": "2354079845",
+          "affiliation": null
+        },
+        {
+          "name": "T. Fujiwara",
+          "author_id": "2305478",
+          "affiliation": null
+        },
+        {
+          "name": "N. Nawa",
+          "author_id": "51103288",
+          "affiliation": null
+        },
+        {
+          "name": "Yu Par Khin",
+          "author_id": "2106390982",
+          "affiliation": null
+        },
+        {
+          "name": "M. C. Adewunmi",
+          "author_id": "2485490777",
+          "affiliation": null
+        },
+        {
+          "name": "Eyitayo Lawal",
+          "author_id": "2354080063",
+          "affiliation": null
+        }
+      ],
+      "abstract": "Abstract Objectives This study examined if and how first responders in Nigeria provide Psychological First Aid to emergency victims. Key objectives include assessing first responders\u2019 awareness of Psychological First Aid, determining their level of PFA training and level of PFA utilization with emergency treatment. Methods A descriptive cross-sectional survey that adopted a mixed-method approach was utilized. This study was carried out among first responders living in Lagos State, Nigeria. The quantitative aspect of the study consisted of 386 respondents. In contrast, for the qualitative study, 17 participants were selected using snowball sampling across various strata of first responders based on their diverse roles and experience in emergency response. Results Findings from this study deduced that 59.6% of respondents were aware of, 27.2% were trained, and 38.3% practiced PFA. However, findings noted a significant difference in awareness based on education, as persons with tertiary education were 4.21 times more likely to be aware than those without (OR = 1.73-10.23). Qualitative findings revealed that respondents lacked access to opportunities to practice PFA due to the absence of protocols in their learning and practice environments. Conclusions This study highlights varying levels of awareness and training in Psychological First Aid (PFA) among respondents, indicating both opportunities and challenges in preparedness for emergency response. Strategies that promote PFA awareness among older age groups should be developed, and entry-level first responders should also receive PFA training.",
+      "journal": "Disaster Medicine and Public Health Preparedness",
+      "year": 2025,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": [
+        "awareness training"
+      ]
+    },
+    {
+      "title": "The Development of the CAIRDE General Awareness Training",
+      "url": "https://www.semanticscholar.org/paper/bb4c083ba5e68ec750867b2e12400bd946a8c7ac",
+      "item_type": "paper",
+      "source_type": "semantic_scholar",
+      "date_published": "2025-08-01T00:00:00",
+      "date_fetched": "2026-12-01T00:33:59.490140",
+      "doi": "10.3390/ijerph22081306",
+      "authors": [
+        {
+          "name": "J. Sweeney",
+          "author_id": "2295492123",
+          "affiliation": null
+        },
+        {
+          "name": "N. Richardson",
+          "author_id": "48723510",
+          "affiliation": null
+        },
+        {
+          "name": "P. Carroll",
+          "author_id": "2238550773",
+          "affiliation": null
+        },
+        {
+          "name": "P. J. White",
+          "author_id": "2324147747",
+          "affiliation": null
+        },
+        {
+          "name": "Emilie Roche",
+          "author_id": "2295488427",
+          "affiliation": null
+        },
+        {
+          "name": "S. O'Donnell",
+          "author_id": "1411207909",
+          "affiliation": null
+        }
+      ],
+      "abstract": "Suicide is a leading cause of death among construction workers, particularly younger and lower-skilled employees. Barriers such as stigma, low mental health literacy, and traditional masculine norms hinder help-seeking in this male-dominated sector. Few mental health interventions are tailored to this context. This study developed a co-designed, theory-informed training to improve mental health literacy, reduce stigma, and increase help-seeking among construction workers in Ireland. Using the Medical Research Council\u2019s framework, the training was developed with the Theory of Planned Behavior (TPB), Behavior Change Techniques, and extensive stakeholder co-design. Two systematic reviews, a broad literature review, and focus groups with industry managers informed the content and structure. The training will be pilot-tested using validated measures: the Literacy of Suicide Scale (LOSS), the Stigma of Suicide Scale (SOSS), and the General Help-Seeking Questionnaire (GHSQ), the results of which will be the subject of a separate study. CAIRDE is a promising, evidence-based training that addresses key mental health barriers in Irish construction. Embedding the TPB within a co-design methodology has resulted in the development of a training program that is underpinned by theoretical fidelity and cultural relevance and provides a framework for other male-dominated industries to draw upon. Future work should address remaining challenges related to stigma and help-seeking, and explore broader implementation through integration into mandatory safety training.",
+      "journal": "International Journal of Environmental Research and Public Health",
+      "year": 2025,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": [
+        "awareness training"
+      ]
+    },
+    {
+      "title": "Mindfulness-based eating awareness training (MB-EAT) decreases emotional eating behavior among Hong Kong university students: a randomized controlled trial",
+      "url": "https://www.semanticscholar.org/paper/d66f1c671e54fbc5936020db29924f08eff92199",
+      "item_type": "paper",
+      "source_type": "semantic_scholar",
+      "date_published": "2026-05-24T00:00:00",
+      "date_fetched": "2026-12-01T00:33:59.490183",
+      "doi": "10.1007/s10865-026-00673-3",
+      "authors": [
+        {
+          "name": "D. S\u00e1nchez-Vida\u00f1a",
+          "author_id": "1403424921",
+          "affiliation": null
+        },
+        {
+          "name": "D. Ahorsu",
+          "author_id": "51465134",
+          "affiliation": null
+        },
+        {
+          "name": "Lynette McCormack",
+          "author_id": "2438666851",
+          "affiliation": null
+        },
+        {
+          "name": "R. Zeng",
+          "author_id": "2340225670",
+          "affiliation": null
+        },
+        {
+          "name": "Tiev Miller",
+          "author_id": "2369009809",
+          "affiliation": null
+        },
+        {
+          "name": "Nestor Vi\u00f1as-Guasch",
+          "author_id": "1403620259",
+          "affiliation": null
+        },
+        {
+          "name": "Ngai-Man Jackie Chan",
+          "author_id": "2392486750",
+          "affiliation": null
+        },
+        {
+          "name": "K. Lo",
+          "author_id": "2136336194",
+          "affiliation": null
+        },
+        {
+          "name": "P. Cruz-Gonzalez",
+          "author_id": "49220302",
+          "affiliation": null
+        },
+        {
+          "name": "Benson W M Lau",
+          "author_id": "2313560202",
+          "affiliation": null
+        },
+        {
+          "name": "Way K. W. Lau",
+          "author_id": "2318775095",
+          "affiliation": null
+        }
+      ],
+      "abstract": "University students in Hong Kong facing academic stress are prone to engage in emotional eating, that has detrimental physical and psychological effects. Addressing emotional eating through interventions like Mindfulness-Based Eating Awareness Training (MB-EAT), which effectively treats clinical eating disorders, is crucial, yet its effectiveness among students remains underexplored. A parallel group randomized controlled trial with 46 students (42 female, 4 male) evaluated the effect of a 10-week MB-EAT intervention, delivered through Zoom, on emotional eating (primary outcome), measured by the Salzburg Emotional Eating Scale at pre-, mid-, and post-intervention, with secondary measures of mood and mindfulness evaluated pre- and post-intervention. Students in the MB-EAT group showed greater reductions in emotional eating and improvements in depression and mindful eating. MB-EAT may offer greater long-term benefits for students with emotional eating by reducing negative psychosocial effects, helping students better cope with stress through emotion regulation and mindful eating skills.",
+      "journal": "Journal of behavioral medicine",
+      "year": 2026,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": [
+        "awareness training"
+      ]
+    },
+    {
+      "title": "Association between trait mindfulness and postpartum depressive symptoms in Chinese women: a generalized additive model and computer-simulated network analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43109140/",
+      "item_type": "paper",
+      "source_type": "pubmed",
+      "date_published": "2026-12-01T00:00:00",
+      "date_fetched": "2026-12-01T00:34:33.895557",
+      "doi": "10.1080/07853890.2026.2766020",
+      "authors": [
+        {
+          "name": "Xiaoxiao Mei",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Ranran Mei",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Ying Xiong",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Hongman Li",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Shuhan Li",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Furong Chen",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Yuling Liu",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Limei Kang",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Zengjie Ye",
+          "author_id": null,
+          "affiliation": null
+        }
+      ],
+      "abstract": "BACKGROUND: Trait mindfulness has emerged as a potential protective factor against postpartum depressive symptoms. However, the complexities underlying this relationship are not well understood, particularly regarding non-linear effects and symptom interactions. This study aims to explore the potential non-linear effects and identify distinct core and bridge symptoms of depression across different groups, as well as to target specific symptoms for intervention. METHODS: A total of 598 Chinese postpartum women were assessed using the Mindful Attention Awareness Scale and Edinburgh Postnatal Depression Scale to evaluate trait mindfulness and postpartum depressive symptoms, respectively. Data analysis was conducted using a generalized additive model and computer-simulated network analysis. RESULTS: Trait mindfulness was non-linearly and inversely associated with postpartum depressive symptoms, with a sample-derived MAAS inflection point of approximately 72. Binary and ordinal networks showed similar overall edge-weight patterns (Pearson  CONCLUSION: Trait mindfulness showed a non-linear association with postpartum depressive symptoms. Overall network patterns were broadly consistent across binary and ordinal coding, but several symptom rankings and simulated targets were unstable. These exploratory findings require longitudinal and prospective validation.",
+      "journal": "Annals of medicine",
+      "year": 2026,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": []
+    },
+    {
+      "title": "[Low-intensity psychological interventions aimed at reducing anxiety in patients with breast cancer].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43107555/",
+      "item_type": "paper",
+      "source_type": "pubmed",
+      "date_published": "2026-11-29T00:00:00",
+      "date_fetched": "2026-12-01T00:34:33.895626",
+      "doi": "10.1556/650.2026.33705",
+      "authors": [
+        {
+          "name": "Rebeka Szab\u00f3",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Tam\u00e1s Szekeres",
+          "author_id": null,
+          "affiliation": null
+        }
+      ],
+      "abstract": "Breast cancer is one of the most prevalent malignant diseases worldwide, imposing a substantial psychological burden on affected patients. The prevalence of anxiety and depression is high within this population, and these symptoms are associated with impaired quality of life and various aspects of the treatment process. This narrative literature review examines the role of low-intensity psychological and digital interventions in reducing anxiety among patients with breast cancer. The review encompasses relaxation- and creative-based approaches, mindfulness- and cognitive behavioral therapy-based interventions, as well as technology-assisted solutions, including mobile applications and virtual reality tools. The findings suggest that low-intensity interventions may serve as effective adjunctive strategies for reducing psychological distress, particularly within stepped-care models. However, the current evidence base for digital and artificial intelligence-based interventions remains limited; therefore, further methodologically rigorous studies are required to evaluate their long-term effectiveness. The results highlight the importance of integrating psychosocial interventions into oncology care to improve patients' quality of life. Orv Hetil. 2026; 167(48): 1927-1933.",
+      "journal": "Orvosi hetilap",
+      "year": 2026,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": []
+    },
+    {
+      "title": "Probing the Effect of Mindfulness Training on Glutamate/GABA Ratio and Its Association with Dopamine Availability: A Preliminary Single-arm Pilot Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42947597/",
+      "item_type": "paper",
+      "source_type": "pubmed",
+      "date_published": "2026-11-30T00:00:00",
+      "date_fetched": "2026-12-01T00:34:44.679026",
+      "doi": "10.9758/cpn.26.1420",
+      "authors": [
+        {
+          "name": "Shih-Hsien Lin",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Muhammad Abdullah",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Huai-Hsuan Tseng",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Po See Chen",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Nan Tsing Chiu",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Shih-Ming Huang",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Yen Kuang Yang",
+          "author_id": null,
+          "affiliation": null
+        }
+      ],
+      "abstract": "OBJECTIVE: Mindfulness is an effective non-pharmacological intervention for mental health. However, little is known about the underlying neurological mechanisms involved, especially glutamate, \u03b3-aminobutyric acid (GABA), and the excitation-inhibition (E-I) balance. This study examined changes in these markers after mindfulness training and whether these changes are related to the baseline dopamine transporter (DAT) availability. We also probed the associations with outcome markers of mindfulness-based stress reduction (MBSR) training. METHODS: In this single-arm pilot study, 11 participants with Graves' disease were enrolled and received MBSR training. Single-photon emission computed tomography study using [99mTc]TRODAT-1 was employed to assess DAT availability before the intervention, and  RESULTS: An elevated E-I balance and reduced GABA concentration after MBSR training were found. A lower baseline DAT availability was associated with a greater increase in glutamate and a greater increase in the E-I balance. A greater E-I balance after training was related to a greater frequency of HRV and better attention performance after the intervention. CONCLUSION: The findings are novel. An elevated E-I balance could be the short-term effect of MBSR training, and this effect was greater among participants with a lower level of DAT availability at baseline. This finding may imply that excitation-related processes, such as neuroplasticity, could be the overlooked mechanism of mindfulness training.",
+      "journal": "Clinical psychopharmacology and neuroscience : the official scientific journal of the Korean College of Neuropsychopharmacology",
+      "year": 2026,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": []
+    },
+    {
+      "title": "The Research Domain Criteria (RDoC) and the Five Aggregates (",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42947588/",
+      "item_type": "paper",
+      "source_type": "pubmed",
+      "date_published": "2026-11-30T00:00:00",
+      "date_fetched": "2026-12-01T00:34:44.679054",
+      "doi": "10.9758/cpn.26.1421",
+      "authors": [
+        {
+          "name": "Sung Yong Kang",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Soonjo Hwang",
+          "author_id": null,
+          "affiliation": null
+        }
+      ],
+      "abstract": "The research domain criteria (RDoC) was launched by the National Institute of Mental Health (NIMH) to provide a framework towards development of neurobiological models and novel treatment methods for mental health disorders. Here we elucidate the possible parallels between the RDoC and the understanding of human mind by the early Buddhism, conceptualized as the five aggregates (",
+      "journal": "Clinical psychopharmacology and neuroscience : the official scientific journal of the Korean College of Neuropsychopharmacology",
+      "year": 2026,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": []
+    },
+    {
+      "title": "PESoMind: Implementing a Dance-Based Wellness Framework in Educational Settings.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43109521/",
+      "item_type": "paper",
+      "source_type": "pubmed",
+      "date_published": "2026-11-30T00:00:00",
+      "date_fetched": "2026-12-01T00:34:44.679082",
+      "doi": "10.1177/15248399261511686",
+      "authors": [
+        {
+          "name": "Tara Srinivasan",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Afshan Khan",
+          "author_id": null,
+          "affiliation": null
+        }
+      ],
+      "abstract": "This Practice Note describes how PESoMind, a dance-based framework combining physical activity, emotional expression, social connection, and mindfulness, was implemented to support adolescent mental well-being. The framework grew out of watching how hard it can be for adolescents to reach mental health support. About 60 educators and youth advocates took part. Twelve of these participants gave feedback and rated the four components highly, with mean perceived-benefit scores of 9.17 for energy, 8.75 for mindfulness, 8.58 for emotional state, and 7.25 for social connectedness on 0 to 10 scales. The note shares practical lessons for running brief, low-barrier movement activities in schools. Next steps include testing the framework with adolescents and evaluating a digital version for self-directed practice.",
+      "journal": "Health promotion practice",
+      "year": 2026,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": []
+    },
+    {
+      "title": "Digital Mindfulness-Based Interventions for Psychiatric Disorders: Systematic Review and Meta-Analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43112570/",
+      "item_type": "paper",
+      "source_type": "pubmed",
+      "date_published": "2026-11-30T00:00:00",
+      "date_fetched": "2026-12-01T00:34:44.679180",
+      "doi": "10.2196/90730",
+      "authors": [
+        {
+          "name": "Joshua Plutchik",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Arianna Carpati",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Madeline Schupak",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Margaret Sala",
+          "author_id": null,
+          "affiliation": null
+        }
+      ],
+      "abstract": "BACKGROUND: Mindfulness-based interventions (MBIs) are efficacious across many conditions, and digital delivery may extend their reach. This is the first meta-analysis of digital MBIs restricted to clinical populations to examine both app- and online-based delivery across a broad range of psychiatric outcomes and apply the GRADE (Grading of Recommendations, Assessment, Development, and Evaluation) framework. OBJECTIVE: This study estimates the between-group effects of digital MBIs on psychiatric symptoms in adults with formal diagnoses or clinically elevated symptoms across 10 outcome domains: depression, anxiety, posttraumatic stress disorder (PTSD), smoking, insomnia/sleep disturbance, functioning/quality of life, mindfulness, substance use, chronic pain, and obsessive-compulsive disorder (OCD). One study of psychosis was summarized descriptively. We also identified study-level moderators. METHODS: We searched MEDLINE, PsycInfo, Embase, Cochrane CENTRAL, CINAHL, Scopus, Web of Science, ClinicalTrials.gov, World Health Organization International Clinical Trials Registry Platform, and reference lists through April 16, 2026. We included randomized controlled trials (RCTs) and quasi-experimental studies that delivered an MBI (eg, mindfulness-based stress reduction or mindfulness-based cognitive therapy) via the internet or a mobile app to adults with a psychiatric diagnosis or clinically elevated symptoms, with comparisons against active, inactive, or self-monitoring controls. Risk of bias was assessed using the second version of the Cochrane Risk-of-Bias Tool for Randomized Trials and Version 2 of the Risk of Bias in Non-Randomized Studies of Interventions tool, and certainty of evidence was assessed using GRADE. Effect sizes (Cohen d) were pooled using a 3-level random-effects model, with a Hartung-Knapp-Sidik-Jonkman sensitivity analysis and univariate moderator analyses corrected using the Benjamini-Hochberg false discovery rate (BH-FDR). RESULTS: We included 64 papers describing 61 independent samples (N=7833; 544 effect sizes) published between 2008 and 2025. The overall pooled effect favored digital MBIs over control conditions (d=0.34, 95% CI 0.25-0.42; P<.001). Heterogeneity was substantial (I CONCLUSIONS: Digital MBIs produced small-to-moderate reductions in psychiatric symptoms across multiple clinical populations, with moderate-certainty evidence for 6 of the 10 outcome domains. Given the substantial heterogeneity and wide prediction interval, these effects should be interpreted as an average across a heterogeneous body of literature rather than as a single finding that generalizes uniformly. For patients who cannot access in-person care, digital MBIs may offer a credible, lower-cost, more accessible option for integration into stepped-care models. Future research should compare digital with in-person MBIs, include RCTs for underrepresented conditions (eg, eating disorders, personality disorders, bipolar disorder, and substance use disorders), and use longitudinal designs to test mediators.",
+      "journal": "Journal of medical Internet research",
+      "year": 2026,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": []
+    },
+    {
+      "title": "YOGA-FIT: Protocol for a Crossover Trial Investigating the Feasibility and Impact of LoveYourBrain Yoga for People With Stroke.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108861/",
+      "item_type": "paper",
+      "source_type": "pubmed",
+      "date_published": "2026-11-29T00:00:00",
+      "date_fetched": "2026-12-01T00:34:44.679342",
+      "doi": "10.1177/15459683261501508",
+      "authors": [
+        {
+          "name": "Abigail Derow",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Anderson Peters",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Iryna Mohetych",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Janice J Eng",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Courtney L Pollock",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Sorayya Askari",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Kyla Z Donnelly",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Anne-Sophie Champod",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Melanie Dunlop",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Fola Akpan",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Melanie Keats",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Bridget Daly",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Alison McDonald",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Chloe Luckett",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Ferne Mardlin-Smith",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Gregory Jones",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Adria Quigley",
+          "author_id": null,
+          "affiliation": null
+        }
+      ],
+      "abstract": "BACKGROUND: LoveYourBrain (LYB) is a 6-week yoga program originally developed for people with traumatic brain injuries that incorporates elements of mindfulness and psychoeducation. OBJECTIVE: Determine the feasibility of virtual and in-person LYB Yoga for adults with stroke in Nova Scotia. SECONDARY OBJECTIVE: Estimate the preliminary effectiveness of virtual and in-person yoga for improving balance, walking, mobility, mental health, and other health outcomes. Tertiary objective: Estimate the extent to which cognition, fatigue, and health-related quality of life change following the LYB program. METHODS: This pilot mixed-methods randomized crossover study will examine LYB Yoga virtually and in-person across 4 sites in Nova Scotia. Participants will be randomized to begin with virtual LYB or in-person LYB. After the first sequence, all participants will undergo a 12-week washout period, followed by the second sequence. Both sequences will consist of twice weekly 90-minute LYB virtual and in-person classes with 1 weekly 45-60-minute recorded class. Participants will have 4 assessments (0, 6, 18, and 24 weeks) including balance, walking, mobility, cognition, and mental health outcomes. Descriptive statistics will be used to determine if feasibility targets have been met and individual-based changes will be estimated for the secondary and tertiary outcomes. RESULTS: We hypothesize that both in-person and virtual LYB Yoga will be feasible for recruitment rate and participant/assessor burden, with higher adherence and participant satisfaction with the in-person format. CONCLUSIONS: This study aims to enhance the health and well-being of people living with stroke by offering standardized, adaptable rehabilitation aimed at improving their function. TRIAL REGISTRATION: This trial was registered on clinicaltrials.gov (NCT07143162).",
+      "journal": "Neurorehabilitation and neural repair",
+      "year": 2026,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": []
+    },
+    {
+      "title": "Construction and Application of a Multimodal Exercise and Meditation Program for Individuals With Depression and Insomnia: A Pilot Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43112051/",
+      "item_type": "paper",
+      "source_type": "pubmed",
+      "date_published": "2026-11-30T00:00:00",
+      "date_fetched": "2026-12-01T00:34:44.679572",
+      "doi": "10.3928/02793695-20261118-01",
+      "authors": [
+        {
+          "name": "Jing Zhao",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Jiaqi Zhu",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Meng Qi",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Leilei Wang",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Jing Shao",
+          "author_id": null,
+          "affiliation": null
+        }
+      ],
+      "abstract": "PURPOSE: To develop a multi-modal intervention combining exercise and meditation for individuals with major depressive disorder (MDD) comorbid with insomnia and evaluate its effects on clinical symptoms and sleep-related indicators postintervention. METHOD: A total of 74 inpatients diagnosed with MDD comorbid with insomnia were randomized into two groups, with 37 participants per group. The intervention group received routine psychiatric-sleep care combined with an 8-week multi-modal exercise-meditation program, whereas the control group received routine care only. Demographic data, clinical history, and pre- and postintervention assessments of sleep, depression, and anxiety-related indicators were collected and compared. RESULTS: The intervention group exhibited significantly lower total scores for depression, anxiety, and sleep quality, along with higher total scores on the Dysfunctional Beliefs and Attitudes About Sleep Scale, compared to the control group (all  CONCLUSION: Results indicate that the multimodal exercise-meditation intervention may help alleviate negative emotional symptoms, including anxiety and depression, among individuals with depression comorbid with insomnia.",
+      "journal": "Journal of psychosocial nursing and mental health services",
+      "year": 2026,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": []
+    }
+  ],
+  "articles": [
+    {
+      "title": "How Mindfulness Can Make Monsters Out of Machiavellian Coworkers",
+      "url": "https://nautil.us/how-mindfulness-can-make-monsters-out-of-machiavellian-coworkers-1287186/",
+      "item_type": "article",
+      "source_type": "rss",
+      "date_published": "2026-11-30T19:30:00",
+      "date_fetched": "2026-12-01T00:34:45.018825",
+      "doi": null,
+      "authors": [
+        {
+          "name": "Jake Currie",
+          "author_id": null,
+          "affiliation": null
+        }
+      ],
+      "abstract": null,
+      "journal": null,
+      "year": null,
+      "source_name": "Nautilus",
+      "excerpt": "Maybe some people should be less self-aware The post How Mindfulness Can Make Monsters Out of Machiavellian Coworkers appeared first on Nautilus.",
+      "relevance_score": 1,
+      "matched_keywords": [
+        "mindfulness"
+      ]
+    }
+  ]
 }
