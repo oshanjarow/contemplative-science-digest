@@ -1,78 +1,83 @@
 {
-  "generated_at": "2026-12-13T03:28:32.078502",
+  "generated_at": "2026-12-14T02:51:11.425705",
   "papers": [
     {
-      "title": "An evaluation of negative effects of mindfulness-based cognitive therapy in difficult-to-treat depression: Deteriorations, symptom exacerbations, and unwanted effects in the RESPOND trial.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43170295/",
+      "title": "DMT and breathwork have a shared neurophenomenology",
+      "url": "https://www.semanticscholar.org/paper/cae98290110affb39a5524311934fe5f7c450246",
       "item_type": "paper",
-      "source_type": "pubmed",
-      "date_published": "2026-12-11T00:00:00",
-      "date_fetched": "2026-12-13T03:28:31.362309",
-      "doi": "10.1017/S0033291726106850",
+      "source_type": "semantic_scholar",
+      "date_published": "2026-12-10T00:00:00",
+      "date_fetched": "2026-12-14T02:50:12.598257",
+      "doi": "10.64898/2026.12.08.772223",
       "authors": [
         {
-          "name": "Thorsten Barnhofer",
-          "author_id": null,
+          "name": "Evan Lewis-Healey",
+          "author_id": "2139883459",
           "affiliation": null
         },
         {
-          "name": "Barnaby D Dunn",
-          "author_id": null,
+          "name": "T. D'Amelio",
+          "author_id": "2265245257",
           "affiliation": null
         },
         {
-          "name": "Florian A Ruths",
-          "author_id": null,
+          "name": "Guy W. Fincham",
+          "author_id": "153631016",
           "affiliation": null
         },
         {
-          "name": "Mary Ryan",
-          "author_id": null,
+          "name": "C. Pallavicini",
+          "author_id": "49507759",
           "affiliation": null
         },
         {
-          "name": "Asha Ladwa",
-          "author_id": null,
+          "name": "F. Cavanna",
+          "author_id": "2073231566",
           "affiliation": null
         },
         {
-          "name": "Frances Stafford",
-          "author_id": null,
+          "name": "L. A. de la Fuente",
+          "author_id": "47950261",
           "affiliation": null
         },
         {
-          "name": "Roberta Fichera",
-          "author_id": null,
+          "name": "D\u00e9bora Copa",
+          "author_id": "2288457768",
           "affiliation": null
         },
         {
-          "name": "Isabella Metcalfe",
-          "author_id": null,
+          "name": "Stephanie Muller",
+          "author_id": "2265245269",
           "affiliation": null
         },
         {
-          "name": "James Connors",
-          "author_id": null,
+          "name": "N. Bruno",
+          "author_id": "2265245963",
           "affiliation": null
         },
         {
-          "name": "Fiona C Warren",
-          "author_id": null,
+          "name": "E. Tagliazucchi",
+          "author_id": "3188994",
           "affiliation": null
         },
         {
-          "name": "Allan H Young",
-          "author_id": null,
+          "name": "R. Laukkonen",
+          "author_id": "8103511",
           "affiliation": null
         },
         {
-          "name": "Clara Strauss",
-          "author_id": null,
+          "name": "P. Mediano",
+          "author_id": "7486237",
+          "affiliation": null
+        },
+        {
+          "name": "T. Bekinschtein",
+          "author_id": "2765518",
           "affiliation": null
         }
       ],
-      "abstract": "BACKGROUND: As mindfulness-based cognitive therapy (MBCT) is increasingly applied to current difficult-to-treat depression (DTD), there is a need for comprehensive evaluation of its safety using complementary indicators of deterioration, symptom exacerbations, and unwanted effects. METHODS: Secondary analyses were conducted using data from the RESPOND trial, in which 234 adults with current DTD were randomized to MBCT plus treatment as usual (MBCT+TAU) or TAU alone. Negative effects were evaluated using three complementary indicators: (a) clinically significant deterioration in depressive symptoms and any deterioration in suicidal ideation at post-treatment and follow-up, (b) weekly monitoring of clinically significant symptom exacerbations and suicidal ideation during MBCT, and (c) treatment-attributed unwanted effects assessed using the Negative Effects Questionnaire. RESULTS: Rates of clinically significant deterioration in depressive symptoms were low (\u22642%) in both groups at post-treatment and follow-up, and MBCT+TAU was associated with lower rates of deterioration on several secondary safety indicators. Weekly monitoring identified clinically significant symptom exacerbations in a minority of MBCT participants (12.7%). Treatment-attributed unwanted effects were common (70.3%) but were generally associated with only mild-to-moderate negative impact. The cumulative negative impact of treatment-attributed unwanted effects predicted poorer depressive symptom outcomes at follow-up, and hopelessness-related unwanted effects predicted greater suicidal ideation among participants with baseline suicidal ideation. CONCLUSIONS: MBCT appears to be a safe intervention for current DTD, with very low rates of clinically significant deterioration despite the occurrence of treatment-attributed unwanted effects and symptom exacerbations during MBCT. Evaluating negative effects using complementary indicators may facilitate identifying patients requiring additional therapeutic support.",
-      "journal": "Psychological medicine",
+      "abstract": "Altered states of consciousness (ASCs) can be induced by a range of pharmacological and non-pharmacological means, including psychedelics and breathwork. But to what extent is there a shared experiential and neural profile across distinct ASCs? To test this, we analysed the similarities and distinctions between ASC-induction through inhaled (smoked) freebase N,N-Dimethyltryptamine (DMT; dataset A), a potent and fast-acting psychedelic, and high-ventilation breathwork (dataset B). We characterised dynamic phenomenological changes on a range of experiential constructs using Temporal Experience Tracing (TET), and neurophysiological changes using electroencephalography (EEG). Data-reduction techniques revealed two distinct experience clusters in both datasets, one of which had properties associated with the psychedelic state (i.e., psychedelic-like). These experience clusters were neurally distinct in both univariate (statistical) and multivariate (decoding) analyses, with permutation entropy most consistently predictive of psychedelic-like phenomenology across both ASCs. Remarkably, cross-decoding, in which a classifier is trained on one dataset and tested on the other, performed modestly but significantly above chance (AUC \u2248 0.55), suggesting a shared neural signature of psychedelic-like phenomenology across both breathwork and DMT. Our findings have implications for the study of psychedelic states within the neuroscience of consciousness, and support the notion that breathwork can induce neurophenomenological states with clinical utility.",
+      "journal": "bioRxiv",
       "year": 2026,
       "source_name": null,
       "excerpt": null,
@@ -80,37 +85,47 @@
       "matched_keywords": []
     },
     {
-      "title": "Patients' experiences with mindfulness-based relapse prevention in a residential forensic addiction treatment facility: a qualitative study.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43177873/",
+      "title": "Moral distress among oncology nurses: A scoping review of sources, consequences, and multilevel responses.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43179836/",
       "item_type": "paper",
       "source_type": "pubmed",
-      "date_published": "2026-12-12T00:00:00",
-      "date_fetched": "2026-12-13T03:28:31.362347",
-      "doi": "10.1080/10550887.2026.2754236",
+      "date_published": "2026-12-09T00:00:00",
+      "date_fetched": "2026-12-14T02:51:10.890245",
+      "doi": "10.1016/j.ejon.2026.103387",
       "authors": [
         {
-          "name": "G T H van Blerk-Winters",
+          "name": "Roison Andro Narvaez",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "S D Venema",
+          "name": "Aqeel Adnan Al-Mahdaly",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "N Boonstra",
+          "name": "Ronalyn Topacio",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "S K Spoelstra",
+          "name": "Heinrich Presas",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Marilane Ferrer",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Catherine Mae Trinidad",
           "author_id": null,
           "affiliation": null
         }
       ],
-      "abstract": "BACKGROUND: Substance use disorders (SUDs) are highly prevalent in forensic psychiatric populations and are associated with elevated risks of criminal behavior, mortality, and impaired physical, mental, and social functioning. Mindfulness-Based Relapse Prevention (MBRP) shows promise in improving treatment outcomes in general addiction care, but its applicability and lived experience in residential forensic addiction treatment facilities remain underexplored. AIM: To explore the lived experiences of forensic patients with SUDs who participated in MBRP within a residential forensic addiction treatment facility. METHOD: A qualitative study using semi-structured interviews was conducted with twelve forensic psychiatric patients with SUDs in a residential forensic addiction treatment facility in the Netherlands who participated in an adapted MBRP program. Data were analyzed using reflexive thematic analysis. RESULTS: Four themes were constructed: 1) autonomy and personal fit as preconditions for engagement, 2) strengthening self-regulatory capacity through mindfulness, 3) application of mindfulness in relapse-risk situations and its contextual limits, and 4) sustained self-practice as necessary for maintaining change. Participants described improved awareness of internal states, reduced impulsive reactions, improved emotional regulation, and increased capacity to distance themselves from craving-related thoughts. However, these benefits depended on continued practice and were challenged by motivational and contextual barriers. CONCLUSION: MBRP was experienced as facilitating relapse prevention through changes in self-regulatory processes rather than direct craving reduction. Benefits appeared dependent on sustained practice and shaped by autonomy and personal fit. These findings suggest that MBRP may be a valuable complementary approach in residential forensic addiction treatment when tailored to individual needs and context.",
-      "journal": "Journal of addictive diseases",
+      "abstract": "PURPOSE: To map how moral distress has been conceptualized, measured, experienced, and addressed among oncology nurses, including its clinical and organizational sources, reported consequences, and multilevel responses. METHOD: We conducted a scoping review following JBI guidance and PRISMA-ScR. PubMed, CINAHL, Embase, Scopus, Web of Science Core Collection, and APA PsycINFO were searched from inception through 20 September 2026, supplemented by Google Scholar and citation searching. Peer-reviewed empirical studies involving oncology nurses and an explicit moral-distress analysis were eligible. Findings were synthesized descriptively and mapped across clinical, relational, organizational, consequence, and response domains. RESULTS: Across the 44 included reports, treatment perceived as non-beneficial, constrained advocacy, communication breakdowns, inadequate symptom control, workload and resource pressures, and restrictive ethical climates coincided with emotional burden, moral residue, poorer work-life quality and job satisfaction, compassion fatigue, and intentions to leave. Reported responses included reflection, mindfulness, peer and interdisciplinary support, facilitated dialogue, ethics and palliative-care consultation, and unit-level practice change. Evaluated interventions remained concentrated in local mindfulness, dialogue, and unit-improvement initiatives, leaving the durability and organizational reach of these responses largely unexamined. CONCLUSIONS: Moral distress in oncology nursing extends beyond individual coping and reflects the interaction of ethically difficult care, constrained professional participation, and organizational conditions. Sustainable responses require psychologically safe communication, accessible ethics and palliative-care pathways, workable staffing and workload, leadership accountability, and meaningful nursing influence in care decisions.",
+      "journal": "European journal of oncology nursing : the official journal of European Oncology Nursing Society",
       "year": 2026,
       "source_name": null,
       "excerpt": null,
@@ -118,183 +133,67 @@
       "matched_keywords": []
     },
     {
-      "title": "Blended Mindfulness for Nursing Student Burnout, Anxiety, and Stress: A Randomized Clinical Trial.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43173754/",
+      "title": "Multimodal prehabilitation for young adults undergoing extremity sarcoma surgery.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43179691/",
       "item_type": "paper",
       "source_type": "pubmed",
-      "date_published": "2026-12-05T00:00:00",
-      "date_fetched": "2026-12-13T03:28:31.362421",
-      "doi": "10.3390/healthcare14234220",
+      "date_published": "2026-12-10T00:00:00",
+      "date_fetched": "2026-12-14T02:51:10.890366",
+      "doi": "10.1016/j.ejso.2026.113288",
       "authors": [
         {
-          "name": "Inmaculada P\u00e9rez-Conde",
+          "name": "Maggie Chen",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Jos\u00e9 Luis G\u00f3mez-Urquiza",
+          "name": "Daniel Sibley",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Mar\u00eda Jos\u00e9 Membrive-Jim\u00e9nez",
+          "name": "Ian Randall",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Mar\u00eda Dolores Lazo-Caparros",
+          "name": "Anthony M Griffin",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Sof\u00eda Garc\u00eda-Oliva",
+          "name": "Priya Brahmbhatt",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Ana Gonz\u00e1lez-D\u00edaz",
+          "name": "Catherine M Sabiston",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Nora Suleiman-Martos",
+          "name": "Abha Gupta",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Jay S Wunder",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Peter C Ferguson",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Daniel Santa Mina",
           "author_id": null,
           "affiliation": null
         }
       ],
-      "abstract": null,
-      "journal": "Healthcare (Basel, Switzerland)",
-      "year": 2026,
-      "source_name": null,
-      "excerpt": null,
-      "relevance_score": 0.0,
-      "matched_keywords": []
-    },
-    {
-      "title": "Nature-Guided Imagery for Mood and Affective Regulation in Older Adults with Dementia: A Multiple Single - Case Study.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43177735/",
-      "item_type": "paper",
-      "source_type": "pubmed",
-      "date_published": "2026-12-11T00:00:00",
-      "date_fetched": "2026-12-13T03:28:31.362537",
-      "doi": "10.1080/07317115.2026.2776220",
-      "authors": [
-        {
-          "name": "Elisabetta Ricciardi",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Maria Teresa Decrescenzo",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Antonella Scordamaglia",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Claudia Mirenghi",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Rosa Napoletano",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Sergio Traficante",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Luigi Tinella",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Alessandro O Caff\u00f2",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Giuseppina Spano",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Andrea Bosco",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Antonella Lopez",
-          "author_id": null,
-          "affiliation": null
-        }
-      ],
-      "abstract": "OBJECTIVES: To examine the effects of nature-based guided imagery on daily mood, perceived relaxation, and affective functioning in older adults with dementia. METHODS: Four day-care attendees with moderate dementia participated in a multiple single-case ABAB design (A1-B1-A2-B2-Post). Intervention phases comprised 10-minute sessions combining mindful breathing and guided imagery of natural environments. Daily mood and relaxation were assessed pre- and post-session, and positive and negative affect across phases. Individual changes in daily mood and relaxation were evaluated using visual inspection and Bayesian bootstrap analyses, whereas positive and negative affect were examined descriptively. RESULTS: Responses were heterogeneous. Daily mood improved mainly in participants with relatively preserved cognitive functioning, whereas relaxation showed inconsistent changes. Descriptive changes in positive and negative affect varied across participants, with heterogeneous patterns observed in relation to individual neuropsychiatric profiles. CONCLUSIONS: Nature-based guided imagery appears feasible for supporting emotional well-being in older adults with dementia. Responses varied according to cognitive and neuropsychiatric characteristics, highlighting the importance of tailoring mindfulness-based interventions to individual clinical profiles. CLINICAL IMPLICATIONS: Brief nature-based guided imagery sessions could be integrated into day-care routines as a low-resource, non-pharmacological activity to promote emotional engagement in people with dementia.",
-      "journal": "Clinical gerontologist",
-      "year": 2026,
-      "source_name": null,
-      "excerpt": null,
-      "relevance_score": 0.0,
-      "matched_keywords": []
-    },
-    {
-      "title": "Scaling mindfulness-based stress reduction for adults with stress-related difficulties through general practice: a protocol for a longitudinal programme theory evaluation.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43172742/",
-      "item_type": "paper",
-      "source_type": "pubmed",
-      "date_published": "2026-12-11T00:00:00",
-      "date_fetched": "2026-12-13T03:28:31.362644",
-      "doi": "10.1136/bmjopen-2026-128809",
-      "authors": [
-        {
-          "name": "Lise Juul",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Sine Skovbjerg",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Signe Lichtenstein Jensen",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Lisa Gregersen Oestergaard",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Anders Prior",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Anne Soendergaard",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Mogens Vestergaard",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Lone Overby Fjorback",
-          "author_id": null,
-          "affiliation": null
-        }
-      ],
-      "abstract": "INTRODUCTION: Stress-related mental health problems are a major public health challenge. Sustainable models for integrating evidence-based stress reduction interventions into routine healthcare early in the course of stress-related difficulties remain limited. Mindfulness-based stress reduction (MBSR) has demonstrated positive effects on mental health outcomes. However, less is known about how standardised MBSR can be scaled through routine healthcare and how implementation and outcomes unfold under real-world conditions. This research programme aims to evaluate a regional scaling strategy for MBSR delivered through general practice. The evaluation integrates implementation, hypothesised mechanisms of impact, mental health outcomes and register-based societal outcomes within a longitudinal programme theory approach. METHODS AND ANALYSIS: This prospective longitudinal programme theory evaluation examines a horizontal scaling strategy implemented through a phased regional scale-up across all 19 municipalities in the Central Denmark Region, Denmark, between 2025 and 2026. The strategy establishes a referral pathway from routine general practice to standardised 8-week MBSR for adults experiencing stress-related difficulties. Approximately 1000 referrals are expected. Implementation is evaluated at general practice and individual levels. Hypothesised mechanisms of impact and mental health outcomes are assessed at baseline and 3, 6 and 12 months. Participant data will be linked to Danish national registers to assess sickness absence, labour-market participation and healthcare utilisation. Analyses will examine implementation, longitudinal changes, mechanism-outcome associations and associations of preceding changes in mechanisms and mental health with subsequent societal outcomes. ETHICS AND DISSEMINATION: The Regional Committees on Health Research Ethics for the Central Denmark Region determined that the study does not require ethical approval under Danish legislation. The study is registered in Aarhus University's register of research projects in accordance with the General Data Protection Regulation. Findings will be disseminated through peer-reviewed publications and communication with healthcare and public health stakeholders. TRIAL REGISTRATION DETAILS: Not applicable.",
-      "journal": "BMJ open",
+      "abstract": "BACKGROUND: Young adults with extremity sarcomas remain underrepresented in the prehabilitation literature. We investigated the feasibility, acceptability, and potential benefits of virtual multimodal prehabilitation before extremity sarcoma surgery. METHODS: This mixed-methods proof-of-concept study was grounded in the ORBIT-model for behavioural treatment development. Adults aged 18-45 years with extremity sarcoma and at least two weeks before surgery were recruited from University Health Network and Mount Sinai Hospital in Toronto, Canada. Multimodal prehabilitation (exercise, nutrition, mindfulness-based stress management) was delivered virtually by a multidisciplinary team. Patient-reported outcomes were assessed at baseline, preoperatively, and 1 month postoperatively; a 6-min walk test was administered in person at baseline and preoperatively; and semi-structured interviews were conducted two weeks postoperatively. RESULTS: Between 1 September 2021 and 31 March 2024, 7 extremity sarcoma patients were enrolled (median age 30 [IQR 29-41] years, 71% male; upper extremity soft tissue sarcoma n\u202f=\u202f3, lower extremity soft tissue sarcoma n\u202f=\u202f4); two withdrew due to change in surgical plans and time constraints. The average prehabilitation duration was 57 days (range 21-97 days). There were no serious intervention-related adverse events. Thematic analysis identified five themes including perceived prehabilitation benefits, virtual delivery as a facilitator, and feasible integration into usual activities, alongside substantial preoperative physical and emotional challenges and unmet informational and psychosocial needs. CONCLUSIONS: Virtual multimodal prehabilitation was acceptable for young adults with extremity sarcoma. Larger prospective studies are needed to refine intervention timing and content and clarify the opportunity to address the distinct needs of this population through prehabilitation.",
+      "journal": "European journal of surgical oncology : the journal of the European Society of Surgical Oncology and the British Association of Surgical Oncology",
       "year": 2026,
       "source_name": null,
       "excerpt": null,
