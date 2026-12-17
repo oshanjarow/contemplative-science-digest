@@ -1,416 +1,138 @@
 {
-  "generated_at": "2026-12-16T20:32:38.275945",
+  "generated_at": "2026-12-17T17:25:50.602393",
   "papers": [
     {
-      "title": "Correction: Prevalence and Predictors of Self-Reported Adverse Experiences in Digital Meditation Training: 2 Randomized Controlled Trials (Preprint)",
-      "url": "https://www.semanticscholar.org/paper/8f505f0aa0255f0d1be31295c29ea5ad8ab1a621",
+      "title": "Rapid shift of gut microbiome and enrichment of beneficial microbes during arhatic yoga meditation retreat in a single-arm pilot study",
+      "url": "https://www.semanticscholar.org/paper/3c08408ab05fa35721ca73e66798fd7cce165394",
       "item_type": "paper",
       "source_type": "semantic_scholar",
-      "date_published": "2026-12-11T00:00:00",
-      "date_fetched": "2026-12-16T20:31:35.214318",
-      "doi": "10.2196/119207",
+      "date_published": "2025-02-13T00:00:00",
+      "date_fetched": "2026-12-17T17:25:01.014863",
+      "doi": "10.1186/s12906-025-04783-4",
       "authors": [
         {
-          "name": "Polina Beloborodova",
-          "author_id": "2025866981",
+          "name": "S. Swarup",
+          "author_id": "49972784",
           "affiliation": null
         },
         {
-          "name": "Lillian M. Smith",
-          "author_id": "38071684",
+          "name": "Abhishek Gupta",
+          "author_id": "2299113371",
           "affiliation": null
         },
         {
-          "name": "Kevin M. Riordan",
-          "author_id": "3219285",
+          "name": "Marianne Chung",
+          "author_id": "6450059",
           "affiliation": null
         },
         {
-          "name": "O. Simonsson",
-          "author_id": "2005358101",
+          "name": "Vaishnavi Radhakrishnan",
+          "author_id": "2345157459",
           "affiliation": null
         },
         {
-          "name": "Lilah T. Dottori",
-          "author_id": "2442246357",
+          "name": "V. Davis",
+          "author_id": "2553321252",
           "affiliation": null
         },
         {
-          "name": "Helen Q. Song",
-          "author_id": null,
+          "name": "Michael D. J. Lynch",
+          "author_id": "2265590109",
           "affiliation": null
         },
         {
-          "name": "Nicholas S. Shashko",
-          "author_id": "2442246158",
+          "name": "Trevor C. Charles",
+          "author_id": "2265588327",
           "affiliation": null
         },
         {
-          "name": "R. Tatar",
-          "author_id": "2093400454",
+          "name": "Jiu-Jun Cheng",
+          "author_id": "153513552",
           "affiliation": null
         },
         {
-          "name": "Scott A. Baldwin",
-          "author_id": "4314534",
-          "affiliation": null
-        },
-        {
-          "name": "A. Bernstein",
-          "author_id": "1775900",
-          "affiliation": null
-        },
-        {
-          "name": "J. Dunne",
-          "author_id": "13294031",
-          "affiliation": null
-        },
-        {
-          "name": "R. Davidson",
-          "author_id": "118576023",
-          "affiliation": null
-        },
-        {
-          "name": "M. Hirshberg",
-          "author_id": "22471662",
-          "affiliation": null
-        },
-        {
-          "name": "S. Goldberg",
-          "author_id": "6383773",
+          "name": "G. Mendoza",
+          "author_id": "2345155340",
           "affiliation": null
         }
       ],
-      "abstract": null,
-      "journal": "JMIR Mental Health",
-      "year": 2026,
-      "source_name": null,
-      "excerpt": null,
-      "relevance_score": 0.0,
-      "matched_keywords": []
-    },
-    {
-      "title": "Open-Ended Inquiry of Psychedelic Experiences via First-Person Methodologies and Neurophenomenology",
-      "url": "https://www.semanticscholar.org/paper/482e41b3f4437dbb686250d0e02b0246e7378a21",
-      "item_type": "paper",
-      "source_type": "semantic_scholar",
-      "date_published": null,
-      "date_fetched": "2026-12-16T20:32:16.333944",
-      "doi": "10.7551/mitpress/14600.003.0026",
-      "authors": [
-        {
-          "name": "C. Timmermann",
-          "author_id": "40255618",
-          "affiliation": null
-        }
-      ],
-      "abstract": "OverviewPsychedelic compounds act on specific brain pro cesses, which can lead to rich experiences of wide phenomenological breadth.Because of this, psychedelic phenomena pre sent a unique opportunity to explore the tension between the objective and the subjective.However, in-depth first-person approaches fostering inquiry into the psychedelic experience are still underdeveloped in psychedelic science and clinical practice.This limitation can lead to a reduced awareness of how contextual and cultural factors may shape the experience and its recollection, which in turn may lead to users and researchers to forms of subjective realism in which preexisting culturally-loaded categories are reified, thereby hindering a broader, safer, and more efficacious exploration of psychedelic experiences.This chapter proposes that first-person and neurophenomenological approaches may significantly aid in these issues by fostering a careful and mediated examination of psychedelic experiences, and their relationship to brain dynamics.Empirical examples are provided to support this proposal based on our research involving psychedelic compounds, and suggestions are made to foster an open-ended inquiry in the emerging field of psychedelics in consciousness science and clinical practice.",
-      "journal": "The MIT Press eBooks",
+      "abstract": "The human microbiome plays a vital role in human health, mediated by the gut\u2013brain axis, with a large diversity of functions and physiological benefits. The dynamics and mechanisms of meditations on oral and gut microbiome modulations are not well understood. This study investigates the short-term modulations of the gut and oral microbiome during an Arhatic Yoga meditation retreat as well as on the role of microbiome in improving well-being through a possible gut-brain axis. A single-arm pilot clinical trial was conducted in a controlled environment during a 9-day intensive retreat of Arhatic Yoga meditation practices with vegetarian diet. Oral and fecal samples of 24 practitioners were collected at the start (Day0: T1), middle (Day3: T2), and end (Day9:T3) of the retreat. Targeted 16S rRNA gene amplicon sequencing was performed for both oral and gut samples. Functional pathway predictions was identified using phylogenetic investigation of communities by reconstruction of unobserved states (PICRUSt2). DESeq2 was used to identify the differential abundant taxa. Various statistical analyses were performed to assess the significant changes in the data. Our findings revealed that Arhatic Yoga meditation together with a vegetarian diet led to changes in the oral and gut microbiome profiles within the 9-day retreat. Oral microbiome profile showed a significant (p\u2009<\u20090.05) difference in the species richness and evenness at the end of study, while non-metric multidimensional scaling (NMDS) confirmed the shift in the gut microbiome profile of the practitioners by T2 timepoint, which was further supported by PERMANOVA analysis (p\u2009<\u20090.05). Health-benefiting microbes known to improve the gastrointestinal and gut-barrier functions, immune modulation, and gut-brain axis were enriched. Gut microbiome of both beginner and advanced Arhatic Yoga practitioners showed similar trends of convergence by the end of study. This implies a strong selection pressure by Arhatic Yoga meditation together with a vegetarian diet on the beneficial gut microbiome. This pilot study demonstrates that Arhatic Yoga meditation practices combined with a vegetarian diet during a short intensive retreat resulted in enrichment of known health-promoting microbes. Such microbial consortia may be developed for potential health benefits and used as probiotics to improve the gastrointestinal and immune systems, as well as functions mediated by the gut-brain axis. Study was submitted in https://clinicaltrials.gov/on28-02-2024. Retrospective registered.",
+      "journal": "BMC Complementary Medicine and Therapies",
       "year": 2025,
       "source_name": null,
       "excerpt": null,
       "relevance_score": 0.0,
       "matched_keywords": [
-        "neurophenomenology"
+        "meditation"
       ]
     },
     {
-      "title": "Facilitating unusual bodily experiences and out-of-body experiences across wakefulness and sleep: A high-density EEG and neurophenomenology study.",
-      "url": "https://www.semanticscholar.org/paper/a343eedc0112c43109061b9dd61612c14fd7dee8",
+      "title": "RunMe: An Adaptive Sound System for Running Meditation",
+      "url": "https://www.semanticscholar.org/paper/07a3c9b0d5f6ab261250c11b26e01b39b363eb30",
       "item_type": "paper",
       "source_type": "semantic_scholar",
-      "date_published": "2026-02-11T00:00:00",
-      "date_fetched": "2026-12-16T20:32:16.333977",
-      "doi": "10.1016/j.concog.2026.104002",
+      "date_published": "2025-02-17T00:00:00",
+      "date_fetched": "2026-12-17T17:25:01.014884",
+      "doi": "10.1145/3717610",
       "authors": [
         {
-          "name": "Teresa Campillo-Ferrer",
-          "author_id": "2169456138",
+          "name": "Peng Tan",
+          "author_id": "2276862946",
           "affiliation": null
         },
         {
-          "name": "A. Iadarola",
-          "author_id": "46272372",
+          "name": "Xiao-Fei Zhu",
+          "author_id": "2255390236",
           "affiliation": null
         },
         {
-          "name": "R. Cordani",
-          "author_id": "1430741471",
+          "name": "Tao Bi",
+          "author_id": "1455979484",
           "affiliation": null
         },
         {
-          "name": "M. Veneruso",
-          "author_id": "2105961593",
-          "affiliation": null
-        },
-        {
-          "name": "\u00c7a\u011fatay Demirel",
-          "author_id": "51215323",
-          "affiliation": null
-        },
-        {
-          "name": "L. Nobili",
-          "author_id": "2197571",
-          "affiliation": null
-        },
-        {
-          "name": "R. Oostenveld",
-          "author_id": "1692399",
+          "name": "Xiangshi Ren",
+          "author_id": "2270962194",
           "affiliation": null
         }
       ],
-      "abstract": "Unusual bodily experiences (UBEs) are illusory bodily perceptions that are not coherent with typical wakeful experiences, including flying or floating sensations, body distortions, and out-of-body experiences. This study examines UBEs in a controlled sleep laboratory using meditation and light stimulation to facilitate their occurrence. A total of N\u00a0=\u00a035 healthy participants underwent high-density EEG, with additional EMG, EOG, and ECG recordings. Participants signalled UBEs by performing left-right-left-right eye movements, providing an objective marker for analysis. Interviews adapted from the micro-phenomenological technique were conducted to capture detailed subjective reports and to guide subsequent sleep and EEG analyses. Of the 35 participants, N\u00a0=\u00a020 reported a total of n\u00a0=\u00a036 UBEs, occurring primarily during meditation (wakefulness) but also during sleep arousals, rapid eye-movement (REM) sleep and non-REM sleep. Spectral EEG analyses and generalized linear mixed models were used to investigate the neural correlates of these experiences, suggesting that UBEs emerge during intermediate states of consciousness combining EEG features of both wakefulness and sleep. Specifically, exploratory EEG analyses showed that UBEs across sleep and wakefulness were associated with EEG reactivation, marked by increased high-frequency activity (beta and gamma) and decreased low-frequency activity (delta and theta), with a particularly pronounced effect around temporal regions. Collectively, these results provide novel insights into the EEG correlates associated with UBEs and contribute to a deeper understanding of self-consciousness and body perception across sleep and wakefulness.",
-      "journal": "Consciousness and Cognition",
-      "year": 2026,
-      "source_name": null,
-      "excerpt": null,
-      "relevance_score": 0.0,
-      "matched_keywords": [
-        "neurophenomenology"
-      ]
-    },
-    {
-      "title": "Neurophenomenology - An Attempt For Universal Synthesis of Time-Experience",
-      "url": "https://www.semanticscholar.org/paper/db400dfabf96449d66e07403040625416dbe9e19",
-      "item_type": "paper",
-      "source_type": "semantic_scholar",
-      "date_published": "2026-05-23T00:00:00",
-      "date_fetched": "2026-12-16T20:32:16.334011",
-      "doi": "10.36948/ijfmr.2026.v08i03.79419",
-      "authors": [
-        {
-          "name": "P. Nikolov",
-          "author_id": "2311793215",
-          "affiliation": null
-        }
-      ],
-      "abstract": "The neurophenomenological theory of time unites the phenomenological understanding of the structure of temporal experience and its constituent elements with the findings of experimental cognitive neuroscience. On the one hand, this leads to a process of external manifestation of strictly defined neurobiological temporal attributes, and on the other \u2013 to a phenomenological description that remains close to our actual temporal experience. Neurophenomenology anthropocentrically orients the categorical isomorphism of temporality. The neurobiological foundation of temporality leads to formal descriptive possibilities for expressing its nonlinear dynamics, which, in turn, articulates the nature of actual temporal experience, analysable with the aid of phenomenological reduction.",
-      "journal": "International Journal For Multidisciplinary Research",
-      "year": 2026,
-      "source_name": null,
-      "excerpt": null,
-      "relevance_score": 0.0,
-      "matched_keywords": [
-        "neurophenomenology"
-      ]
-    },
-    {
-      "title": "Reconfiguring Subjectivity in the Hard Problem of Consciousness: Varela\u2019s Neurophenomenology and Mull\u0101 \u1e62adr\u0101\u2019s Knowledge by Presence",
-      "url": "https://www.semanticscholar.org/paper/aeb2dc4e3ca4a287074817c0c107931c1e8e99c7",
-      "item_type": "paper",
-      "source_type": "semantic_scholar",
-      "date_published": "2026-06-30T00:00:00",
-      "date_fetched": "2026-12-16T20:32:16.334049",
-      "doi": "10.30983/fuaduna.v10i1.11087",
-      "authors": [
-        {
-          "name": "A. Abdurrahman",
-          "author_id": "52078380",
-          "affiliation": null
-        },
-        {
-          "name": "M. Subhi",
-          "author_id": "118608817",
-          "affiliation": null
-        },
-        {
-          "name": "Dhea Dayuranggi Meghatruh",
-          "author_id": "2282063077",
-          "affiliation": null
-        }
-      ],
-      "abstract": "This article examines the problem of subjectivity in David Chalmers\u2019 formulation of the hard problem of consciousness, particularly the difficulty of explaining subjective experience and qualia within a predominantly third-person scientific framework. The study argues that the exclusion or marginalization of the experiencing subject generates both a methodological limitation in investigating consciousness and an epistemic gap in explaining the structure and knowledge of subjective experience. To address this problem, the study comparatively examines Francisco Varela\u2019s neurophenomenology and Mull\u0101 \u1e62adr\u0101\u2019s metaphysical psychology, bringing them into dialogue with Chalmers\u2019 framework to develop a broader account of subjectivity in consciousness studies. Employing qualitative library research and in-depth analysis of relevant philosophical literature, the study investigates the methodological and epistemological contributions of these two approaches. The findings show that Chalmers\u2019 hard problem reintroduces subjectivity as a fundamental issue in the scientific study of consciousness; Varela\u2019s neurophenomenology provides a methodological framework for incorporating first-person experience through enaction and the embodied interrelation of mind, body, and world; while \u1e62adr\u0101\u2019s concept of knowledge by presence (al-\u02bfilm al-\u1e25u\u1e0d\u016br\u012b) offers an epistemological account of how subjective experience can be accessed and understood from within. The study concludes that integrating neurophenomenology with \u1e62adr\u0101\u2019s epistemology can strengthen both the methodological and epistemological foundations of consciousness studies by connecting first-person inquiry with a deeper account of the structure of subjective experience and qualia.",
-      "journal": "Jurnal Fuaduna",
-      "year": 2026,
-      "source_name": null,
-      "excerpt": null,
-      "relevance_score": 0.0,
-      "matched_keywords": [
-        "neurophenomenology"
-      ]
-    },
-    {
-      "title": "The neurophenomenology of a self-induced transcendental visionary state: A case study",
-      "url": "https://www.semanticscholar.org/paper/c437dc11f0324491337a55c0f028741ed44d3b4f",
-      "item_type": "paper",
-      "source_type": "semantic_scholar",
-      "date_published": "2026-02-01T00:00:00",
-      "date_fetched": "2026-12-16T20:32:16.334075",
-      "doi": "10.1016/j.neuroimage.2026.121784",
-      "authors": [
-        {
-          "name": "G. D. Della Bella",
-          "author_id": "2490426965",
-          "affiliation": null
-        },
-        {
-          "name": "Agustina Velez Picatto",
-          "author_id": "2409103616",
-          "affiliation": null
-        },
-        {
-          "name": "Dante Sebasti\u00e1n Galv\u00e1n Rial",
-          "author_id": "2403157220",
-          "affiliation": null
-        },
-        {
-          "name": "S. Cukier",
-          "author_id": "5696768",
-          "affiliation": null
-        },
-        {
-          "name": "G. Foa Torres",
-          "author_id": "47307314",
-          "affiliation": null
-        },
-        {
-          "name": "Magaly Catanzariti",
-          "author_id": "2215510177",
-          "affiliation": null
-        },
-        {
-          "name": "D. Mateos",
-          "author_id": "39113207",
-          "affiliation": null
-        },
-        {
-          "name": "P. Lamberti",
-          "author_id": "48008890",
-          "affiliation": null
-        },
-        {
-          "name": "E. Carde\u00f1a",
-          "author_id": "2915520",
-          "affiliation": null
-        },
-        {
-          "name": "P. Barttfeld",
-          "author_id": "2298515399",
-          "affiliation": null
-        }
-      ],
-      "abstract": "Non-ordinary states of consciousness (NOC) offer a way to examine how large-scale brain dynamics reorganize as experience changes. We studied a participant able to reliably enter a self-induced NOC state characterized by vivid imagery, altered bodily perception, and a sense of unity. Across 20 fMRI sessions, we measured functional connectivity in four conditions (Baseline, Transition, NOC, and Residual) and compared the results with a matched control group. During the Transition phase, connectivity became more variable, indicating a temporary destabilization of network organization. In the NOC state, inter-network connectivity decreased broadly, with visual cortex showing reduced coupling to auditory, sensorimotor, orbitofrontal, thalamic, and cerebellar regions, and the somatomotor-dorsal network disengaging from auditory and language cortices, paralleling the reported visual phenomena and changes in bodily experience. In contrast, frontoparietal and salience networks showed increased coupling with precuneus/posterior cingulate, multimodal temporal cortex, and cerebellar hubs, in agreement with subjective reports of sustained inward-directed attention and stable absorption. Entropy and complexity analyses revealed systematic shifts that tracked the experiential sequence and returned to baseline in the Residual condition. This single-case study brings together something uncommon: controlled experimentation, voluntary induction of NOC states, and rich phenomenological data. Taken together, these elements offer a strong foundation for neurophenomenological research and illustrate why pairing structured paradigms with lived experience is useful for understanding non-ordinary states of consciousness.",
-      "journal": "NeuroImage",
-      "year": 2026,
-      "source_name": null,
-      "excerpt": null,
-      "relevance_score": 0.0,
-      "matched_keywords": [
-        "neurophenomenology"
-      ]
-    },
-    {
-      "title": "Beyond the reducing valve: towards a computational neurophenomenology of altered states via deep neural networks",
-      "url": "https://www.semanticscholar.org/paper/ce8a3370ef325f6f33401ca173abe69ca8d2d034",
-      "item_type": "paper",
-      "source_type": "semantic_scholar",
-      "date_published": "2026-05-20T00:00:00",
-      "date_fetched": "2026-12-16T20:32:16.334085",
-      "doi": "10.3389/fpsyg.2026.1819038",
-      "authors": [
-        {
-          "name": "Keisuke Suzuki",
-          "author_id": "2219169790",
-          "affiliation": null
-        }
-      ],
-      "abstract": "Altered states of consciousness, including hallucinations, psychedelic experiences, and ego dissolution, differ qualitatively, yet no unified computational framework describes what varies and along which dimensions. Computational phenomenology (CP) has emerged as a promising bridge between first-person experience and computational models, yet current formalisations rely predominantly on the free energy principle (FEP). This paper proposes the C\u202f\u00d7\u202fG\u202f\u00d7\u202fD framework, drawing on three functional roles in deep neural networks: a Classifier (C) that extracts features from sensory input, a Generator (G) that synthesises internal representations, and a Discriminator (D) that judges whether a representation originates externally or internally. Phenomenological differences across altered states are redescribed as variations in the objective functions, constraints, and thresholds of these components. The framework reformulates Huxley\u2019s \u2018reducing valve\u2019 metaphor: relaxation of C\u2019s constraint exposes normally hidden \u2018effective causes,\u2019 producing psychedelic geometric patterns; G\u2019s prior governs hallucinatory veridicality; and D instantiates Perceptual Reality Monitoring. Three hallucination mechanisms\u2014psychedelic, neurodegenerative, and schizophrenia-type\u2014are predicted from distinct parameter configurations. Testable hypotheses derived from iterative-optimisation psychophysics and an extension to ego dissolution are presented. By foregrounding the plurality of objective functions and architectures, the C\u202f\u00d7\u202fG\u202f\u00d7\u202fD framework complements FEP-centred CP and provides a scaffold for translating phenomenology into experimentally manipulable variables.",
-      "journal": "Frontiers in Psychology",
-      "year": 2026,
-      "source_name": null,
-      "excerpt": null,
-      "relevance_score": 0.0,
-      "matched_keywords": [
-        "neurophenomenology"
-      ]
-    },
-    {
-      "title": "Transforming Death Anxiety through Meaning-Centered Contemplation: A Philosophical Dialogue between Buddhist Nianfo Practice, Logotherapy, and Neurophenomenology",
-      "url": "https://www.semanticscholar.org/paper/d111ee676c2c9a78cb1122b1d13b42b1a30fa346",
-      "item_type": "paper",
-      "source_type": "semantic_scholar",
-      "date_published": "2026-08-13T00:00:00",
-      "date_fetched": "2026-12-16T20:32:16.334136",
-      "doi": "10.15640/jpt.v13p2",
-      "authors": [
-        {
-          "name": "Hsin-Yuan Liu",
-          "author_id": "2456544816",
-          "affiliation": null
-        },
-        {
-          "name": "Hsuan-Pin Chen",
-          "author_id": "2401629097",
-          "affiliation": null
-        }
-      ],
-      "abstract": "This paper addresses the contemporary crisis of existential vacuum by examining how death anxiety may be\nreinterpreted through meaning-centered contemplation. Drawing on Ken Wilber\u2019s Three Eyes of Knowing, the\nstudy brings Viktor Frankl\u2019s logotherapy, transpersonal psychology, Buddhist Nianfo practice, and selected\ninsights from cognitive neuroscience into philosophical dialogue. Nianfo is interpreted here as a meaning-\ncentered contemplative practice. Within this framework, Nianfo provides a religious and contemplative\nstructure through which practitioners may reorient selfhood, mortality, and ultimate concern. The discussion\nof the Default Mode Network and prior beliefs is used as a limited neurophenomenological lens, rather than as\nempirical validation of Buddhist doctrine or a reduction of religious practice to neural mechanisms. From this\nperspective, contemplative practice may be understood as reshaping self-referential patterns, loosening rigid\nmortality-related rumination, and supporting a more stable existential orientation. By placing Buddhist Nianfo,\nlogotherapy, and neuroscience in dialogue, this paper argues that meaning-centered contemplation, grounded\nin vow and action (Yuan-Xing), can contribute to contemporary spiritual care. It offers an epistemological model\nin which psychological resilience, religious aspiration, and preparation for death are held together while\nphilosophical, theological, and empirical modes of knowing remain distinct.",
-      "journal": "International Journal of Philosophy and Theology (IJPT)",
-      "year": 2026,
-      "source_name": null,
-      "excerpt": null,
-      "relevance_score": 0.0,
-      "matched_keywords": [
-        "neurophenomenology"
-      ]
-    },
-    {
-      "title": "A Computational Model of Minimal Phenomenal Experience (MPE)",
-      "url": "https://www.semanticscholar.org/paper/eed2eb3660ec393b0416cb42ad24c8e8495f0c8e",
-      "item_type": "paper",
-      "source_type": "semantic_scholar",
-      "date_published": null,
-      "date_fetched": "2026-12-16T20:32:16.334154",
-      "doi": "10.20944/preprints202411.0649.v2",
-      "authors": [
-        {
-          "name": "Lars Sandved-Smith",
-          "author_id": "2122078176",
-          "affiliation": null
-        }
-      ],
-      "abstract": "Minimal phenomenal experience (MPE), or \"pure consciousness,\" represents a fundamental form of conscious experience characterised by reflexive meta-awareness and the absence of many features of regular phenomenology. It has been described as e.g. non-conceptual, atemporal, non-egoic and aperspectival. This paper aims to develop a computational model of MPE using the mathematics of variational free energy minimization derived from the free energy principle (FEP). I employ a computational neurophenomenology approach, formalising key phenomenological features of MPE within the active inference framework. The model incorporates parametric depth, allowing for higher-order inferences about generative model parameters. I relate specific model parameterisations to reported MPE qualities such as meta-awareness, equanimity, effortlessness, and non-conceptuality. The proposed model suggests that MPE arises when an agent achieves very low free energy through self-directed awareness and modulation of their generative model, particularly by emphasising awareness of awareness itself. The model predicts elements of MPE phenomenology including a sense of effortlessness, timelessness, and the potential for a \"zero-person perspective\u201d. The implementation details for a simulation of the proposed model are outlined, as well as directions for empirical validation.",
-      "journal": "Preprints.org",
+      "abstract": "Running has emerged as an alternative to traditional meditation practices that involve sitting with closed eyes. The rhythmic nature of running establishes a connection between mind and body to promote mindfulness and improve the overall experience and benefits of running. The use of technology-supported meditation is gaining attention in the fields of mental and physical wellness. However, existing meditation technologies primarily focus on one-way stimuli for sitting or walking meditation, with little emphasis on adaptive design and development for running meditation. To address this issue, we present the design framework and system development of RunMe, an adaptive sound system specifically designed for running meditation. RunMe integrates stimulation and regulation mechanisms to enhance adaptive data interactions between the sounds and runners\u2019 biodata. We compared the significance of the RunMe group with three other groups: use of non-adaptive sound, use of favorite music, and use of no music/sound. The results show that the RunMe group outperforms the other groups in attention regulation, body awareness, exercise motivation, and mindfulness. Importantly, RunMe has the potential to allow users to engage in running meditation without specialized equipment, making it accessible for daily practice. We also discuss the design framework and practical distinctions of RunMe, as well as the design implications and future directions for advancing running meditation.",
+      "journal": "ACM Trans. Comput. Hum. Interact.",
       "year": 2025,
       "source_name": null,
       "excerpt": null,
       "relevance_score": 0.0,
       "matched_keywords": [
-        "neurophenomenology"
+        "meditation"
       ]
     },
     {
-      "title": "Evaluating dementia risk reduction in the mindfulness-based blood pressure reduction randomized controlled trial using the LIBRA Index.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43196249/",
+      "title": "Are Interpersonal Mindfulness Dimensions Related to Romantic Relationship Satisfaction in Emerging Adulthood? Gender Similarities and Differences.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43203117/",
       "item_type": "paper",
       "source_type": "pubmed",
-      "date_published": "2026-12-16T00:00:00",
-      "date_fetched": "2026-12-16T20:32:37.422669",
-      "doi": "10.1177/13872877261515746",
+      "date_published": "2026-12-17T00:00:00",
+      "date_fetched": "2026-12-17T17:25:49.935766",
+      "doi": "10.1177/00332941261519042",
       "authors": [
         {
-          "name": "Virginia Cafferky",
+          "name": "Didi Liu",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Matthew M Scarpaci",
+          "name": "Michelle Tornquist",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "William C Heindel",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Eric B Loucks",
+          "name": "Rebecca Y M Cheung",
           "author_id": null,
           "affiliation": null
         }
       ],
-      "abstract": "BackgroundIn the absence of a cure for Alzheimer's disease and related dementias, researchers are investigating prevention via modifiable risk factors. The Lifestyle for BRAin Health (LIBRA) index quantifies individuals' preventive potential for dementia. Given its preliminary success, the Mindfulness-Based Blood Pressure Reduction program (MB-BP) could reduce dementia risk as quantified by the LIBRA index.ObjectiveTo evaluate the impact of MB-BP on cognitive function and dementia risk, as quantified by specific versions of the LIBRA index.MethodsThis is a secondary analysis of a randomized clinical trial with 201 participants randomized to receive either the MB-BP intervention (n\u2009=\u2009101) or enhanced usual care control (n\u2009=\u2009100) and then followed for 6 months. The primary outcome, an adapted LIBRA index score, is calculated using weighted continuous predictors, with higher scores corresponding to higher dementia risk.ResultsAt 6 months follow-up, MB-BP participants had modestly greater reduction in primary outcome LIBRA index scores than the control group (\u03b2\u2009=\u2009-0.15; p\u2009=\u20090.0979; Cohen's ",
-      "journal": "Journal of Alzheimer's disease : JAD",
+      "abstract": "Recent research has linked interpersonal mindfulness to romantic relationship satisfaction; however, less is known about how specific dimensions of interpersonal mindfulness relate to this relational outcome. To examine these correlates, the present study investigated the link between four dimensions of interpersonal mindfulness (i.e., presence, awareness of self and others, nonjudgmental acceptance, and nonreactivity) and romantic relationship satisfaction during emerging adulthood, with gender as a moderator. A sample of 454 Chinese emerging adults (175 men and 279 women; ",
+      "journal": "Psychological reports",
       "year": 2026,
       "source_name": null,
       "excerpt": null,
@@ -418,52 +140,37 @@
       "matched_keywords": []
     },
     {
-      "title": "Reducing Suicide Risk Among Care Partners of Persons With Alzheimer Disease and Alzheimer Disease-Related Dementias: Protocol for Adapting, Implementing, and Evaluating a Dialectical Behavior Therapy Skills Training Intervention.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43197010/",
+      "title": "The effectiveness of psychosocial interventions on cognition in menopause transition: systematic review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197484/",
       "item_type": "paper",
       "source_type": "pubmed",
       "date_published": "2026-12-16T00:00:00",
-      "date_fetched": "2026-12-16T20:32:37.423320",
-      "doi": "10.2196/107050",
+      "date_fetched": "2026-12-17T17:25:49.935927",
+      "doi": "10.1080/13607863.2026.2778768",
       "authors": [
         {
-          "name": "Sean M Mitchell",
+          "name": "Danielle Proctor",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Andrew K Littlefield",
+          "name": "Shyn Wei Phua",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Jason Van Allen",
+          "name": "Lexi He",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Breanna N Harris",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Megan E Renna",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Carol Fadalla",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Jonathan Singer",
+          "name": "Aimee Spector",
           "author_id": null,
           "affiliation": null
         }
       ],
-      "abstract": "BACKGROUND: Care partners (family and friends) of persons with Alzheimer disease and Alzheimer disease-related dementias (AD/ADRD) experience substantial caregiving burden, psychological distress, and elevated suicide risk. Despite these elevated risks, there are currently no psychological interventions tailored to reduce suicidal ideation (SI) among care partners of persons with AD/ADRD. Existing interventions primarily target the care partners' burden and distress. Furthermore, older care partners may underreport SI, underscoring the importance of incorporating indirect and multimethod indicators of suicide risk and vulnerability. OBJECTIVE: This study aims to adapt, implement, and evaluate a dialectical behavior therapy (DBT) skills training group intervention for adult care partners of persons with AD/ADRD who report direct or indirect indicators of suicide risk or vulnerability. METHODS: This National Institutes of Health (NIH) stage 1 behavioral intervention development study is funded by the National Institute on Aging (NIA; R15AG080446). The study includes three aims: (1) adapt DBT skills training groups for adult care partners of persons with AD/ADRD; (2) evaluate intervention feasibility, acceptability, and fidelity; and (3) examine preliminary indicators of intervention effectiveness on suicide-related, psychosocial, and physiological outcomes. The adapted intervention consists of 16 weekly, 1-hour DBT skills-training group sessions delivered across 4 modules: mindfulness, distress tolerance, interpersonal effectiveness, and emotion regulation. Participants will be care partners of persons with AD/ADRD who report direct or indirect indicators of suicide risk or vulnerability. Repeated assessments include suicide-related outcomes, psychosocial functioning, and physiological indicators of autonomic functioning, inflammation, and stress responses, including heart rate variability, inflammatory biomarkers, and salivary cortisol. RESULTS: The project was funded by the NIA in August 2023. Data collection began on January 7, 2025, and concluded on May 1, 2026, with a total of 9 participants enrolled. Data analyses are ongoing, and study results are anticipated to be published in fall 2027. CONCLUSIONS: This study protocol describes the rationale, design, and methods for evaluating the feasibility, acceptability, fidelity, and preliminary effectiveness of an adapted DBT skills training intervention targeting suicide risk among care partners of persons with AD/ADRD. Findings may inform future large-scale clinical trials and scalable suicide-prevention interventions for care partners and other high-stress adult populations.",
-      "journal": "JMIR research protocols",
+      "abstract": "AIMS: To (a) explore the effectiveness of psychosocial interventions for improving cognition during menopause transition, and (b) of the effective interventions, explore which components appear to be most effective. METHODS: Six electronic databases (PsycINFO, EMBASE, MEDLINE, PubMed, Web of Science, and Cochrane Library) were searched from inception to October 2024. 7659 records were initially identified and screened, with a second reviewer independently screening at least 10% of records. The Downs & Black checklist was used to assess methodological quality. RESULTS: Twelve studies were included, representing 874 participants in total. The quality of most rated from 'good' to 'fair'. Nine studies reported improvements in either objective cognitive testing or subjective cognitive perception and confidence. CONCLUSION: Cognitive Behavioral Therapy (CBT), Cognitive Remediation Therapy (CRT), cognitive training, and mindfulness-based interventions all have the potential to improve cognitive difficulties experienced during the menopause. However, cognition in menopause remains an under-researched domain. Future research should focus on the development and evaluation of evidence-based interventions to address this unmet need.",
+      "journal": "Aging & mental health",
       "year": 2026,
       "source_name": null,
       "excerpt": null,
@@ -471,42 +178,67 @@
       "matched_keywords": []
     },
     {
-      "title": "Neural target engagement and functional MRI changes following non-pharmacological interventions for attention-deficit/hyperactivity disorder: A critical review.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43195243/",
+      "title": "Transcranial focused ultrasound as a potential support for meditative development: a mixed-methods feasibility pilot study in experienced meditators during a 10-day retreat.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43202224/",
       "item_type": "paper",
       "source_type": "pubmed",
-      "date_published": "2026-12-14T00:00:00",
-      "date_fetched": "2026-12-16T20:32:37.423538",
-      "doi": "10.1002/ibra.70036",
+      "date_published": "2026-01-01T00:00:00",
+      "date_fetched": "2026-12-17T17:25:49.936148",
+      "doi": "10.1093/nc/niag085",
       "authors": [
         {
-          "name": "Yunlin Chen",
+          "name": "Sebastian Ehmann",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Hui Lin",
+          "name": "Brian Lord",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Xuehua Chen",
+          "name": "Erica N Lord",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Mengjie Xu",
+          "name": "Henry B Brookman",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Mingyi Ye",
+          "name": "Joaquin A Roces",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Tucker Peck",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Shinzen Young",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Matthew D Sacchet",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "John J B Allen",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Joseph L Sanguinetti",
           "author_id": null,
           "affiliation": null
         }
       ],
-      "abstract": "Non-pharmacological interventions for attention-deficit/hyperactivity disorder (ADHD) are intended to improve symptoms or cognitive and functional outcomes through diverse behavioral, cognitive, psychological, and physiological processes. Functional magnetic resonance imaging (fMRI) can characterize neural changes associated with these interventions, but the interpretation of such changes remains challenging. This critical narrative review evaluates intervention-related fMRI findings, their association with clinical or cognitive outcomes, and the current evidence for pretreatment prediction of treatment response. The focused evidence set comprises 19 paper records linked provisionally to approximately 14-15 cohort or trial families. Studies report changes in task-evoked activation, resting-state connectivity, and regional or network measures across real-time fMRI neurofeedback, cognitive training, cognitive behavior therapy (CBT), exercise, mindfulness, and nutritional interventions. Findings vary by intervention, population, imaging measure, comparator, and clinical endpoint, and do not support a common neural signature. Real-time fMRI neurofeedback provides a relatively direct test of neural regulation, yet target modulation, transfer, and clinical efficacy remain distinct claims. Neural-clinical associations are largely exploratory and correlational; formal mediation and causal evidence are limited. Small samples, heterogeneous methods, and cohort reuse constrain reproducibility and synthesis. Future studies should prespecify mechanistic and clinical outcomes, use adequately powered longitudinal designs with suitable controls, report imaging procedures transparently, and replicate candidate biomarkers independently before clinical translation.",
-      "journal": "Ibrain",
+      "abstract": "Profound meditation-induced transformations are thought to require mastery of mental skills that enable access to advanced meditative states, stages, and endpoints, typically demanding extensive practice and guidance. Transcranial focused ultrasound (tFUS) may support meditative development by modulating brain structures with high spatial precision. Modulation of the posterior cingulate cortex (PCC), a hub of self-referential processing, may reduce self-interference and foster equanimity, a crucial meditative faculty. This pilot feasibility study delivered two sessions of tFUS-based PCC neuromodulation to 28 meditators during a 10-day silent retreat, with standardized questionnaires and daily phenomenological reports. Quantitative analyses revealed increases in trait mindfulness, state-trait nondual awareness, and interoceptive body listening, though these could not be distinguished from standard retreat effects without a sham control. Qualitative analyses identified differences in several themes between stimulation and nonstimulation days: participants reported enhanced meditative phenomenology, including equanimity, concentration, and sensory clarity, alongside shifts in self-perception and cathartic emotional release, often interacting with ongoing psychological challenges. Given the open-label, nonblinded design, these reports cannot be distinguished from expectancy-driven amplification; that tFUS increases baseline equanimity and scaffolds meditative capacities remains a hypothesis. Implementation was feasible but required logistical planning. Limitations include the absence of a sham control and of blinding, the resulting susceptibility to expectancy effects, the quasi-experimental design, reliance on self-reports, and lack of long-term follow-up. Future studies should use randomized sham-controlled designs, neurophenomenological methods, and dose-response parameters with MRI-guided targeting. These preliminary, hypothesis-generating findings establish feasibility and motivate controlled tests of tFUS in meditation training.",
+      "journal": "Neuroscience of consciousness",
       "year": 2026,
       "source_name": null,
       "excerpt": null,
@@ -514,32 +246,287 @@
       "matched_keywords": []
     },
     {
-      "title": "How psychological change unfolds during online mindfulness-based cognitive therapy: A convergent mixed-methods study of daily processes in depression.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43196466/",
+      "title": "Mindfulness Techniques of U.S. Army Special Operations Surgeons.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199782/",
       "item_type": "paper",
       "source_type": "pubmed",
-      "date_published": "2026-12-16T00:00:00",
-      "date_fetched": "2026-12-16T20:32:37.423579",
-      "doi": "10.1111/papt.70127",
+      "date_published": "2026-12-17T00:00:00",
+      "date_fetched": "2026-12-17T17:25:49.936389",
+      "doi": "10.55460/J.Spec.Oper.Med.2026.GU4O-3SWF",
       "authors": [
         {
-          "name": "Jan Ward\u0119szkiewicz",
+          "name": "Hannah Palmerton",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Pawe\u0142 Holas",
+          "name": "Saffanat Sumra",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Magdalena Budziszewska",
+          "name": "Jacob Keith",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Beau Prey",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Ari Coopersmith",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Paul Gonzales",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Mike Weykamp",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "John McClellan",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Jason Bingham",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Carter Lebares",
           "author_id": null,
           "affiliation": null
         }
       ],
-      "abstract": "OBJECTIVES: Online Mindfulness-Based Cognitive Therapy (MBCT) is scalable but limited by attrition, especially for people with active depressive symptoms. This study explored how individuals with current depressive symptoms experience and navigate digital mindfulness practice, and how these experiences correspond to daily trajectories of psychological change across delivery formats. DESIGN: A convergent mixed-methods study embedded in a pre-registered randomised controlled trial, combining intensive longitudinal daily diaries with in-depth qualitative interviews. METHODS: Quantitative data comprised daily diaries from 137 participants (1628 person-day observations), analysed with hierarchical linear modelling. Qualitative data came from semi-structured interviews with 15 participants following a six-week programme, analysed using reflexive thematic analysis. Participants completed either a synchronous live-group or a guided asynchronous online MBCT format. RESULTS: Diaries showed reliable within-person improvements in depressogenic adjustment, negative affect and rumination, alongside gains in mindfulness and self-compassion, but with substantial between-person variability in rates of change. Delivery format did not moderate change in primary depressive symptoms; asynchronous participants showed faster daily gains in self-compassion and mindful responding. Three qualitative themes captured this uneven, effortful process: establishing rhythms and routines (Learning to Live Inside the Practice), navigating relational presence and absence (Feeling With Others, Feeling Into Silence), and subtle shifts in relating to thoughts and emotions (Expanding Inner Latitude). CONCLUSIONS: Both strands characterised online MBCT as an active, self-directed process. Symptom improvement was relatively uniform across formats, whereas mindfulness and self-compassion developed along more individualised trajectories, with asynchronous delivery associated with faster skill gains.",
-      "journal": "Psychology and psychotherapy",
+      "abstract": "Up to 40% of General Surgery trainees experience burnout. Growing data suggest mindfulness-based interventions (MBIs) benefit burnout, stress, and performance in surgeons, yet uptake of MBIs remains low. U.S. Special Operations surgeons (SOSs) are a uniquely high-stress, high-performance population with uncharacterized stress management skills. In this mixed methods study, we aimed to further normalize MBIs and explicit cognitive training in surgery and explored if SOSs' advanced coping and leadership skills aligned with those derived from MBIs. This study involved an online survey and semi-structured interviews. The online survey was administered to all current, active-duty surgeons in Special Operations military units (N=20, nationally). In-person interviews were conducted with volunteer SOS to concept saturation (n=3). Descriptive statistics and conventional content analysis were used to analyze survey data. Interviews were coded and analyzed using an inductive and deductive thematic approach, identifying themes related to stress-mitigation techniques and mindfulness principles or skills. Thirteen SOSs (65% response rate) responded to the online survey: 23% had prior exposure to formal MBI training, and 61% perceived SOSs would benefit from MBIs. Analysis of interviews revealed three key themes: 1) SOS find MBI-associated cognitive skills critical for success, 2) their stress mitigation techniques map to MBI-associated cognitive skills, and 3) these skills are applied in novel ways to optimize individual and team performance. Our findings demonstrate that SOSs consider stress-management cognitive skills critical. These expert skills align with those from MBIs, and mindfulness-based mental rehearsal is essential for combat preparedness and performance.",
+      "journal": "Journal of special operations medicine : a peer reviewed journal for SOF medical professionals",
+      "year": 2026,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": []
+    },
+    {
+      "title": "Somatic symptom change as a candidate process marker in online mindfulness-based self-help for emotional disorders: Secondary analyses of a randomized clinical trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43203264/",
+      "item_type": "paper",
+      "source_type": "pubmed",
+      "date_published": "2026-12-17T00:00:00",
+      "date_fetched": "2026-12-17T17:25:49.936562",
+      "doi": "10.1037/ccp0001045",
+      "authors": [
+        {
+          "name": "Jialu Jin",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Yanjuan Li",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Yi Zhang",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Chun Wang",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Jia Luo",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Yang Yu",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Chunxue Wang",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Qianwen Xu",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Pengchong Wang",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Junxuan Chen",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Stefan G Hofmann",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Xinghua Liu",
+          "author_id": null,
+          "affiliation": null
+        }
+      ],
+      "abstract": "OBJECTIVE: Somatic symptoms are common in emotional disorders and may provide clinically informative indicators during treatment. This study examined whether reductions in somatic symptom severity during facilitator-supported online mindfulness-based self-help were associated with improvements in anxiety-related and depression-related symptom severity and impairment. METHOD: Participants with emotional disorders ( RESULTS: Significant Group \u00d7 Time interactions indicated greater improvement with mindfulness-based self-help plus treatment as usual during treatment. Both hypothesized and reversed parallel-process latent growth curve models indicated coordinated changes in somatic symptoms and anxiety- and depression-related outcomes. Lagged b-path models showed positive prospective associations in both directions. Specific indirect effects through Week 5 somatic symptoms were tentative: The anxiety interval narrowly excluded zero but included zero in complete-case analysis; depression lagged models retained misfit. The corresponding reversed indirect effects were not supported. CONCLUSIONS: Somatic symptom change was coordinated with, and prospectively associated with, anxiety- and depression-related outcomes during supported online mindfulness-based self-help. These findings suggest that somatic symptom change may be clinically informative when assessing emotional outcomes. (PsycInfo Database Record (c) 2026 APA, all rights reserved).",
+      "journal": "Journal of consulting and clinical psychology",
+      "year": 2026,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": []
+    },
+    {
+      "title": "Protocol for a randomised feasibility study on online mindfulness-based visualisation to treat visual overload in persistent postural perceptual dizziness.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199098/",
+      "item_type": "paper",
+      "source_type": "pubmed",
+      "date_published": "2026-12-16T00:00:00",
+      "date_fetched": "2026-12-17T17:25:49.936721",
+      "doi": "10.1136/bmjopen-2026-124572",
+      "authors": [
+        {
+          "name": "Abbie Elizabeth Ewart",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Jasmin Charlton",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Sui Hsien Wong",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Diego Kaski",
+          "author_id": null,
+          "affiliation": null
+        }
+      ],
+      "abstract": "INTRODUCTION: Persistent postural perceptual dizziness (PPPD) is the leading cause of chronic dizziness, with symptoms frequently triggered during situations causing visual overload (eg, supermarket aisles, crowded spaces and riding an escalator). The current treatments include cognitive physical therapy and antidepressant medication to relieve anxiety and depression symptoms, but these do not directly target symptoms of visual overload. While the benefits of mindfulness on other neurological disorders characterised by visual disturbances (eg, visual snow syndrome) have been reported, the effects of mindfulness on visual symptoms associated with PPPD have not been explored. This paper will present the protocol of a two-arm parallel group randomised feasibility study, examining feasibility of recruitment, acceptability and potential benefits of a mindfulness-based visualisation intervention in PPPD. The primary objective of this study is to explore the feasibility of mindfulness-based visualisation as a treatment in visual subtypes across a cohort of patients with PPPD. METHODS AND ANALYSIS: 40 adult patients with PPPD with visual overload will be recruited, identified with the visual stimulation factor subtype from the Niigata questionnaire. Participants will be 1:1 randomised to weekly group mindfulness-based visualisation (intervention arm), delivered by a clinical hypnotherapist or the usual standard of care (control arm). Standard care consists of either cognitive behavioural therapy (CBT), vestibular rehabilitation therapy (VRT), medication or physiotherapy or a combination of these. Group mindfulness-based visualisation will be delivered in 1-hour sessions over 6 weeks, with supplementary 20-minute daily audio guides accessed online. We will collect outcomes related to the number of participants meeting eligibility criteria, recruitment rates, retained recruitment post randomisation, intervention adherence and intervention acceptability (via questionnaires and semi-structured interviews) and potential adverse events. Intervention outcomes combine both semi-quantitative and qualitative data, providing a comprehensive understanding of the intervention's impact. We will report descriptive statistics to analyse quantitative data as this is a feasibility study and not powered for inferential tests of significance. Qualitative data from patient feedback will be analysed using thematic analysis. This feasibility study will provide clinical outcome data to inform a larger pilot, randomised controlled study of mindfulness-based visualisation versus standard physiotherapy approaches for PPPD. TRIAL REGISTRATION NUMBER: NCT07950735 (ClinicalTrials.gov).",
+      "journal": "BMJ open",
+      "year": 2026,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": []
+    },
+    {
+      "title": "Mindfulness in Relation to Adolescent and Young Adults with Cancer Psycho-Social Suffering: A Scoping Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199385/",
+      "item_type": "paper",
+      "source_type": "pubmed",
+      "date_published": "2026-12-16T00:00:00",
+      "date_fetched": "2026-12-17T17:25:49.936751",
+      "doi": "10.1177/21565333261515916",
+      "authors": [
+        {
+          "name": "Jessica D Gaines Thompkins",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Kristen Rawlett",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Christina Lee",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Kim Mooney-Doyle",
+          "author_id": null,
+          "affiliation": null
+        }
+      ],
+      "abstract": "BACKGROUND: Adolescents and young adults (AYA) with cancer experience substantial psychosocial distress related to disruptions in developmental trajectories, treatment-related symptoms, and challenges in identity formation and peer relationships. Mindfulness-based interventions (MBIs) gained attention as potential strategies to address these concerns; however, the breadth and effectiveness of MBIs within AYA oncology populations are not well defined. OBJECTIVE: This scoping review aimed to characterize the existing literature on MBIs for adolescents aged 14-18 years with cancer, describe intervention characteristics, and identify gaps to guide future research and clinical applications. METHODS: A systematic search of eight databases was conducted for peer-reviewed studies published between 2010 and 2025. Eligible studies evaluated MBI-focused interventions delivered to adolescents with cancer. Data were extracted on study design, participant characteristics, intervention format, outcomes, feasibility, and acceptability. RESULTS: Twenty-seven studies met inclusion criteria, including randomized controlled trials, pilot studies, and systematic reviews. Interventions were delivered in in-person, digital, and hybrid formats, frequently adapted to accommodate developmental and treatment-related constraints. MBIs demonstrated high feasibility and acceptability, particularly in digitally delivered formats. Reported outcomes included reductions in anxiety, depression, attention difficulties, and perceived stress, as well as improvements in emotional regulation and quality of life. Nonetheless, heterogeneity in intervention protocols and outcome measures limited cross-study comparisons. Trauma-informed and culturally tailored digital interventions emerged as promising approaches. CONCLUSION: MBIs appear feasible and potentially beneficial for addressing psychosocial distress among adolescents with cancer. Future research should emphasize standardized outcome measures, adequately powered trials, and integration of trauma-informed, culturally responsive, and technology-enhanced approaches within pediatric oncology care.",
+      "journal": "Journal of adolescent and young adult oncology",
+      "year": 2026,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": []
+    },
+    {
+      "title": "Mindfulness Meditation and Sleep, Stress, and Symptom Burden in Patients Undergoing Hemodialysis: A Randomized Controlled Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43202546/",
+      "item_type": "paper",
+      "source_type": "pubmed",
+      "date_published": "2026-12-17T00:00:00",
+      "date_fetched": "2026-12-17T17:25:49.936814",
+      "doi": "10.1111/hdi.70154",
+      "authors": [
+        {
+          "name": "Sevda \u015eahin",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Dilek Yildirim",
+          "author_id": null,
+          "affiliation": null
+        }
+      ],
+      "abstract": "BACKGROUND: This study aimed to examine the effect of a mindfulness meditation program on perceived stress, sleep quality, and symptom burden in patients receiving hemodialysis treatment. METHODS: This pretest-posttest randomized controlled experimental study was conducted between May and July 2026 in the dialysis units of four state hospitals located in the Turkish Republic of Northern Cyprus (TRNC). A total of 50 hemodialysis patients were enrolled and allocated to experimental (n\u2009=\u200925) and control (n\u2009=\u200925) groups through simple random allocation. The experimental group received a four-week structured mindfulness meditation program, while the control group continued routine care. Data were collected using a Personal Information Form, the 14-item Perceived Stress Scale (PSS-14), the Pittsburgh Sleep Quality Index (PSQI), and the Dialysis Symptom Index (DSI). Analysis of covariance (ANCOVA), controlling for baseline scores, was used to evaluate the between-group intervention effect. Following the intervention, the experimental group showed significant improvement in sleep quality and perceived stress. RESULTS: The total PSQI score decreased from 8.36\u2009\u00b1\u20092.68 to 7.09\u2009\u00b1\u20092.29 in the experimental group, with a significant group effect after controlling for baseline values (F\u2009=\u200935.6, p\u2009<\u20090.001, \u03b7 CONCLUSION: The absence of a significant change in the number of symptoms, together with the reduction in symptom burden, suggests that the intervention may reduce the perceived impact of symptoms on patients rather than the presence of the symptoms themselves. Mindfulness meditation may be considered a complementary nursing intervention that supports the psychosocial well-being and symptom management of hemodialysis patients. TRIAL REGISTRATION: ClinicalTrials.gov identifier: NCT07620990.",
+      "journal": "Hemodialysis international. International Symposium on Home Hemodialysis",
+      "year": 2026,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": []
+    },
+    {
+      "title": "The role of morning awakening cortisol in obsessive-compulsive symptom changes after mindfulness training among young adults with childhood maltreatment.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43203243/",
+      "item_type": "paper",
+      "source_type": "pubmed",
+      "date_published": "2026-12-17T00:00:00",
+      "date_fetched": "2026-12-17T17:25:49.936878",
+      "doi": "10.1037/tra0002348",
+      "authors": [
+        {
+          "name": "Sojas Sameer Wagle",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Quentin Moliterno",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Mary Tresvalles",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Diane Joss",
+          "author_id": null,
+          "affiliation": null
+        }
+      ],
+      "abstract": "OBJECTIVES: Mindfulness-based interventions (MBIs) have shown therapeutic promise for obsessive-compulsive symptoms (OCS). This study aimed to investigate the role of morning awakening cortisol in the mechanism of MBI therapeutic effects for OCS. METHOD: This study analyzed areas under the curve of morning salivary cortisol collected as part of a mechanistic randomized clinical trial for young adults with childhood maltreatment, before and after an 8-week MBI ( RESULTS: Only the stress management education group showed a significant reduction in OCS ( CONCLUSIONS: Cortisol may play a mechanistic role in MBI's effects on OCS. Due to the small sample size and subclinical OCS severity, these findings should be interpreted with caution. (PsycInfo Database Record (c) 2026 APA, all rights reserved).",
+      "journal": "Psychological trauma : theory, research, practice and policy",
       "year": 2026,
       "source_name": null,
       "excerpt": null,
