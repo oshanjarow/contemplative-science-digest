@@ -1,138 +1,43 @@
 {
-  "generated_at": "2026-12-17T17:25:50.602393",
+  "generated_at": "2026-12-18T17:02:18.561259",
   "papers": [
     {
-      "title": "Rapid shift of gut microbiome and enrichment of beneficial microbes during arhatic yoga meditation retreat in a single-arm pilot study",
-      "url": "https://www.semanticscholar.org/paper/3c08408ab05fa35721ca73e66798fd7cce165394",
-      "item_type": "paper",
-      "source_type": "semantic_scholar",
-      "date_published": "2025-02-13T00:00:00",
-      "date_fetched": "2026-12-17T17:25:01.014863",
-      "doi": "10.1186/s12906-025-04783-4",
-      "authors": [
-        {
-          "name": "S. Swarup",
-          "author_id": "49972784",
-          "affiliation": null
-        },
-        {
-          "name": "Abhishek Gupta",
-          "author_id": "2299113371",
-          "affiliation": null
-        },
-        {
-          "name": "Marianne Chung",
-          "author_id": "6450059",
-          "affiliation": null
-        },
-        {
-          "name": "Vaishnavi Radhakrishnan",
-          "author_id": "2345157459",
-          "affiliation": null
-        },
-        {
-          "name": "V. Davis",
-          "author_id": "2553321252",
-          "affiliation": null
-        },
-        {
-          "name": "Michael D. J. Lynch",
-          "author_id": "2265590109",
-          "affiliation": null
-        },
-        {
-          "name": "Trevor C. Charles",
-          "author_id": "2265588327",
-          "affiliation": null
-        },
-        {
-          "name": "Jiu-Jun Cheng",
-          "author_id": "153513552",
-          "affiliation": null
-        },
-        {
-          "name": "G. Mendoza",
-          "author_id": "2345155340",
-          "affiliation": null
-        }
-      ],
-      "abstract": "The human microbiome plays a vital role in human health, mediated by the gut\u2013brain axis, with a large diversity of functions and physiological benefits. The dynamics and mechanisms of meditations on oral and gut microbiome modulations are not well understood. This study investigates the short-term modulations of the gut and oral microbiome during an Arhatic Yoga meditation retreat as well as on the role of microbiome in improving well-being through a possible gut-brain axis. A single-arm pilot clinical trial was conducted in a controlled environment during a 9-day intensive retreat of Arhatic Yoga meditation practices with vegetarian diet. Oral and fecal samples of 24 practitioners were collected at the start (Day0: T1), middle (Day3: T2), and end (Day9:T3) of the retreat. Targeted 16S rRNA gene amplicon sequencing was performed for both oral and gut samples. Functional pathway predictions was identified using phylogenetic investigation of communities by reconstruction of unobserved states (PICRUSt2). DESeq2 was used to identify the differential abundant taxa. Various statistical analyses were performed to assess the significant changes in the data. Our findings revealed that Arhatic Yoga meditation together with a vegetarian diet led to changes in the oral and gut microbiome profiles within the 9-day retreat. Oral microbiome profile showed a significant (p\u2009<\u20090.05) difference in the species richness and evenness at the end of study, while non-metric multidimensional scaling (NMDS) confirmed the shift in the gut microbiome profile of the practitioners by T2 timepoint, which was further supported by PERMANOVA analysis (p\u2009<\u20090.05). Health-benefiting microbes known to improve the gastrointestinal and gut-barrier functions, immune modulation, and gut-brain axis were enriched. Gut microbiome of both beginner and advanced Arhatic Yoga practitioners showed similar trends of convergence by the end of study. This implies a strong selection pressure by Arhatic Yoga meditation together with a vegetarian diet on the beneficial gut microbiome. This pilot study demonstrates that Arhatic Yoga meditation practices combined with a vegetarian diet during a short intensive retreat resulted in enrichment of known health-promoting microbes. Such microbial consortia may be developed for potential health benefits and used as probiotics to improve the gastrointestinal and immune systems, as well as functions mediated by the gut-brain axis. Study was submitted in https://clinicaltrials.gov/on28-02-2024. Retrospective registered.",
-      "journal": "BMC Complementary Medicine and Therapies",
-      "year": 2025,
-      "source_name": null,
-      "excerpt": null,
-      "relevance_score": 0.0,
-      "matched_keywords": [
-        "meditation"
-      ]
-    },
-    {
-      "title": "RunMe: An Adaptive Sound System for Running Meditation",
-      "url": "https://www.semanticscholar.org/paper/07a3c9b0d5f6ab261250c11b26e01b39b363eb30",
-      "item_type": "paper",
-      "source_type": "semantic_scholar",
-      "date_published": "2025-02-17T00:00:00",
-      "date_fetched": "2026-12-17T17:25:01.014884",
-      "doi": "10.1145/3717610",
-      "authors": [
-        {
-          "name": "Peng Tan",
-          "author_id": "2276862946",
-          "affiliation": null
-        },
-        {
-          "name": "Xiao-Fei Zhu",
-          "author_id": "2255390236",
-          "affiliation": null
-        },
-        {
-          "name": "Tao Bi",
-          "author_id": "1455979484",
-          "affiliation": null
-        },
-        {
-          "name": "Xiangshi Ren",
-          "author_id": "2270962194",
-          "affiliation": null
-        }
-      ],
-      "abstract": "Running has emerged as an alternative to traditional meditation practices that involve sitting with closed eyes. The rhythmic nature of running establishes a connection between mind and body to promote mindfulness and improve the overall experience and benefits of running. The use of technology-supported meditation is gaining attention in the fields of mental and physical wellness. However, existing meditation technologies primarily focus on one-way stimuli for sitting or walking meditation, with little emphasis on adaptive design and development for running meditation. To address this issue, we present the design framework and system development of RunMe, an adaptive sound system specifically designed for running meditation. RunMe integrates stimulation and regulation mechanisms to enhance adaptive data interactions between the sounds and runners\u2019 biodata. We compared the significance of the RunMe group with three other groups: use of non-adaptive sound, use of favorite music, and use of no music/sound. The results show that the RunMe group outperforms the other groups in attention regulation, body awareness, exercise motivation, and mindfulness. Importantly, RunMe has the potential to allow users to engage in running meditation without specialized equipment, making it accessible for daily practice. We also discuss the design framework and practical distinctions of RunMe, as well as the design implications and future directions for advancing running meditation.",
-      "journal": "ACM Trans. Comput. Hum. Interact.",
-      "year": 2025,
-      "source_name": null,
-      "excerpt": null,
-      "relevance_score": 0.0,
-      "matched_keywords": [
-        "meditation"
-      ]
-    },
-    {
-      "title": "Are Interpersonal Mindfulness Dimensions Related to Romantic Relationship Satisfaction in Emerging Adulthood? Gender Similarities and Differences.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43203117/",
+      "title": "Feasibility, Usability, and Acceptability of a Mindful Self-Compassion Virtual Reality Intervention for Young Adults on Dialysis in New Zealand: Single-Arm, Mixed Methods Pilot Feasibility Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43204778/",
       "item_type": "paper",
       "source_type": "pubmed",
       "date_published": "2026-12-17T00:00:00",
-      "date_fetched": "2026-12-17T17:25:49.935766",
-      "doi": "10.1177/00332941261519042",
+      "date_fetched": "2026-12-18T17:02:17.963112",
+      "doi": "10.2196/99283",
       "authors": [
         {
-          "name": "Didi Liu",
+          "name": "Kavitha Jaganathan",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Michelle Tornquist",
+          "name": "Anna Serlachius",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Rebecca Y M Cheung",
+          "name": "Katie Babbott",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Fredric Doss",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Mark R Marshall",
           "author_id": null,
           "affiliation": null
         }
       ],
-      "abstract": "Recent research has linked interpersonal mindfulness to romantic relationship satisfaction; however, less is known about how specific dimensions of interpersonal mindfulness relate to this relational outcome. To examine these correlates, the present study investigated the link between four dimensions of interpersonal mindfulness (i.e., presence, awareness of self and others, nonjudgmental acceptance, and nonreactivity) and romantic relationship satisfaction during emerging adulthood, with gender as a moderator. A sample of 454 Chinese emerging adults (175 men and 279 women; ",
-      "journal": "Psychological reports",
+      "abstract": "BACKGROUND: Young adults undergoing dialysis in New Zealand often experience poor mental well-being, low self-efficacy, and psychosocial stress related to chronic kidney disease and intensive treatment schedules. Virtual reality (VR) is emerging as a novel intervention that offers an immersive platform for delivering therapeutic interventions. Mindful self-compassion (MSC) interventions promote self-kindness, mindfulness, and emotional resilience. OBJECTIVE: The main objective of this study was to evaluate the feasibility, usability, and acceptability of a mindful self-compassion-based virtual reality (MSC-VR) intervention for young adults on dialysis in New Zealand. METHODS: The study was a single-arm mixed methods feasibility study. A total of 7 participants aged 18 to 24 years were recruited to participate in an MSC-VR group session. The intervention integrated guided mindfulness practices, self-compassion exercises, and reflective activities delivered in a VR environment. Feasibility indicators included recruitment, retention, adherence to the intervention, and monitoring of adverse events. Usability and acceptability were assessed using the System Usability Scale (SUS), behavioral usage metrics, and qualitative feedback collected from participants following the session. Secondary outcomes included mindfulness and well-being, measured using the Five Facet Mindfulness Questionnaire-Short Form (FFMQ-15) and the World Health Organization-Five Well-Being Index (WHO-5), administered before and after the intervention. RESULTS: Recruitment was challenging among young adults undergoing dialysis, likely to reflect the considerable treatment burden and fatigue experienced by this clinically vulnerable population. Of the 7 participants recruited, 6 completed the intervention (85.7% retention). The mean SUS score was 88.75 (SD 11.37), indicating high perceived usability. The WHO-5 well-being score showed some evidence of improvement, while the FFMQ-15 facet scores were more mixed, although none of the changes reached statistical significance. Minor adverse effects were reported by 2 participants, including temporary eye strain and dizziness during the familiarization session. Qualitative feedback indicated strong engagement with the VR experience and highlighted the importance of culturally responsive content, further personalization, and interactive features. Overall, the findings provide some promising preliminary insights into the usability and acceptability of the MSC-VR intervention. However, recruitment challenges limit the study's feasibility, and a larger controlled study is needed to evaluate intervention effectiveness. CONCLUSIONS: This small exploratory feasibility study suggests that the MSC-VR intervention may be usable and acceptable for young adults undergoing dialysis, although recruitment of this population remains a significant challenge. Given the small sample size, the findings are preliminary, and no conclusions can be drawn about efficacy. Future research should incorporate formal M\u0101ori and Pacific co-design to strengthen the cultural relevance, acceptability, and implementation of the intervention.",
+      "journal": "JMIR formative research",
       "year": 2026,
       "source_name": null,
       "excerpt": null,
@@ -140,37 +45,102 @@
       "matched_keywords": []
     },
     {
-      "title": "The effectiveness of psychosocial interventions on cognition in menopause transition: systematic review.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43197484/",
+      "title": "A Hybrid Mindfulness Intervention is Acceptable and Shows Decreases in Stress and Systolic Blood Pressure Among Black Women at Elevated Risk of Colon Cancer.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43208961/",
       "item_type": "paper",
       "source_type": "pubmed",
-      "date_published": "2026-12-16T00:00:00",
-      "date_fetched": "2026-12-17T17:25:49.935927",
-      "doi": "10.1080/13607863.2026.2778768",
+      "date_published": "2026-12-18T00:00:00",
+      "date_fetched": "2026-12-18T17:02:17.963148",
+      "doi": "10.1158/1940-6207.CAPR-26-0228",
       "authors": [
         {
-          "name": "Danielle Proctor",
+          "name": "Aatika Quadri",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Shyn Wei Phua",
+          "name": "Alyshia Hamm",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Lexi He",
+          "name": "Garcelle Renaud",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Aimee Spector",
+          "name": "Diana Buitrago",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Jasmin Searcy",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Veronica Womack",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Andy Estrada",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Adriana Garcia",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Saba Nadeem",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Patricia G Wolf",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Mark B Lockwood",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Keith Naylor",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Zhengjia Chen",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Emily Booms",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Betina Yanez",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Alana Biggers",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Lisa Tussing-Humphreys",
           "author_id": null,
           "affiliation": null
         }
       ],
-      "abstract": "AIMS: To (a) explore the effectiveness of psychosocial interventions for improving cognition during menopause transition, and (b) of the effective interventions, explore which components appear to be most effective. METHODS: Six electronic databases (PsycINFO, EMBASE, MEDLINE, PubMed, Web of Science, and Cochrane Library) were searched from inception to October 2024. 7659 records were initially identified and screened, with a second reviewer independently screening at least 10% of records. The Downs & Black checklist was used to assess methodological quality. RESULTS: Twelve studies were included, representing 874 participants in total. The quality of most rated from 'good' to 'fair'. Nine studies reported improvements in either objective cognitive testing or subjective cognitive perception and confidence. CONCLUSION: Cognitive Behavioral Therapy (CBT), Cognitive Remediation Therapy (CRT), cognitive training, and mindfulness-based interventions all have the potential to improve cognitive difficulties experienced during the menopause. However, cognition in menopause remains an under-researched domain. Future research should focus on the development and evaluation of evidence-based interventions to address this unmet need.",
-      "journal": "Aging & mental health",
+      "abstract": "Black women experience a disproportionate burden of colorectal cancer (CRC), and chronic stress may contribute to CRC risk through neuroendocrine, inflammatory, metabolic, and microbial pathways. Mindfulness is a promising stress-reduction strategy, but its feasibility in Black women at elevated CRC risk is understudied. We evaluated the feasibility and acceptability of an 8-week hybrid mindfulness intervention and explored changes in stress-related, cardiometabolic, lifestyle, and gut microbiome outcomes. This single-arm feasibility pilot enrolled Black women aged 45-65 years with a recent colorectal adenoma, moderate-to-high perceived stress, and residence in a high-stress Chicago community. The intervention combined weekly synchronous mindfulness sessions with asynchronous web-based content. Feasibility outcomes included recruitment, retention, attendance, engagement, and acceptability. Of 101 women assessed through electronic health record screening, 24 consented, 22 completed baseline assessments, and 20 completed post-intervention assessments, yielding 83% retention. Among women who completed screening and were confirmed eligible, 63% enrolled. Synchronous attendance averaged 69.7%; mean asynchronous engagement was 29.27 minutes per participant-week, with 48.8% meeting the weekly engagement threshold. Acceptability was high (89.3%-100%). Perceived stress decreased significantly (22.55\u00b15.29 to 14.10\u00b16.24; mean change, -8.45\u00b15.50; p<0.001; Cohen's d=-1.54), as did systolic blood pressure (-9.28 mmHg; p=0.004). No significant changes were observed in other biomarkers, diet, physical activity, or gut microbiome outcomes. The intervention was acceptable with high retention, although recruitment and sustained engagement were challenging. Larger controlled trials with refined recruitment and engagement strategies are warranted.",
+      "journal": "Cancer prevention research (Philadelphia, Pa.)",
       "year": 2026,
       "source_name": null,
       "excerpt": null,
@@ -178,67 +148,82 @@
       "matched_keywords": []
     },
     {
-      "title": "Transcranial focused ultrasound as a potential support for meditative development: a mixed-methods feasibility pilot study in experienced meditators during a 10-day retreat.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43202224/",
+      "title": "Can Non\u2010pharmacological Interventions Change Levels of Neurofilament Light and Phosphorylated\u2010tau in Older Adults At Risk of Dementia?",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183852/",
       "item_type": "paper",
       "source_type": "pubmed",
-      "date_published": "2026-01-01T00:00:00",
-      "date_fetched": "2026-12-17T17:25:49.936148",
-      "doi": "10.1093/nc/niag085",
+      "date_published": "2026-12-01T00:00:00",
+      "date_fetched": "2026-12-18T17:02:17.963260",
+      "doi": "10.1002/alz71966_004334",
       "authors": [
         {
-          "name": "Sebastian Ehmann",
+          "name": "Lehan\u00e9 maria Masebo",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Brian Lord",
+          "name": "Tim Whitfield",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Erica N Lord",
+          "name": "Harriet Demnitz\u2010King",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Henry B Brookman",
+          "name": "Natalie Marchant",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Joaquin A Roces",
+          "name": "Amanda Heslegrave",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Tucker Peck",
+          "name": "G\u00e9raldine Poisnel",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Shinzen Young",
+          "name": "Antoine Lutz",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Matthew D Sacchet",
+          "name": "Eric Frison",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "John J B Allen",
+          "name": "Miranka Wirth",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Joseph L Sanguinetti",
+          "name": "Abdul Hye",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Frank Jessen",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Nicholas J. Ashton",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Henrik Zetterberg",
           "author_id": null,
           "affiliation": null
         }
       ],
-      "abstract": "Profound meditation-induced transformations are thought to require mastery of mental skills that enable access to advanced meditative states, stages, and endpoints, typically demanding extensive practice and guidance. Transcranial focused ultrasound (tFUS) may support meditative development by modulating brain structures with high spatial precision. Modulation of the posterior cingulate cortex (PCC), a hub of self-referential processing, may reduce self-interference and foster equanimity, a crucial meditative faculty. This pilot feasibility study delivered two sessions of tFUS-based PCC neuromodulation to 28 meditators during a 10-day silent retreat, with standardized questionnaires and daily phenomenological reports. Quantitative analyses revealed increases in trait mindfulness, state-trait nondual awareness, and interoceptive body listening, though these could not be distinguished from standard retreat effects without a sham control. Qualitative analyses identified differences in several themes between stimulation and nonstimulation days: participants reported enhanced meditative phenomenology, including equanimity, concentration, and sensory clarity, alongside shifts in self-perception and cathartic emotional release, often interacting with ongoing psychological challenges. Given the open-label, nonblinded design, these reports cannot be distinguished from expectancy-driven amplification; that tFUS increases baseline equanimity and scaffolds meditative capacities remains a hypothesis. Implementation was feasible but required logistical planning. Limitations include the absence of a sham control and of blinding, the resulting susceptibility to expectancy effects, the quasi-experimental design, reliance on self-reports, and lack of long-term follow-up. Future studies should use randomized sham-controlled designs, neurophenomenological methods, and dose-response parameters with MRI-guided targeting. These preliminary, hypothesis-generating findings establish feasibility and motivate controlled tests of tFUS in meditation training.",
-      "journal": "Neuroscience of consciousness",
+      "abstract": "BACKGROUND: Older adults with subjective cognitive decline (SCD) are at increased risk of future cognitive impairment and dementia, particularly Alzheimer\u2019s disease (AD). Blood\u2010based biomarkers provide a scalable approach to characterise underlying neurobiological processes and to monitor intervention effects in dementia prevention trials. Neurofilament light (NfL) is a sensitive but non\u2010specific marker of neurodegeneration that may be modifiable by lifestyle and psychosocial interventions. In contrast, phosphorylated tau 181 ( METHODS: SCD\u2010Well was an 8\u2010week observer\u2010blinded RCT with 6\u2010month follow\u2010up conducted within the Horizon 2020 Medit\u2010Ageing project. Participants were recruited 2017\u20102018 from memory clinics in France, Germany, Spain, and UK after fulfilling SCD research criteria and performing within the normal range on cognitive testing. 147 participants were included and were randomized to the Caring Mindfulness\u2010Based Approach for Seniors (CMBAS) or a structurally matched Health Self\u2010Management Program (HSMP). Plasma NfL and  RESULTS: For NfL, the visit\u2010by\u2010arm interaction was not statistically significant, and no significant changes were observed within either arm from V1 to V2. However, within the HSMP arm, NfL decreased significantly from V1 to V3 (\u22120.10, 95% CI \u22120.18 to \u22120.02), corresponding to a 10% reduction, while CMBAS showed a non\u2010significant 2% reduction. For  CONCLUSION: In older adults with SCD, a significant reduction in plasma NfL over 6 months was observed in HSMP group, suggesting a potential impact on non\u2010specific neurodegenerative processes. In contrast, ",
+      "journal": "Alzheimer's & Dementia",
       "year": 2026,
       "source_name": null,
       "excerpt": null,
@@ -246,249 +231,52 @@
       "matched_keywords": []
     },
     {
-      "title": "Mindfulness Techniques of U.S. Army Special Operations Surgeons.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43199782/",
-      "item_type": "paper",
-      "source_type": "pubmed",
-      "date_published": "2026-12-17T00:00:00",
-      "date_fetched": "2026-12-17T17:25:49.936389",
-      "doi": "10.55460/J.Spec.Oper.Med.2026.GU4O-3SWF",
-      "authors": [
-        {
-          "name": "Hannah Palmerton",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Saffanat Sumra",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Jacob Keith",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Beau Prey",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Ari Coopersmith",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Paul Gonzales",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Mike Weykamp",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "John McClellan",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Jason Bingham",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Carter Lebares",
-          "author_id": null,
-          "affiliation": null
-        }
-      ],
-      "abstract": "Up to 40% of General Surgery trainees experience burnout. Growing data suggest mindfulness-based interventions (MBIs) benefit burnout, stress, and performance in surgeons, yet uptake of MBIs remains low. U.S. Special Operations surgeons (SOSs) are a uniquely high-stress, high-performance population with uncharacterized stress management skills. In this mixed methods study, we aimed to further normalize MBIs and explicit cognitive training in surgery and explored if SOSs' advanced coping and leadership skills aligned with those derived from MBIs. This study involved an online survey and semi-structured interviews. The online survey was administered to all current, active-duty surgeons in Special Operations military units (N=20, nationally). In-person interviews were conducted with volunteer SOS to concept saturation (n=3). Descriptive statistics and conventional content analysis were used to analyze survey data. Interviews were coded and analyzed using an inductive and deductive thematic approach, identifying themes related to stress-mitigation techniques and mindfulness principles or skills. Thirteen SOSs (65% response rate) responded to the online survey: 23% had prior exposure to formal MBI training, and 61% perceived SOSs would benefit from MBIs. Analysis of interviews revealed three key themes: 1) SOS find MBI-associated cognitive skills critical for success, 2) their stress mitigation techniques map to MBI-associated cognitive skills, and 3) these skills are applied in novel ways to optimize individual and team performance. Our findings demonstrate that SOSs consider stress-management cognitive skills critical. These expert skills align with those from MBIs, and mindfulness-based mental rehearsal is essential for combat preparedness and performance.",
-      "journal": "Journal of special operations medicine : a peer reviewed journal for SOF medical professionals",
-      "year": 2026,
-      "source_name": null,
-      "excerpt": null,
-      "relevance_score": 0.0,
-      "matched_keywords": []
-    },
-    {
-      "title": "Somatic symptom change as a candidate process marker in online mindfulness-based self-help for emotional disorders: Secondary analyses of a randomized clinical trial.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43203264/",
-      "item_type": "paper",
-      "source_type": "pubmed",
-      "date_published": "2026-12-17T00:00:00",
-      "date_fetched": "2026-12-17T17:25:49.936562",
-      "doi": "10.1037/ccp0001045",
-      "authors": [
-        {
-          "name": "Jialu Jin",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Yanjuan Li",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Yi Zhang",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Chun Wang",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Jia Luo",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Yang Yu",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Chunxue Wang",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Qianwen Xu",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Pengchong Wang",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Junxuan Chen",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Stefan G Hofmann",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Xinghua Liu",
-          "author_id": null,
-          "affiliation": null
-        }
-      ],
-      "abstract": "OBJECTIVE: Somatic symptoms are common in emotional disorders and may provide clinically informative indicators during treatment. This study examined whether reductions in somatic symptom severity during facilitator-supported online mindfulness-based self-help were associated with improvements in anxiety-related and depression-related symptom severity and impairment. METHOD: Participants with emotional disorders ( RESULTS: Significant Group \u00d7 Time interactions indicated greater improvement with mindfulness-based self-help plus treatment as usual during treatment. Both hypothesized and reversed parallel-process latent growth curve models indicated coordinated changes in somatic symptoms and anxiety- and depression-related outcomes. Lagged b-path models showed positive prospective associations in both directions. Specific indirect effects through Week 5 somatic symptoms were tentative: The anxiety interval narrowly excluded zero but included zero in complete-case analysis; depression lagged models retained misfit. The corresponding reversed indirect effects were not supported. CONCLUSIONS: Somatic symptom change was coordinated with, and prospectively associated with, anxiety- and depression-related outcomes during supported online mindfulness-based self-help. These findings suggest that somatic symptom change may be clinically informative when assessing emotional outcomes. (PsycInfo Database Record (c) 2026 APA, all rights reserved).",
-      "journal": "Journal of consulting and clinical psychology",
-      "year": 2026,
-      "source_name": null,
-      "excerpt": null,
-      "relevance_score": 0.0,
-      "matched_keywords": []
-    },
-    {
-      "title": "Protocol for a randomised feasibility study on online mindfulness-based visualisation to treat visual overload in persistent postural perceptual dizziness.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43199098/",
-      "item_type": "paper",
-      "source_type": "pubmed",
-      "date_published": "2026-12-16T00:00:00",
-      "date_fetched": "2026-12-17T17:25:49.936721",
-      "doi": "10.1136/bmjopen-2026-124572",
-      "authors": [
-        {
-          "name": "Abbie Elizabeth Ewart",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Jasmin Charlton",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Sui Hsien Wong",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Diego Kaski",
-          "author_id": null,
-          "affiliation": null
-        }
-      ],
-      "abstract": "INTRODUCTION: Persistent postural perceptual dizziness (PPPD) is the leading cause of chronic dizziness, with symptoms frequently triggered during situations causing visual overload (eg, supermarket aisles, crowded spaces and riding an escalator). The current treatments include cognitive physical therapy and antidepressant medication to relieve anxiety and depression symptoms, but these do not directly target symptoms of visual overload. While the benefits of mindfulness on other neurological disorders characterised by visual disturbances (eg, visual snow syndrome) have been reported, the effects of mindfulness on visual symptoms associated with PPPD have not been explored. This paper will present the protocol of a two-arm parallel group randomised feasibility study, examining feasibility of recruitment, acceptability and potential benefits of a mindfulness-based visualisation intervention in PPPD. The primary objective of this study is to explore the feasibility of mindfulness-based visualisation as a treatment in visual subtypes across a cohort of patients with PPPD. METHODS AND ANALYSIS: 40 adult patients with PPPD with visual overload will be recruited, identified with the visual stimulation factor subtype from the Niigata questionnaire. Participants will be 1:1 randomised to weekly group mindfulness-based visualisation (intervention arm), delivered by a clinical hypnotherapist or the usual standard of care (control arm). Standard care consists of either cognitive behavioural therapy (CBT), vestibular rehabilitation therapy (VRT), medication or physiotherapy or a combination of these. Group mindfulness-based visualisation will be delivered in 1-hour sessions over 6 weeks, with supplementary 20-minute daily audio guides accessed online. We will collect outcomes related to the number of participants meeting eligibility criteria, recruitment rates, retained recruitment post randomisation, intervention adherence and intervention acceptability (via questionnaires and semi-structured interviews) and potential adverse events. Intervention outcomes combine both semi-quantitative and qualitative data, providing a comprehensive understanding of the intervention's impact. We will report descriptive statistics to analyse quantitative data as this is a feasibility study and not powered for inferential tests of significance. Qualitative data from patient feedback will be analysed using thematic analysis. This feasibility study will provide clinical outcome data to inform a larger pilot, randomised controlled study of mindfulness-based visualisation versus standard physiotherapy approaches for PPPD. TRIAL REGISTRATION NUMBER: NCT07950735 (ClinicalTrials.gov).",
-      "journal": "BMJ open",
-      "year": 2026,
-      "source_name": null,
-      "excerpt": null,
-      "relevance_score": 0.0,
-      "matched_keywords": []
-    },
-    {
-      "title": "Mindfulness in Relation to Adolescent and Young Adults with Cancer Psycho-Social Suffering: A Scoping Review.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43199385/",
-      "item_type": "paper",
-      "source_type": "pubmed",
-      "date_published": "2026-12-16T00:00:00",
-      "date_fetched": "2026-12-17T17:25:49.936751",
-      "doi": "10.1177/21565333261515916",
-      "authors": [
-        {
-          "name": "Jessica D Gaines Thompkins",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Kristen Rawlett",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Christina Lee",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Kim Mooney-Doyle",
-          "author_id": null,
-          "affiliation": null
-        }
-      ],
-      "abstract": "BACKGROUND: Adolescents and young adults (AYA) with cancer experience substantial psychosocial distress related to disruptions in developmental trajectories, treatment-related symptoms, and challenges in identity formation and peer relationships. Mindfulness-based interventions (MBIs) gained attention as potential strategies to address these concerns; however, the breadth and effectiveness of MBIs within AYA oncology populations are not well defined. OBJECTIVE: This scoping review aimed to characterize the existing literature on MBIs for adolescents aged 14-18 years with cancer, describe intervention characteristics, and identify gaps to guide future research and clinical applications. METHODS: A systematic search of eight databases was conducted for peer-reviewed studies published between 2010 and 2025. Eligible studies evaluated MBI-focused interventions delivered to adolescents with cancer. Data were extracted on study design, participant characteristics, intervention format, outcomes, feasibility, and acceptability. RESULTS: Twenty-seven studies met inclusion criteria, including randomized controlled trials, pilot studies, and systematic reviews. Interventions were delivered in in-person, digital, and hybrid formats, frequently adapted to accommodate developmental and treatment-related constraints. MBIs demonstrated high feasibility and acceptability, particularly in digitally delivered formats. Reported outcomes included reductions in anxiety, depression, attention difficulties, and perceived stress, as well as improvements in emotional regulation and quality of life. Nonetheless, heterogeneity in intervention protocols and outcome measures limited cross-study comparisons. Trauma-informed and culturally tailored digital interventions emerged as promising approaches. CONCLUSION: MBIs appear feasible and potentially beneficial for addressing psychosocial distress among adolescents with cancer. Future research should emphasize standardized outcome measures, adequately powered trials, and integration of trauma-informed, culturally responsive, and technology-enhanced approaches within pediatric oncology care.",
-      "journal": "Journal of adolescent and young adult oncology",
-      "year": 2026,
-      "source_name": null,
-      "excerpt": null,
-      "relevance_score": 0.0,
-      "matched_keywords": []
-    },
-    {
-      "title": "Mindfulness Meditation and Sleep, Stress, and Symptom Burden in Patients Undergoing Hemodialysis: A Randomized Controlled Trial.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43202546/",
+      "title": "Therapist Empathy in Youth Psychotherapy-Adaptation and Pilot Validation of a Questionnaire and Its Relation to Therapist Variables.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205983/",
       "item_type": "paper",
       "source_type": "pubmed",
       "date_published": "2026-12-17T00:00:00",
-      "date_fetched": "2026-12-17T17:25:49.936814",
-      "doi": "10.1111/hdi.70154",
+      "date_fetched": "2026-12-18T17:02:17.963397",
+      "doi": "10.1891/JCP-2025-0051",
       "authors": [
         {
-          "name": "Sevda \u015eahin",
+          "name": "Julia Kalmar",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Dilek Yildirim",
+          "name": "Ines Baumann",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Elena Schleiting",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Kerstin Ochs",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Eva Vonderlin",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Thomas Heidenreich",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Johannes Mander",
           "author_id": null,
           "affiliation": null
         }
       ],
-      "abstract": "BACKGROUND: This study aimed to examine the effect of a mindfulness meditation program on perceived stress, sleep quality, and symptom burden in patients receiving hemodialysis treatment. METHODS: This pretest-posttest randomized controlled experimental study was conducted between May and July 2026 in the dialysis units of four state hospitals located in the Turkish Republic of Northern Cyprus (TRNC). A total of 50 hemodialysis patients were enrolled and allocated to experimental (n\u2009=\u200925) and control (n\u2009=\u200925) groups through simple random allocation. The experimental group received a four-week structured mindfulness meditation program, while the control group continued routine care. Data were collected using a Personal Information Form, the 14-item Perceived Stress Scale (PSS-14), the Pittsburgh Sleep Quality Index (PSQI), and the Dialysis Symptom Index (DSI). Analysis of covariance (ANCOVA), controlling for baseline scores, was used to evaluate the between-group intervention effect. Following the intervention, the experimental group showed significant improvement in sleep quality and perceived stress. RESULTS: The total PSQI score decreased from 8.36\u2009\u00b1\u20092.68 to 7.09\u2009\u00b1\u20092.29 in the experimental group, with a significant group effect after controlling for baseline values (F\u2009=\u200935.6, p\u2009<\u20090.001, \u03b7 CONCLUSION: The absence of a significant change in the number of symptoms, together with the reduction in symptom burden, suggests that the intervention may reduce the perceived impact of symptoms on patients rather than the presence of the symptoms themselves. Mindfulness meditation may be considered a complementary nursing intervention that supports the psychosocial well-being and symptom management of hemodialysis patients. TRIAL REGISTRATION: ClinicalTrials.gov identifier: NCT07620990.",
-      "journal": "Hemodialysis international. International Symposium on Home Hemodialysis",
+      "abstract": "Properly validated measurements of therapist empathy are lacking. Thus, a sample of 66 trainee child and adolescent psychotherapists (mean = 29.3 years, 63 female) completed a German translation of the \"Empathy Scale for Social Workers\" , adapted to the psychotherapeutic context. A confirmatory factor analysis was conducted, followed by an exploratory factor analysis due to unsatisfactory results. Internal consistency was examined. Convergent validity was assessed through associations with self-rated self-compassion, mindfulness, and therapeutic presence; patient-rated therapeutic presence; and observer-rated therapeutic empathy. Results did not support the original three-factor structure but indicated a shorter two-factor version, the \"Empathy Scale for Social Workers-Psychotherapy Setting\" (ESSW-PT). Convergent validity was supported by significant positive correlations between the ESSW-PT and therapist-related measures. The ESSW-PT offers one of the first approaches to assessing therapist empathy. Further research with larger samples and comparisons to other empathy measures remains necessary.",
+      "journal": "Journal of cognitive psychotherapy",
       "year": 2026,
       "source_name": null,
       "excerpt": null,
@@ -496,37 +284,123 @@
       "matched_keywords": []
     },
     {
-      "title": "The role of morning awakening cortisol in obsessive-compulsive symptom changes after mindfulness training among young adults with childhood maltreatment.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43203243/",
+      "title": "Digital Environmental Enrichment for Dementia Prevention: the REMINDEr Randomized Controlled Study of an Online Multimodal Intervention.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43204190/",
       "item_type": "paper",
       "source_type": "pubmed",
-      "date_published": "2026-12-17T00:00:00",
-      "date_fetched": "2026-12-17T17:25:49.936878",
-      "doi": "10.1037/tra0002348",
+      "date_published": "2026-12-01T00:00:00",
+      "date_fetched": "2026-12-18T17:02:17.963449",
+      "doi": "10.1002/alz71967_004605",
       "authors": [
         {
-          "name": "Sojas Sameer Wagle",
+          "name": "Selina Stamer",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Quentin Moliterno",
+          "name": "Adrianna Lipska\u2010Dieck",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Mary Tresvalles",
+          "name": "Maxie Luft",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Diane Joss",
+          "name": "Olivia Braunholz",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Sabine C. Koch",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Ren\u00e9 Mauer",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Olga Klimecki",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Miranka Wirth",
           "author_id": null,
           "affiliation": null
         }
       ],
-      "abstract": "OBJECTIVES: Mindfulness-based interventions (MBIs) have shown therapeutic promise for obsessive-compulsive symptoms (OCS). This study aimed to investigate the role of morning awakening cortisol in the mechanism of MBI therapeutic effects for OCS. METHOD: This study analyzed areas under the curve of morning salivary cortisol collected as part of a mechanistic randomized clinical trial for young adults with childhood maltreatment, before and after an 8-week MBI ( RESULTS: Only the stress management education group showed a significant reduction in OCS ( CONCLUSIONS: Cortisol may play a mechanistic role in MBI's effects on OCS. Due to the small sample size and subclinical OCS severity, these findings should be interpreted with caution. (PsycInfo Database Record (c) 2026 APA, all rights reserved).",
-      "journal": "Psychological trauma : theory, research, practice and policy",
+      "abstract": "BACKGROUND: Multidomain or multimodal lifestyle interventions targeting multiple modifiable dementia risk factors are a core pillar of dementia risk reduction strategies (Rosenberg et al., 2020). Approaches that integrate simultaneous physical, cognitive, emotional, and social stimulation can be conceptualized as environmental enrichment. When delivered remotely, such digital environmental enrichment may increase accessibility, scalability, and inclusivity. The evidence for digital multimodal interventions and their multidomain effects in older adults remains limited. OBJECTIVE: The  RESULTS: Sixty\u2010eight participants were included in primary (mean age: \u223c69 years; \u223c80% women), and 57 in secondary analyses. Mean adherence was 80%, exceeding the pre\u2010defined feasibility benchmark. Secondary outcomes showed high feasibility, including reach (95%), retention (90%), and low dropout (9%). No serious adverse events occurred. No between\u2010group differences were observed in the SF\u201012 mental and physical well\u2010being post\u2010intervention. Small\u2010to\u2010moderate between\u2010group effect sizes were observed for the DOF\u2010BREVE\u2010SR post\u2010intervention, including the total score and psychological, social, and physical subdomains. CONCLUSION: The remotely delivered multimodal lifestyle intervention was feasible, safe, and well accepted in healthy older adults. Although no short\u2010term effects were observed on domain\u2010specific outcomes, enrichment\u2010sensitive outcomes indicated multidomain changes. These findings support digital environmental enrichment as a potentially scalable, accessible intervention strategy and may inform the design and evaluation of larger dementia risk reduction trials.",
+      "journal": "Alzheimer's & Dementia",
+      "year": 2026,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": []
+    },
+    {
+      "title": "\"That You're a Street Harassment Victim Is Such a Posh Girl Thing to Say\": Understanding Girls' Responses to Harassment Awareness Training.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207598/",
+      "item_type": "paper",
+      "source_type": "pubmed",
+      "date_published": "2026-12-18T00:00:00",
+      "date_fetched": "2026-12-18T17:02:17.963470",
+      "doi": "10.1177/08862605261500459",
+      "authors": [
+        {
+          "name": "Mischa Dekker",
+          "author_id": null,
+          "affiliation": null
+        }
+      ],
+      "abstract": "This article shows how the meanings that girls attach to the identity of the street harassment victim vary across intersectional social positions, and how these meanings inform their responses to awareness training on this form of gender-based violence. Drawing on ethnographic observation of 13 sessions in French high schools and interviews with students, trainers, and school staff, it addresses a question central to scholarship on awareness training: why do target groups engage differently with the same intervention across social contexts? The analysis examines why reactions were more often antagonistic among racialized minority girls in disadvantaged contexts than among mostly White girls in more affluent settings. In a context where street harassment is widely associated with migration and racialized minority men, claiming victimhood carried distinct social implications. For racialized minority girls, endorsing the trainers' message risked reinforcing stigmatizing narratives about their male peers, creating a solidarity dilemma that constrained identification with the victim position. White girls, by contrast, could more readily adopt this position when harassment was framed as perpetrated by \"Other\" men elsewhere. The findings show that access to the victim identity is not only about recognizing one's own experiences but depends on whether violence is understood as committed by \"Others\" or by peers. It further suggests that prevention strategies focused narrowly on street harassment can unevenly distribute the possibility of claiming victimhood, highlighting the value of broader approaches to gender-based violence.",
+      "journal": "Journal of interpersonal violence",
+      "year": 2026,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": []
+    },
+    {
+      "title": "Mind-Body Intervention-Induced Brain Changes in the Aging Population: a Systematic Review of Structural and Functional Neuroimaging Findings.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43203304/",
+      "item_type": "paper",
+      "source_type": "pubmed",
+      "date_published": "2026-12-17T00:00:00",
+      "date_fetched": "2026-12-18T17:02:17.963494",
+      "doi": "10.1007/s11065-026-09724-7",
+      "authors": [
+        {
+          "name": "Ashley Xin Hao",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Ruohan Feng",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Anna Luiza Guimar\u00e3es",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Paul Verhaeghen",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Adam George Turnbull",
+          "author_id": null,
+          "affiliation": null
+        }
+      ],
+      "abstract": "Mind-body interventions (MBIs) such as meditation, yoga, and Tai Chi have been widely studied for their potential to support healthy aging. While MBIs show promise for improving behavioral outcomes, the underlying neural mechanisms remain poorly understood. Neuroimaging offers a means for identifying how MBIs may influence large-scale brain networks and potential mechanisms of change. This review synthesized current evidence on how MBIs affect brain structure and function in older adults, emphasizing both emerging patterns and methodological limitations. Following PRISMA guidelines and a preregistered protocol ( https://doi.org/10.17605/OSF.IO/QE3AM ), we searched PubMed, Embase, Scopus, and ProQuest through August 2025 for RCTs evaluating MBIs in older adults (aged\u2009\u2265\u200950 years). Eligible reports included those reporting structural or functional neuroimaging outcomes. A total of 61 reports (46 RCTs) were included in the (sample mean ages ranged from approximately 54 to 80 years; overall mean\u2009=\u200968.75 years). Across studies, MBIs were associated with changes in both structural and functional measures, most consistently in prefrontal regions and prefrontal connectivity with memory- and emotion-related systems. These neural changes were often accompanied by positive changes in cognition, emotional regulation, and physical function. However, MBI fidelity and RCT quality varied; many studies did not identify direct links between neuroimaging and behavioral outcomes, and few studies pre-registered clear, directional neuroimaging hypotheses. MBIs may promote neural adaptations that support cognitive, emotional, physical resilience in older adults, but findings remain tentative due to heterogeneity of measures and weak evidence for brain-behavioral coupling. Future studies should employ standardized protocols, rigorous adherence monitoring, and pre-registered imaging analyses to confirm mechanisms, examine dose-response relationships, and establish sensitivity/specificity to different populations and MBI types.",
+      "journal": "Neuropsychology review",
       "year": 2026,
       "source_name": null,
       "excerpt": null,
