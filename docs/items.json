@@ -1,43 +1,17 @@
 {
-  "generated_at": "2026-12-18T17:02:18.561259",
+  "generated_at": "2026-12-19T16:13:04.454732",
   "papers": [
     {
-      "title": "Feasibility, Usability, and Acceptability of a Mindful Self-Compassion Virtual Reality Intervention for Young Adults on Dialysis in New Zealand: Single-Arm, Mixed Methods Pilot Feasibility Study.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43204778/",
+      "title": "Correction: Correction: The effect of mindfulness on the inflammatory, psychological and biomechanical domains of adult patients with low back pain: A randomized controlled clinical trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210733/",
       "item_type": "paper",
       "source_type": "pubmed",
-      "date_published": "2026-12-17T00:00:00",
-      "date_fetched": "2026-12-18T17:02:17.963112",
-      "doi": "10.2196/99283",
-      "authors": [
-        {
-          "name": "Kavitha Jaganathan",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Anna Serlachius",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Katie Babbott",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Fredric Doss",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Mark R Marshall",
-          "author_id": null,
-          "affiliation": null
-        }
-      ],
-      "abstract": "BACKGROUND: Young adults undergoing dialysis in New Zealand often experience poor mental well-being, low self-efficacy, and psychosocial stress related to chronic kidney disease and intensive treatment schedules. Virtual reality (VR) is emerging as a novel intervention that offers an immersive platform for delivering therapeutic interventions. Mindful self-compassion (MSC) interventions promote self-kindness, mindfulness, and emotional resilience. OBJECTIVE: The main objective of this study was to evaluate the feasibility, usability, and acceptability of a mindful self-compassion-based virtual reality (MSC-VR) intervention for young adults on dialysis in New Zealand. METHODS: The study was a single-arm mixed methods feasibility study. A total of 7 participants aged 18 to 24 years were recruited to participate in an MSC-VR group session. The intervention integrated guided mindfulness practices, self-compassion exercises, and reflective activities delivered in a VR environment. Feasibility indicators included recruitment, retention, adherence to the intervention, and monitoring of adverse events. Usability and acceptability were assessed using the System Usability Scale (SUS), behavioral usage metrics, and qualitative feedback collected from participants following the session. Secondary outcomes included mindfulness and well-being, measured using the Five Facet Mindfulness Questionnaire-Short Form (FFMQ-15) and the World Health Organization-Five Well-Being Index (WHO-5), administered before and after the intervention. RESULTS: Recruitment was challenging among young adults undergoing dialysis, likely to reflect the considerable treatment burden and fatigue experienced by this clinically vulnerable population. Of the 7 participants recruited, 6 completed the intervention (85.7% retention). The mean SUS score was 88.75 (SD 11.37), indicating high perceived usability. The WHO-5 well-being score showed some evidence of improvement, while the FFMQ-15 facet scores were more mixed, although none of the changes reached statistical significance. Minor adverse effects were reported by 2 participants, including temporary eye strain and dizziness during the familiarization session. Qualitative feedback indicated strong engagement with the VR experience and highlighted the importance of culturally responsive content, further personalization, and interactive features. Overall, the findings provide some promising preliminary insights into the usability and acceptability of the MSC-VR intervention. However, recruitment challenges limit the study's feasibility, and a larger controlled study is needed to evaluate intervention effectiveness. CONCLUSIONS: This small exploratory feasibility study suggests that the MSC-VR intervention may be usable and acceptable for young adults undergoing dialysis, although recruitment of this population remains a significant challenge. Given the small sample size, the findings are preliminary, and no conclusions can be drawn about efficacy. Future research should incorporate formal M\u0101ori and Pacific co-design to strengthen the cultural relevance, acceptability, and implementation of the intervention.",
-      "journal": "JMIR formative research",
+      "date_published": "2026-01-01T00:00:00",
+      "date_fetched": "2026-12-19T16:13:03.719545",
+      "doi": "10.1371/journal.pone.0364662",
+      "authors": [],
+      "abstract": "[This corrects the article DOI: 10.1371/journal.pone.0325596.].",
+      "journal": "PloS one",
       "year": 2026,
       "source_name": null,
       "excerpt": null,
@@ -45,185 +19,47 @@
       "matched_keywords": []
     },
     {
-      "title": "A Hybrid Mindfulness Intervention is Acceptable and Shows Decreases in Stress and Systolic Blood Pressure Among Black Women at Elevated Risk of Colon Cancer.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43208961/",
-      "item_type": "paper",
-      "source_type": "pubmed",
-      "date_published": "2026-12-18T00:00:00",
-      "date_fetched": "2026-12-18T17:02:17.963148",
-      "doi": "10.1158/1940-6207.CAPR-26-0228",
-      "authors": [
-        {
-          "name": "Aatika Quadri",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Alyshia Hamm",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Garcelle Renaud",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Diana Buitrago",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Jasmin Searcy",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Veronica Womack",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Andy Estrada",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Adriana Garcia",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Saba Nadeem",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Patricia G Wolf",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Mark B Lockwood",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Keith Naylor",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Zhengjia Chen",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Emily Booms",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Betina Yanez",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Alana Biggers",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Lisa Tussing-Humphreys",
-          "author_id": null,
-          "affiliation": null
-        }
-      ],
-      "abstract": "Black women experience a disproportionate burden of colorectal cancer (CRC), and chronic stress may contribute to CRC risk through neuroendocrine, inflammatory, metabolic, and microbial pathways. Mindfulness is a promising stress-reduction strategy, but its feasibility in Black women at elevated CRC risk is understudied. We evaluated the feasibility and acceptability of an 8-week hybrid mindfulness intervention and explored changes in stress-related, cardiometabolic, lifestyle, and gut microbiome outcomes. This single-arm feasibility pilot enrolled Black women aged 45-65 years with a recent colorectal adenoma, moderate-to-high perceived stress, and residence in a high-stress Chicago community. The intervention combined weekly synchronous mindfulness sessions with asynchronous web-based content. Feasibility outcomes included recruitment, retention, attendance, engagement, and acceptability. Of 101 women assessed through electronic health record screening, 24 consented, 22 completed baseline assessments, and 20 completed post-intervention assessments, yielding 83% retention. Among women who completed screening and were confirmed eligible, 63% enrolled. Synchronous attendance averaged 69.7%; mean asynchronous engagement was 29.27 minutes per participant-week, with 48.8% meeting the weekly engagement threshold. Acceptability was high (89.3%-100%). Perceived stress decreased significantly (22.55\u00b15.29 to 14.10\u00b16.24; mean change, -8.45\u00b15.50; p<0.001; Cohen's d=-1.54), as did systolic blood pressure (-9.28 mmHg; p=0.004). No significant changes were observed in other biomarkers, diet, physical activity, or gut microbiome outcomes. The intervention was acceptable with high retention, although recruitment and sustained engagement were challenging. Larger controlled trials with refined recruitment and engagement strategies are warranted.",
-      "journal": "Cancer prevention research (Philadelphia, Pa.)",
-      "year": 2026,
-      "source_name": null,
-      "excerpt": null,
-      "relevance_score": 0.0,
-      "matched_keywords": []
-    },
-    {
-      "title": "Can Non\u2010pharmacological Interventions Change Levels of Neurofilament Light and Phosphorylated\u2010tau in Older Adults At Risk of Dementia?",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43183852/",
+      "title": "Experiences of emotional distress and change in a 12-week digital mind-body wellness program (eMPower): A qualitative descriptive study nested within a randomized controlled trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197737/",
       "item_type": "paper",
       "source_type": "pubmed",
       "date_published": "2026-12-01T00:00:00",
-      "date_fetched": "2026-12-18T17:02:17.963260",
-      "doi": "10.1002/alz71966_004334",
+      "date_fetched": "2026-12-19T16:13:03.719682",
+      "doi": "10.1371/journal.pdig.0001874",
       "authors": [
         {
-          "name": "Lehan\u00e9 maria Masebo",
+          "name": "Emily Johnson",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Tim Whitfield",
+          "name": "Serena Isley",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Harriet Demnitz\u2010King",
+          "name": "Shaina Corrick",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Natalie Marchant",
+          "name": "Jude Spiers",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Amanda Heslegrave",
+          "name": "Puneeta Tandon",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "G\u00e9raldine Poisnel",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Antoine Lutz",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Eric Frison",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Miranka Wirth",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Abdul Hye",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Frank Jessen",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Nicholas J. Ashton",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Henrik Zetterberg",
+          "name": "Ashley Hyde",
           "author_id": null,
           "affiliation": null
         }
       ],
-      "abstract": "BACKGROUND: Older adults with subjective cognitive decline (SCD) are at increased risk of future cognitive impairment and dementia, particularly Alzheimer\u2019s disease (AD). Blood\u2010based biomarkers provide a scalable approach to characterise underlying neurobiological processes and to monitor intervention effects in dementia prevention trials. Neurofilament light (NfL) is a sensitive but non\u2010specific marker of neurodegeneration that may be modifiable by lifestyle and psychosocial interventions. In contrast, phosphorylated tau 181 ( METHODS: SCD\u2010Well was an 8\u2010week observer\u2010blinded RCT with 6\u2010month follow\u2010up conducted within the Horizon 2020 Medit\u2010Ageing project. Participants were recruited 2017\u20102018 from memory clinics in France, Germany, Spain, and UK after fulfilling SCD research criteria and performing within the normal range on cognitive testing. 147 participants were included and were randomized to the Caring Mindfulness\u2010Based Approach for Seniors (CMBAS) or a structurally matched Health Self\u2010Management Program (HSMP). Plasma NfL and  RESULTS: For NfL, the visit\u2010by\u2010arm interaction was not statistically significant, and no significant changes were observed within either arm from V1 to V2. However, within the HSMP arm, NfL decreased significantly from V1 to V3 (\u22120.10, 95% CI \u22120.18 to \u22120.02), corresponding to a 10% reduction, while CMBAS showed a non\u2010significant 2% reduction. For  CONCLUSION: In older adults with SCD, a significant reduction in plasma NfL over 6 months was observed in HSMP group, suggesting a potential impact on non\u2010specific neurodegenerative processes. In contrast, ",
-      "journal": "Alzheimer's & Dementia",
+      "abstract": "Emotional distress, including anxiety, depression, grief, and trauma, is common but often overlooked among adults living with chronic physical conditions, and few scalable interventions address this layered emotional burden. This qualitative study explored participants' experiences of emotional distress and perceived change during eMPower, a 12-week digital mind-body intervention comprising breathwork, meditation, mindful movement, and acceptance and commitment therapy (ACT)-informed content, evaluated in a three-arm randomized controlled trial. A qualitative descriptive approach was used. Twenty-six participants who had completed the intervention were purposively sampled from the trial's post-program interview dataset for variation in chronic condition, trial arm, sex, and baseline mental health symptoms. Semi-structured interviews were analyzed using reflexive thematic analysis to identify shared and divergent experiences of emotional distress, engagement, and perceived impact. Participants described the emotional toll of chronic illness, often compounded by caregiving, grief, and life instability. Three primary themes were generated: i) Living with chronic illness: A constant emotional undercurrent; ii) Building emotional agility through mind-body practices; and iii) When wellness isn't easy: Emotional strain, digital fatigue, and disrupted routines. A fourth, less prominent theme, iv) Check-ins: An added layer of human support, captured the perceived value of weekly check-ins for connection, structure, and encouragement. Across themes, participants described how breathwork, meditation, and reflection supported emotional processing and fostered a renewed sense of agency. Participants' accounts suggest that digital mind-body interventions may be experienced as addressing unmet emotional needs among people living with chronic illness. While barriers such as fatigue and life stressors limited engagement for some, others described the program as emotionally transformative. These findings underscore the value of flexible interventions integrating psychological and somatic content reflecting the lived realities of chronic illness.",
+      "journal": "PLOS digital health",
       "year": 2026,
       "source_name": null,
       "excerpt": null,
@@ -231,133 +67,22 @@
       "matched_keywords": []
     },
     {
-      "title": "Therapist Empathy in Youth Psychotherapy-Adaptation and Pilot Validation of a Questionnaire and Its Relation to Therapist Variables.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43205983/",
-      "item_type": "paper",
-      "source_type": "pubmed",
-      "date_published": "2026-12-17T00:00:00",
-      "date_fetched": "2026-12-18T17:02:17.963397",
-      "doi": "10.1891/JCP-2025-0051",
-      "authors": [
-        {
-          "name": "Julia Kalmar",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Ines Baumann",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Elena Schleiting",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Kerstin Ochs",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Eva Vonderlin",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Thomas Heidenreich",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Johannes Mander",
-          "author_id": null,
-          "affiliation": null
-        }
-      ],
-      "abstract": "Properly validated measurements of therapist empathy are lacking. Thus, a sample of 66 trainee child and adolescent psychotherapists (mean = 29.3 years, 63 female) completed a German translation of the \"Empathy Scale for Social Workers\" , adapted to the psychotherapeutic context. A confirmatory factor analysis was conducted, followed by an exploratory factor analysis due to unsatisfactory results. Internal consistency was examined. Convergent validity was assessed through associations with self-rated self-compassion, mindfulness, and therapeutic presence; patient-rated therapeutic presence; and observer-rated therapeutic empathy. Results did not support the original three-factor structure but indicated a shorter two-factor version, the \"Empathy Scale for Social Workers-Psychotherapy Setting\" (ESSW-PT). Convergent validity was supported by significant positive correlations between the ESSW-PT and therapist-related measures. The ESSW-PT offers one of the first approaches to assessing therapist empathy. Further research with larger samples and comparisons to other empathy measures remains necessary.",
-      "journal": "Journal of cognitive psychotherapy",
-      "year": 2026,
-      "source_name": null,
-      "excerpt": null,
-      "relevance_score": 0.0,
-      "matched_keywords": []
-    },
-    {
-      "title": "Digital Environmental Enrichment for Dementia Prevention: the REMINDEr Randomized Controlled Study of an Online Multimodal Intervention.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43204190/",
-      "item_type": "paper",
-      "source_type": "pubmed",
-      "date_published": "2026-12-01T00:00:00",
-      "date_fetched": "2026-12-18T17:02:17.963449",
-      "doi": "10.1002/alz71967_004605",
-      "authors": [
-        {
-          "name": "Selina Stamer",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Adrianna Lipska\u2010Dieck",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Maxie Luft",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Olivia Braunholz",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Sabine C. Koch",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Ren\u00e9 Mauer",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Olga Klimecki",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Miranka Wirth",
-          "author_id": null,
-          "affiliation": null
-        }
-      ],
-      "abstract": "BACKGROUND: Multidomain or multimodal lifestyle interventions targeting multiple modifiable dementia risk factors are a core pillar of dementia risk reduction strategies (Rosenberg et al., 2020). Approaches that integrate simultaneous physical, cognitive, emotional, and social stimulation can be conceptualized as environmental enrichment. When delivered remotely, such digital environmental enrichment may increase accessibility, scalability, and inclusivity. The evidence for digital multimodal interventions and their multidomain effects in older adults remains limited. OBJECTIVE: The  RESULTS: Sixty\u2010eight participants were included in primary (mean age: \u223c69 years; \u223c80% women), and 57 in secondary analyses. Mean adherence was 80%, exceeding the pre\u2010defined feasibility benchmark. Secondary outcomes showed high feasibility, including reach (95%), retention (90%), and low dropout (9%). No serious adverse events occurred. No between\u2010group differences were observed in the SF\u201012 mental and physical well\u2010being post\u2010intervention. Small\u2010to\u2010moderate between\u2010group effect sizes were observed for the DOF\u2010BREVE\u2010SR post\u2010intervention, including the total score and psychological, social, and physical subdomains. CONCLUSION: The remotely delivered multimodal lifestyle intervention was feasible, safe, and well accepted in healthy older adults. Although no short\u2010term effects were observed on domain\u2010specific outcomes, enrichment\u2010sensitive outcomes indicated multidomain changes. These findings support digital environmental enrichment as a potentially scalable, accessible intervention strategy and may inform the design and evaluation of larger dementia risk reduction trials.",
-      "journal": "Alzheimer's & Dementia",
-      "year": 2026,
-      "source_name": null,
-      "excerpt": null,
-      "relevance_score": 0.0,
-      "matched_keywords": []
-    },
-    {
-      "title": "\"That You're a Street Harassment Victim Is Such a Posh Girl Thing to Say\": Understanding Girls' Responses to Harassment Awareness Training.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43207598/",
+      "title": "Convergences in the study of the bandwidth and neural basis of visual awareness.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211430/",
       "item_type": "paper",
       "source_type": "pubmed",
       "date_published": "2026-12-18T00:00:00",
-      "date_fetched": "2026-12-18T17:02:17.963470",
-      "doi": "10.1177/08862605261500459",
+      "date_fetched": "2026-12-19T16:13:03.719789",
+      "doi": "10.1016/j.visres.2026.108928",
       "authors": [
         {
-          "name": "Mischa Dekker",
+          "name": "Michael A Cohen",
           "author_id": null,
           "affiliation": null
         }
       ],
-      "abstract": "This article shows how the meanings that girls attach to the identity of the street harassment victim vary across intersectional social positions, and how these meanings inform their responses to awareness training on this form of gender-based violence. Drawing on ethnographic observation of 13 sessions in French high schools and interviews with students, trainers, and school staff, it addresses a question central to scholarship on awareness training: why do target groups engage differently with the same intervention across social contexts? The analysis examines why reactions were more often antagonistic among racialized minority girls in disadvantaged contexts than among mostly White girls in more affluent settings. In a context where street harassment is widely associated with migration and racialized minority men, claiming victimhood carried distinct social implications. For racialized minority girls, endorsing the trainers' message risked reinforcing stigmatizing narratives about their male peers, creating a solidarity dilemma that constrained identification with the victim position. White girls, by contrast, could more readily adopt this position when harassment was framed as perpetrated by \"Other\" men elsewhere. The findings show that access to the victim identity is not only about recognizing one's own experiences but depends on whether violence is understood as committed by \"Others\" or by peers. It further suggests that prevention strategies focused narrowly on street harassment can unevenly distribute the possibility of claiming victimhood, highlighting the value of broader approaches to gender-based violence.",
-      "journal": "Journal of interpersonal violence",
+      "abstract": "Over the past few decades, two debates have been a primary focus of consciousness research. The first debate focuses on understanding how much observers are aware of at any given moment. In this case, researchers are divided between those who think conscious perception is rich and detailed and those who think it is surprisingly sparse, with far less information reaching awareness than we typically assume. The second debate focuses on identifying the neural mechanisms supporting conscious processing. In this case, the debate has centered on whether the neural basis of consciousness lies primarily in posterior cortex or depends critically on frontal regions. Both debates have generated substantial empirical work and genuine evidence on both sides, without clear resolution. In recent years, however, findings from a range of paradigms and methods have begun pointing toward middle-ground positions that do not map neatly onto either side of either debate. The goal of this review is to examine recent findings that bear on these issues and consider what they collectively suggest about a possible convergence between positions that have long seemed irreconcilable.",
+      "journal": "Vision research",
       "year": 2026,
       "source_name": null,
       "excerpt": null,
@@ -365,42 +90,73 @@
       "matched_keywords": []
     },
     {
-      "title": "Mind-Body Intervention-Induced Brain Changes in the Aging Population: a Systematic Review of Structural and Functional Neuroimaging Findings.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43203304/",
+      "title": "Near-Death Experiences and Near-death-like Experiences: A Comparative Synthesis and Implications for Their Interpretation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210706/",
       "item_type": "paper",
       "source_type": "pubmed",
-      "date_published": "2026-12-17T00:00:00",
-      "date_fetched": "2026-12-18T17:02:17.963494",
-      "doi": "10.1007/s11065-026-09724-7",
+      "date_published": "2026-12-18T00:00:00",
+      "date_fetched": "2026-12-19T16:13:03.719817",
+      "doi": "10.1177/00302228261518480",
       "authors": [
         {
-          "name": "Ashley Xin Hao",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Ruohan Feng",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Anna Luiza Guimar\u00e3es",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Paul Verhaeghen",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Adam George Turnbull",
+          "name": "Patrizio Tressoldi",
           "author_id": null,
           "affiliation": null
         }
       ],
-      "abstract": "Mind-body interventions (MBIs) such as meditation, yoga, and Tai Chi have been widely studied for their potential to support healthy aging. While MBIs show promise for improving behavioral outcomes, the underlying neural mechanisms remain poorly understood. Neuroimaging offers a means for identifying how MBIs may influence large-scale brain networks and potential mechanisms of change. This review synthesized current evidence on how MBIs affect brain structure and function in older adults, emphasizing both emerging patterns and methodological limitations. Following PRISMA guidelines and a preregistered protocol ( https://doi.org/10.17605/OSF.IO/QE3AM ), we searched PubMed, Embase, Scopus, and ProQuest through August 2025 for RCTs evaluating MBIs in older adults (aged\u2009\u2265\u200950 years). Eligible reports included those reporting structural or functional neuroimaging outcomes. A total of 61 reports (46 RCTs) were included in the (sample mean ages ranged from approximately 54 to 80 years; overall mean\u2009=\u200968.75 years). Across studies, MBIs were associated with changes in both structural and functional measures, most consistently in prefrontal regions and prefrontal connectivity with memory- and emotion-related systems. These neural changes were often accompanied by positive changes in cognition, emotional regulation, and physical function. However, MBI fidelity and RCT quality varied; many studies did not identify direct links between neuroimaging and behavioral outcomes, and few studies pre-registered clear, directional neuroimaging hypotheses. MBIs may promote neural adaptations that support cognitive, emotional, physical resilience in older adults, but findings remain tentative due to heterogeneity of measures and weak evidence for brain-behavioral coupling. Future studies should employ standardized protocols, rigorous adherence monitoring, and pre-registered imaging analyses to confirm mechanisms, examine dose-response relationships, and establish sensitivity/specificity to different populations and MBI types.",
-      "journal": "Neuropsychology review",
+      "abstract": "Near-death experiences (NDEs) are usually reported after life-threatening or perceived life-threatening events, but phenomenologically similar near-death-like (NDE-like) experiences also arise without life threat, including during syncope, meditation, hypnosis, and psychedelic states. Treating these labels as study-level conventions because crisis and threat criteria are applied inconsistently, we examine differences in phenomenology, psychological correlates, and aftereffects. The largest retrospective survey, a mixed-methods study, and a within-person psychedelic comparison indicate broad overlap in commonly sampled features. Encounters with deceased persons or spiritual entities appeared in 34.7% of NDE accounts but in none of the 25 NDE-like accounts in one exploratory study; a single-case comparison found life review, deceased encounters, and a point of no return only in the NDE. No study tested equivalence, samples were largely self-selected and retrospective, and measurement invariance remains untested, cautioning against claims of phenomenological identity. We analyze implications for neurophysiological, psychological, evolutionary, and metaphysical interpretations and outline priorities for prospective research.",
+      "journal": "Omega",
+      "year": 2026,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": []
+    },
+    {
+      "title": "Non-deceptive placebo revisited: hypnosis, set, setting, and sensate activation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197928/",
+      "item_type": "paper",
+      "source_type": "pubmed",
+      "date_published": "2026-12-16T00:00:00",
+      "date_fetched": "2026-12-19T16:13:03.719875",
+      "doi": "10.1080/00029157.2026.2767555",
+      "authors": [
+        {
+          "name": "Jon K Amundson",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Marc W Ross",
+          "author_id": null,
+          "affiliation": null
+        }
+      ],
+      "abstract": "This article revisits the longstanding relationship between hypnosis and the placebo effect, framing hypnosis as a therapeutic process fundamentally intertwined with placebo dynamics. Drawing on Kirsch's response expectancy theory, Wickramasekera's conditioned response model, and contemporary neuroscience, we argue that hypnosis functions as a ",
+      "journal": "The American journal of clinical hypnosis",
+      "year": 2026,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": []
+    },
+    {
+      "title": "Shared and Unique Predictors of Depressive Symptoms and Wellbeing Among Adults with Spinal Cord Injury.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211863/",
+      "item_type": "paper",
+      "source_type": "pubmed",
+      "date_published": "2026-12-18T00:00:00",
+      "date_fetched": "2026-12-19T16:13:03.719992",
+      "doi": "10.1016/j.apmr.2026.12.006",
+      "authors": [
+        {
+          "name": "Muna Bhattarai",
+          "author_id": null,
+          "affiliation": null
+        }
+      ],
+      "abstract": "OBJECTIVES: To identify the shared and unique predictors of depressive symptoms and psychological wellbeing among individuals with spinal cord injury (SCI). DESIGN: Cross-sectional study. SETTING: An online Qualtrics survey was distributed across the United States through the North American Spinal Cord Consortium and the Spinal Cord Injury and Disability Research Center at TIRR Memorial Hermann. PARTICIPANTS: 431 adults living with SCI for at least six months. INTERVENTION: n/a MAIN OUTCOME MEASURES: Participants completed a set of standardized self-reported questionnaires assessing demographic and injury-related characteristics, secondary health conditions, pain interference, mindfulness, self-efficacy, resilience, self-management, psychological wellbeing, and depressive symptoms. Multivariate multiple regression and hierarchical regression analyses were performed to identify the shared and unique predictors of depressive symptoms and wellbeing. RESULTS: In multivariate multiple regression, the independent variables collectively contributed to depressive symptoms and wellbeing. However, univariate hierarchical regression analyses revealed that mindfulness was the only unique predictor of depressive symptoms, while self-efficacy, resilience, and self-management behaviors significantly contributed to wellbeing. Among injury-related variables, pain interference emerged as a shared predictor of both mental health outcomes. CONCLUSION: This study provides empirical support for the dual-continua model of mental health by demonstrating that low levels of depression do not necessarily correspond to high levels of wellbeing, and that the two outcomes are influenced by different factors. The results underscore the importance of interventions that not only alleviate depressive symptoms but also foster wellbeing to improve overall mental health among individuals living with SCI.",
+      "journal": "Archives of physical medicine and rehabilitation",
       "year": 2026,
       "source_name": null,
       "excerpt": null,
