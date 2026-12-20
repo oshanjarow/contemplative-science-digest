@@ -1,65 +1,109 @@
 {
-  "generated_at": "2026-12-19T16:13:04.454732",
+  "generated_at": "2026-12-20T16:29:30.412490",
   "papers": [
     {
-      "title": "Correction: Correction: The effect of mindfulness on the inflammatory, psychological and biomechanical domains of adult patients with low back pain: A randomized controlled clinical trial.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43210733/",
+      "title": "Tailoring digital mindfulness for clinician burnout: a mixed-methods analysis of engagement and feasibility across healthcare professionals",
+      "url": "https://www.semanticscholar.org/paper/88641ef6b13497fb11d92421323df6710df41c4b",
+      "item_type": "paper",
+      "source_type": "semantic_scholar",
+      "date_published": "2026-12-15T00:00:00",
+      "date_fetched": "2026-12-20T16:28:28.440233",
+      "doi": "10.3389/fdgth.2026.1968626",
+      "authors": [
+        {
+          "name": "Lia Antico",
+          "author_id": "49962408",
+          "affiliation": null
+        },
+        {
+          "name": "Jack Beattie",
+          "author_id": "2601169510",
+          "affiliation": null
+        },
+        {
+          "name": "Hannah E. Bedrosian",
+          "author_id": "2577109383",
+          "affiliation": null
+        },
+        {
+          "name": "Denish Gunawan",
+          "author_id": "2600696455",
+          "affiliation": null
+        },
+        {
+          "name": "J. Brewer",
+          "author_id": "10686504",
+          "affiliation": null
+        }
+      ],
+      "abstract": "\n \n Clinician burnout is pervasive in the United States healthcare workforce. Clinician burnout negatively impacts patient safety, quality of care, and clinician wellbeing, while leading to major institutional and economic costs. Mindfulness-based interventions (MBIs) are a promising solution for addressing clinician burnout, but many MBIs lack feasibility and practicality for clinicians. This study addresses these challenges by evaluating a brief, digitally-delivered MBI developed with clinician input that has previously been associated with a reduction in burnout. It employs a mixed-methods design to examine clinician-reported feasibility and engagement across clinical roles.\n \n \n \n This MBI is a self-paced digital program with a total completion time of 2.5\u2005h. It was developed iteratively with clinician input and focuses on identifying and altering unhelpful habit loops through reinforcement learning. This mixed-methods study evaluates responses from two online surveys administered to 47 physicians, 29 resident physicians, 27 nurses, and 9 nurse practitioners who completed the MBI. Qualitative data were analyzed using framework analysis.\n \n \n \n Quantitative results showed that the nurses as well as the group composed of physicians and nurse practitioners repeated more modules than residents, residents preferred faster module speeds, and program engagement declined over time in all groups. All groups preferred new content related to emotional intelligence and maladaptive perfectionism. Qualitative results showed that participants took advantage of the flexible format and generally found the program to be accessible, relevant, and practical, but the time commitment and other logistical challenges appeared as barriers to engagement. Participants suggested future improvements including visual aids, adjustable audio speed, shorter modules, better integration of guided meditations, and expanded content scope.\n \n \n \n The findings suggest that clinicians generally view the intervention as accessible and relevant to their profession needs. Still, engagement and feedback varied by role and career stage, reinforcing the importance of adapting content and format to different clinician groups. Overall, these findings underscore the importance of flexibility and personalization in designing mindfulness interventions to effectively address clinician burnout. This work will help to inform the future development of scalable interventions for clinician burnout.\n \n \n \n \n ClinicalTrials.gov NCT06145425;\n https://clinicaltrials.gov/study/NCT06145425\n .\n \n",
+      "journal": "Frontiers in Digital Health",
+      "year": 2026,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": []
+    },
+    {
+      "title": "Using metaphors to modify the cognitive-attentional syndrome across psychiatric disorders: Clinical applications of metacognitive therapy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43214250/",
+      "item_type": "paper",
+      "source_type": "pubmed",
+      "date_published": "2026-12-20T00:00:00",
+      "date_fetched": "2026-12-20T16:29:29.777419",
+      "doi": "10.5662/wjm.125124",
+      "authors": [
+        {
+          "name": "Sedat Batmaz",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Ali Ercan Alt\u0131n\u00f6z",
+          "author_id": null,
+          "affiliation": null
+        }
+      ],
+      "abstract": "Metacognitive therapy (MCT) conceptualizes persistent psychological distress maintained by maladaptive cognitive regulation, and captured in the cognitive-attentional syndrome (CAS). Across psychiatric disorders, the CAS includes perseverative thinking, threat monitoring, maladaptive coping strategies, and dysfunctional metacognitive beliefs. Metaphors are widely leveraged in psychotherapy, but their psychiatric application is frequently intuitive and insufficiently linked to a defined maintaining mechanism. This narrative clinical minireview proposes a novel formulation-led framework for selecting metaphors based on the dominant CAS process rather than on diagnosis. It arranges metaphor use around repetitive negative thinking, threat monitoring, self-focused attention, interoceptive vigilance, maladaptive coping, positive and negative metacognitive beliefs, and deficits in metacognitive regulation. Each metaphor is tied to direct MCT intervention, including detached mindfulness, the attention training technique, worry postponement, intentional non-response, attentional disengagement, or metacognitive planning. The framework also sets out fidelity and safety rules. Metaphor work should be deferred temporarily when impaired reality testing, formal thought disorder, destabilizing dissociation, or an acute high-risk state blocks shared meaning or requires stabilization. Cautious use should be considered in stable psychotic-spectrum or dissociative presentations when interpretation can be checked, and the image does not heighten threat or detachment. Metaphors are framed as adjunctive clinical scaffolds rather than freestanding therapeutic agents. The proposed framework does not claim additional efficacy or independent neural effects, but offers a clinically testable method for selecting, applying, adapting, and simultaneously discontinuing metaphors while preserving MCT fidelity.",
+      "journal": "World journal of methodology",
+      "year": 2026,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": []
+    },
+    {
+      "title": "A scoping review and evidence map of mindfulness, mental recovery, and performance outcomes in athletes.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43214791/",
       "item_type": "paper",
       "source_type": "pubmed",
       "date_published": "2026-01-01T00:00:00",
-      "date_fetched": "2026-12-19T16:13:03.719545",
-      "doi": "10.1371/journal.pone.0364662",
-      "authors": [],
-      "abstract": "[This corrects the article DOI: 10.1371/journal.pone.0325596.].",
-      "journal": "PloS one",
-      "year": 2026,
-      "source_name": null,
-      "excerpt": null,
-      "relevance_score": 0.0,
-      "matched_keywords": []
-    },
-    {
-      "title": "Experiences of emotional distress and change in a 12-week digital mind-body wellness program (eMPower): A qualitative descriptive study nested within a randomized controlled trial.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43197737/",
-      "item_type": "paper",
-      "source_type": "pubmed",
-      "date_published": "2026-12-01T00:00:00",
-      "date_fetched": "2026-12-19T16:13:03.719682",
-      "doi": "10.1371/journal.pdig.0001874",
+      "date_fetched": "2026-12-20T16:29:29.777459",
+      "doi": "10.7717/peerj.21993",
       "authors": [
         {
-          "name": "Emily Johnson",
+          "name": "Tsz Ching Ng",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Serena Isley",
+          "name": "Yi-Hsiang Chiu",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Shaina Corrick",
+          "name": "Chun-Wei Lu",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Jude Spiers",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Puneeta Tandon",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Ashley Hyde",
+          "name": "Frank J H Lu",
           "author_id": null,
           "affiliation": null
         }
       ],
-      "abstract": "Emotional distress, including anxiety, depression, grief, and trauma, is common but often overlooked among adults living with chronic physical conditions, and few scalable interventions address this layered emotional burden. This qualitative study explored participants' experiences of emotional distress and perceived change during eMPower, a 12-week digital mind-body intervention comprising breathwork, meditation, mindful movement, and acceptance and commitment therapy (ACT)-informed content, evaluated in a three-arm randomized controlled trial. A qualitative descriptive approach was used. Twenty-six participants who had completed the intervention were purposively sampled from the trial's post-program interview dataset for variation in chronic condition, trial arm, sex, and baseline mental health symptoms. Semi-structured interviews were analyzed using reflexive thematic analysis to identify shared and divergent experiences of emotional distress, engagement, and perceived impact. Participants described the emotional toll of chronic illness, often compounded by caregiving, grief, and life instability. Three primary themes were generated: i) Living with chronic illness: A constant emotional undercurrent; ii) Building emotional agility through mind-body practices; and iii) When wellness isn't easy: Emotional strain, digital fatigue, and disrupted routines. A fourth, less prominent theme, iv) Check-ins: An added layer of human support, captured the perceived value of weekly check-ins for connection, structure, and encouragement. Across themes, participants described how breathwork, meditation, and reflection supported emotional processing and fostered a renewed sense of agency. Participants' accounts suggest that digital mind-body interventions may be experienced as addressing unmet emotional needs among people living with chronic illness. While barriers such as fatigue and life stressors limited engagement for some, others described the program as emotionally transformative. These findings underscore the value of flexible interventions integrating psychological and somatic content reflecting the lived realities of chronic illness.",
-      "journal": "PLOS digital health",
+      "abstract": "Athletes face sustained physical and psychological demands, and inadequate recovery may contribute to fatigue, injury risk, and burnout. Mindfulness-based interventions (MBIs) are widely promoted in sport for stress regulation and performance support, yet recovery is often invoked as a mechanism rather than measured as a distinct construct. We conducted a scoping review with evidence mapping to characterize how MBI-related athlete research operationalizes recovery, psychological outcomes, and performance. Following PRISMA-ScR guidance, 3,386 records were identified and 25 studies were included. Study characteristics were charted and outcomes were coded into eight categories (O1-O8) and instruments into six categories (I1-I6). Evidence maps visualized outcome-instrument intersections, with bubble size proportional to study density and bubble color indicating mean design strength (1 = cross-sectional/qualitative/case designs; 4 = randomized or controlled-crossover designs). The literature was dense for performance-adjacent outcomes and psychological symptoms/skills, predominantly assessed ",
+      "journal": "PeerJ",
       "year": 2026,
       "source_name": null,
       "excerpt": null,
@@ -67,22 +111,22 @@
       "matched_keywords": []
     },
     {
-      "title": "Convergences in the study of the bandwidth and neural basis of visual awareness.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43211430/",
+      "title": "Special Considerations for a Community-Based Lifestyle Medicine Program for Adolescents.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217034/",
       "item_type": "paper",
       "source_type": "pubmed",
       "date_published": "2026-12-18T00:00:00",
-      "date_fetched": "2026-12-19T16:13:03.719789",
-      "doi": "10.1016/j.visres.2026.108928",
+      "date_fetched": "2026-12-20T16:29:29.777700",
+      "doi": "10.1177/15598276261518576",
       "authors": [
         {
-          "name": "Michael A Cohen",
+          "name": "Courtney Kaplan",
           "author_id": null,
           "affiliation": null
         }
       ],
-      "abstract": "Over the past few decades, two debates have been a primary focus of consciousness research. The first debate focuses on understanding how much observers are aware of at any given moment. In this case, researchers are divided between those who think conscious perception is rich and detailed and those who think it is surprisingly sparse, with far less information reaching awareness than we typically assume. The second debate focuses on identifying the neural mechanisms supporting conscious processing. In this case, the debate has centered on whether the neural basis of consciousness lies primarily in posterior cortex or depends critically on frontal regions. Both debates have generated substantial empirical work and genuine evidence on both sides, without clear resolution. In recent years, however, findings from a range of paradigms and methods have begun pointing toward middle-ground positions that do not map neatly onto either side of either debate. The goal of this review is to examine recent findings that bear on these issues and consider what they collectively suggest about a possible convergence between positions that have long seemed irreconcilable.",
-      "journal": "Vision research",
+      "abstract": "Community-based lifestyle medicine programs can shape lifelong health behaviors, but their design must reflect the populations they serve. I adapted the model of Mindful Movement, a mindfulness and movement program for adults living with HIV, to serve adolescents experiencing unstable or unsafe housing. Adolescents, like adults living with HIV, face structural barriers to lifestyle intervention access. For adolescents, however, cardiovascular risk is more prospective, shaped by behaviors and risk factors established during this developmental window that predict disease onset decades later. Despite the apparent similarities, translating an adult-oriented program to this population required substantial adaptation. Structured workouts and meditation, effective among adult participants in the program's original iteration, largely failed to engage adolescents. Participant-driven games and team activities proved far more successful at building both physical activity and organic social connection. These experiences taught me that enjoyment and connection are not incidental to behavior change in adolescents but may be central to it. This reflection offers practical lessons for medical students: successful adolescent lifestyle interventions require creativity and adaptability. Lifestyle Medicine Interest Groups represent an underused avenue for near-peer mentorship in preventive health among underserved youth.",
+      "journal": "American journal of lifestyle medicine",
       "year": 2026,
       "source_name": null,
       "excerpt": null,
@@ -90,50 +134,37 @@
       "matched_keywords": []
     },
     {
-      "title": "Near-Death Experiences and Near-death-like Experiences: A Comparative Synthesis and Implications for Their Interpretation.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43210706/",
+      "title": "Immersive virtual reality-delivered mindfulness and mental health among young adults with a substance use disorder: A pilot study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217185/",
       "item_type": "paper",
       "source_type": "pubmed",
-      "date_published": "2026-12-18T00:00:00",
-      "date_fetched": "2026-12-19T16:13:03.719817",
-      "doi": "10.1177/00302228261518480",
+      "date_published": "2026-01-01T00:00:00",
+      "date_fetched": "2026-12-20T16:29:29.777933",
+      "doi": "10.1177/20552076261515972",
       "authors": [
         {
-          "name": "Patrizio Tressoldi",
-          "author_id": null,
-          "affiliation": null
-        }
-      ],
-      "abstract": "Near-death experiences (NDEs) are usually reported after life-threatening or perceived life-threatening events, but phenomenologically similar near-death-like (NDE-like) experiences also arise without life threat, including during syncope, meditation, hypnosis, and psychedelic states. Treating these labels as study-level conventions because crisis and threat criteria are applied inconsistently, we examine differences in phenomenology, psychological correlates, and aftereffects. The largest retrospective survey, a mixed-methods study, and a within-person psychedelic comparison indicate broad overlap in commonly sampled features. Encounters with deceased persons or spiritual entities appeared in 34.7% of NDE accounts but in none of the 25 NDE-like accounts in one exploratory study; a single-case comparison found life review, deceased encounters, and a point of no return only in the NDE. No study tested equivalence, samples were largely self-selected and retrospective, and measurement invariance remains untested, cautioning against claims of phenomenological identity. We analyze implications for neurophysiological, psychological, evolutionary, and metaphysical interpretations and outline priorities for prospective research.",
-      "journal": "Omega",
-      "year": 2026,
-      "source_name": null,
-      "excerpt": null,
-      "relevance_score": 0.0,
-      "matched_keywords": []
-    },
-    {
-      "title": "Non-deceptive placebo revisited: hypnosis, set, setting, and sensate activation.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43197928/",
-      "item_type": "paper",
-      "source_type": "pubmed",
-      "date_published": "2026-12-16T00:00:00",
-      "date_fetched": "2026-12-19T16:13:03.719875",
-      "doi": "10.1080/00029157.2026.2767555",
-      "authors": [
-        {
-          "name": "Jon K Amundson",
+          "name": "Jungjoo Lee",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Marc W Ross",
+          "name": "Benjamin Montemayor",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Junhyoung Kim",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Adam E Barry",
           "author_id": null,
           "affiliation": null
         }
       ],
-      "abstract": "This article revisits the longstanding relationship between hypnosis and the placebo effect, framing hypnosis as a therapeutic process fundamentally intertwined with placebo dynamics. Drawing on Kirsch's response expectancy theory, Wickramasekera's conditioned response model, and contemporary neuroscience, we argue that hypnosis functions as a ",
-      "journal": "The American journal of clinical hypnosis",
+      "abstract": "OBJECTIVES: Substance use disorder (SUD) among young adults involves emotional dysregulation and high psychiatric comorbidity. Mindfulness-based exercises are effective but demand sustained attentional focus that young adults often find difficult. This study evaluated an immersive virtual reality (VR)-delivered mindfulness program targeting depression, anxiety, and physiological emotion regulation in young adults with SUDs. METHODS: In a single-arm pre-post feasibility study (August-December 2022), 17 young adults from an inpatient behavioral healthcare unit were offered 30-minute immersive VR mindfulness sessions on the Meta Oculus Quest 2, three times weekly for 10 weeks. Depression and anxiety were assessed pre- and post-intervention with the Patient Health Questionnaire-9 and Generalized Anxiety Disorder-7. Emotion regulation was indexed objectively by autonomic nervous system coherence from a photoplethysmography-based HeartMath biofeedback device before and after each session. RESULTS: Eleven participants (64.7%, mean age 21.00 years) completed endline assessments. Anxiety symptoms decreased significantly (mean change = 2.82,  CONCLUSION: The program was delivered in this setting, but unplanned discharges limited retention. The uncontrolled design and concurrent clinical care preclude attributing the changes to the program. These preliminary findings warrant evaluation in adequately powered controlled trials.",
+      "journal": "Digital health",
       "year": 2026,
       "source_name": null,
       "excerpt": null,
@@ -141,22 +172,126 @@
       "matched_keywords": []
     },
     {
-      "title": "Shared and Unique Predictors of Depressive Symptoms and Wellbeing Among Adults with Spinal Cord Injury.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43211863/",
+      "title": "Internet addiction and mindfulness as parallel pathways to academic stress and sleep quality in first-semester college students.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216275/",
       "item_type": "paper",
       "source_type": "pubmed",
-      "date_published": "2026-12-18T00:00:00",
-      "date_fetched": "2026-12-19T16:13:03.719992",
-      "doi": "10.1016/j.apmr.2026.12.006",
+      "date_published": "2026-12-19T00:00:00",
+      "date_fetched": "2026-12-20T16:29:29.777974",
+      "doi": "10.1016/j.actpsy.2026.108323",
       "authors": [
         {
-          "name": "Muna Bhattarai",
+          "name": "Chien-Chung Huang",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Rong Tian",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Jeffrey Mertz",
           "author_id": null,
           "affiliation": null
         }
       ],
-      "abstract": "OBJECTIVES: To identify the shared and unique predictors of depressive symptoms and psychological wellbeing among individuals with spinal cord injury (SCI). DESIGN: Cross-sectional study. SETTING: An online Qualtrics survey was distributed across the United States through the North American Spinal Cord Consortium and the Spinal Cord Injury and Disability Research Center at TIRR Memorial Hermann. PARTICIPANTS: 431 adults living with SCI for at least six months. INTERVENTION: n/a MAIN OUTCOME MEASURES: Participants completed a set of standardized self-reported questionnaires assessing demographic and injury-related characteristics, secondary health conditions, pain interference, mindfulness, self-efficacy, resilience, self-management, psychological wellbeing, and depressive symptoms. Multivariate multiple regression and hierarchical regression analyses were performed to identify the shared and unique predictors of depressive symptoms and wellbeing. RESULTS: In multivariate multiple regression, the independent variables collectively contributed to depressive symptoms and wellbeing. However, univariate hierarchical regression analyses revealed that mindfulness was the only unique predictor of depressive symptoms, while self-efficacy, resilience, and self-management behaviors significantly contributed to wellbeing. Among injury-related variables, pain interference emerged as a shared predictor of both mental health outcomes. CONCLUSION: This study provides empirical support for the dual-continua model of mental health by demonstrating that low levels of depression do not necessarily correspond to high levels of wellbeing, and that the two outcomes are influenced by different factors. The results underscore the importance of interventions that not only alleviate depressive symptoms but also foster wellbeing to improve overall mental health among individuals living with SCI.",
-      "journal": "Archives of physical medicine and rehabilitation",
+      "abstract": "The first semester of college life serves as a pivotal phase in the transition to emerging adulthood, a period frequently marked by heightened academic stress and impaired sleep quality. As digital immersion increases, internet addiction has emerged as a significant risk factor. This study evaluates whether a mindfulness intervention can bolster self-regulation to mitigate these challenges among first-semester undergraduates. A cluster randomized controlled trial (cRCT) was conducted with 218 first-semester students at a university in China. The intervention group completed an eight-session mindfulness program. Pretest and posttest data were analyzed using multivariate residualized regression analyses, controlling baseline metrics and demographics. Internet addiction scores rose significantly over the first semester. The results showed post-test addiction was associated with post-test academic stress (\u03b2\u202f=\u202f0.38) and poorer sleep (\u03b2\u202f=\u202f0.36). Conversely, the intervention significantly enhanced mindfulness, which was associated with lower post-test academic stress (\u03b2\u202f=\u202f-0.41) and sleep disturbances (\u03b2\u202f=\u202f-0.26). The findings identify internet addiction and mindfulness as parallel pathways during the transition to college. Strengthening internal regulatory resources through mindfulness is a critical protective factor for student well-being. Universities should prioritize self-regulation training to help students navigate the unique stressors of emerging adulthood.",
+      "journal": "Acta psychologica",
+      "year": 2026,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": []
+    },
+    {
+      "title": "The dogma of fluency: A critical discourse analysis of language and ideals in contemporary adult stuttering therapy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216483/",
+      "item_type": "paper",
+      "source_type": "pubmed",
+      "date_published": "2026-12-17T00:00:00",
+      "date_fetched": "2026-12-20T16:29:29.778014",
+      "doi": "10.1016/j.jfludis.2026.106293",
+      "authors": [
+        {
+          "name": "Jon-\u00d8ivind Finbr\u00e5ten",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Tommy Olsen",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Christine Mathilde Blomkvist",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Rebekka Langmo Pavlak",
+          "author_id": null,
+          "affiliation": null
+        }
+      ],
+      "abstract": "Fluency has long functioned as a central therapeutic aim in adult stuttering intervention. This study investigates whether and how fluency operates not merely as one possible treatment target, but as a durable therapeutic dogma within contemporary stuttering therapy. Using the Discourse-Historical Approach (DHA) within critical discourse analysis, we analyzed program-related texts from three influential adult stuttering interventions as representatives of contemporary adult stuttering treatment: the Comprehensive Stuttering Program (CSP), the Camperdown Program, and Multidimensional Individualized Stuttering Therapy (MIST). The dataset comprised treatment manuals, peer-reviewed publications, book chapters, and professional training materials. Across programs, five recurring themes were identified to capture how fluency is constructed and maintained within therapeutic discourse: therapeutic process as skill learning, individuality and tailoring, normality and naturalness, responsibility and self-management, and measurement and progress. Although the three programs differ in terminology and theoretical framing, the analysis suggests that fluency remains a stable normative reference point across approaches. CSP and Camperdown articulate this orientation relatively explicitly through speech control, natural-sounding speech, and measurable reductions in stuttering, whereas MIST employs more mitigated language and foregrounds individualized goals and flexibility, while fluency and control remain embedded within the therapeutic discourse. These findings indicate that contemporary therapeutic discourse may involve processes of reframing and recontextualization, particularly through the incorporation of language associated with awareness, mindfulness, and flexibility, while preserving fluency as an organizing normative ideal. The implications are discussed in relation to clinical practice and professional education within speech-language therapy.",
+      "journal": "Journal of fluency disorders",
+      "year": 2026,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": []
+    },
+    {
+      "title": "Evaluation of the implementation strategy and outcomes of a five-week mindfulness-based self-leadership training (MBSL training) with physiotherapy students: a mixed-methods study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216939/",
+      "item_type": "paper",
+      "source_type": "pubmed",
+      "date_published": "2026-12-14T00:00:00",
+      "date_fetched": "2026-12-20T16:29:29.778368",
+      "doi": "10.1186/s40359-026-06164-z",
+      "authors": [
+        {
+          "name": "Ingrid Gubser",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Georg F Bauer",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Jennifer Bagehorn",
+          "author_id": null,
+          "affiliation": null
+        }
+      ],
+      "abstract": "BACKGROUND: Mental health concerns are rising among university students, particularly in health professions, where exam stress, performance pressure, and competing academic and personal demands are common. Evidence-based curricular programmes for stress prevention and mental health promotion remain limited in this population [1, 2, 3]. We therefore developed a 10-hour Mindfulness-Based Self-Leadership training (MBSL Training), delivered over five weeks, and evaluated its implementation outcomes and barriers/facilitators among physiotherapy students following pilot refinement. METHODS: From February to June 2024, 44 sixth-semester physiotherapy students at a university of applied sciences participated in the voluntary MBSL Training, integrated into the regular teaching schedule. A convergent mixed-methods design was used, with quantitative implementation outcomes assessed at 5 weeks post-intervention and qualitative data on barriers and enablers collected at 12 weeks via four open-ended essay questions. Descriptive statistics were calculated for the quantitative data, while qualitative data were analysed using content analysis. RESULTS: Implementation was positively evaluated (5-point scales): M\u2009=\u20093.89 (SD\u2009=\u20090.70) acceptance, M\u2009=\u20094.09 (SD\u2009=\u20090.64) appropriateness, M\u2009=\u20094.08 (SD\u2009=\u20090.57) feasibility, and M\u2009=\u20094.13 (SD\u2009=\u20090.92) fidelity. Outcome expectancy (7-point scale) was M\u2009=\u20095.00 (SD\u2009=\u20091.58) for remaining study duration and M\u2009=\u20094.97 (SD\u2009=\u20091.50) for anticipated career settings. Facilitators included reminders, intrinsic motivation, routine-building, flexibility, and perceived effectiveness. Barriers included time constraints, poor time management, forgetfulness, mental state, and lack of routine or discipline. All participants recommended the programme, citing benefits for well-being, stress management, and professional readiness, and requested earlier integration, more exercises, and additional support. CONCLUSIONS: The five-week MBSL Training showed favourable implementation outcomes, with students reporting perceived benefits for future stress management in academic and professional contexts. Evaluation was limited by the study's setting and small sample size, restricting analysis of impact on stress and mental well-being. A forthcoming randomized controlled trial with an active control group is planned to address these limitations and provide more robust evidence for practical application.",
+      "journal": "BMC psychology",
+      "year": 2026,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": []
+    },
+    {
+      "title": "Metacognitive therapy and suicidality: A process-based review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43214268/",
+      "item_type": "paper",
+      "source_type": "pubmed",
+      "date_published": "2026-12-20T00:00:00",
+      "date_fetched": "2026-12-20T16:29:29.778713",
+      "doi": "10.5662/wjm.125636",
+      "authors": [
+        {
+          "name": "Sedat Batmaz",
+          "author_id": null,
+          "affiliation": null
+        }
+      ],
+      "abstract": "Suicidality is commonly examined through psychiatric diagnosis, symptom severity, hopelessness, and psychosocial stressors. Yet, these factors do not fully explain why suicidal thoughts become persistent and difficult to disengage from. This narrative review examines suicidality through metacognitive therapy (MCT) and the self-regulatory executive function model. It focuses on the cognitive attentional syndrome and suicide-related metacognitions as candidate mechanisms linking suicidal thought content to perseverative processing, attentional fixation, and maladaptive thought control. Evidence on suicide-specific rumination, attentional fixation, thought-control strategies, and suicide-related metacognitions is integrated with established suicide models and measurement approaches. The proposed ordering of these processes is treated as a testable formulation rather than an empirically established causal sequence. Clinical implications are framed as MCT-informed process targets within standard risk assessment and safety planning, not as a stand-alone suicide treatment. Because the evidence remains limited and no fully powered suicide-specific MCT trial has established efficacy, prospective, ecological, mechanism, and clinical studies are needed.",
+      "journal": "World journal of methodology",
       "year": 2026,
       "source_name": null,
       "excerpt": null,
