@@ -1,38 +1,68 @@
 {
-  "generated_at": "2026-12-21T20:32:47.153384",
+  "generated_at": "2026-12-22T18:27:59.739859",
   "papers": [
     {
-      "title": "Integrating Mindfulness and Dance Movement Psychotherapy in Dementia: A Path to Holistic, Person\u2010centred, and Compassionate Care.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43210437/",
+      "title": "Effectiveness and Cost-Effectiveness of a Stepped-Care Digital Mindfulness Intervention for Recovery From Emotional Disorders: Protocol for a Multicenter Pragmatic Randomized Controlled Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222320/",
       "item_type": "paper",
       "source_type": "pubmed",
-      "date_published": "2026-12-01T00:00:00",
-      "date_fetched": "2026-12-21T20:32:46.149827",
-      "doi": "10.1002/alz71968_005199",
+      "date_published": "2026-12-21T00:00:00",
+      "date_fetched": "2026-12-22T18:27:48.766906",
+      "doi": "10.2196/104667",
       "authors": [
         {
-          "name": "Maria Gialama",
+          "name": "Dongyang Chen",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Joanne McVeigh",
+          "name": "Elena Gomzyakova",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Mac MacLachlan",
+          "name": "Xiangxue Wang",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Georgios M. Hadjigeorgiou",
+          "name": "Qinsi Zheng",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Leyi Lin",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Mei Yuan",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Yemeng Xu",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Mo Chen",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Ruixiang Cao",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Xinghua Liu",
           "author_id": null,
           "affiliation": null
         }
       ],
-      "abstract": "BACKGROUND: Dementia services remain fragmented, dominated by the biomedical model that overlooks the complex and changing psychological, emotional and social needs of people living with dementia (PwD) and their caregivers. Despite scientific advances, there are still no approved drug treatments that prevent, delay, or reverse dementia, underscoring the need for holistic, person\u2010centred services. Growing research highlights the value of psychosocial and creative interventions, such as mindfulness and dance movement psychotherapy (DMP), in complementing medical care by fostering embodiment, awareness, emotional regulation, and relational connection. METHODS: Qualitative consultations and interviews were conducted with international dementia experts ( RESULTS: Participants challenged the dominant biomedical model, advocating for multidisciplinary, biopsychosocial approaches grounded in compassion and embodied understanding. Mindfulness and DMP were identified as key vehicles for bridging psychological, social, and somatic dimensions of well\u2010being. It was emphasised that meeting the diverse needs of PwD requires multidisciplinarity, effective communication, and shared decision\u2010making and the active involvement of PwD and their families in care planning. Inclusivity, accessibility and human rights were identified as central principles, ensuring PwD remain active, socially engaged, and visible within their communities. CONCLUSION: Integrating mindfulness and DMP within dementia services offers a compassionate and holistic alternative to traditional medicalised care. Such approaches promote autonomy, dignity, and connection while addressing the full spectrum of human needs. Embedding these interventions within clinical and community services could transform dementia care, enabling PwD to live well with meaning, dignity and agency.",
-      "journal": "Alzheimer's & Dementia",
+      "abstract": "BACKGROUND: Emotional disorders impose substantial clinical and socioeconomic burdens and are frequently characterized by comorbidity, recurrence, and persistent functional impairment. Although mindfulness-based interventions reduce emotional distress, evidence regarding their ability to promote sustained clinical recovery, prevent relapse, and provide long-term economic value in routine psychiatric care remains limited. Transdiagnostic interventions delivered through stepped-care and digital approaches may offer scalable strategies for addressing these challenges. OBJECTIVE: This study aims to evaluate whether adding a stepped-care, blended mindfulness intervention for emotional distress (MIED) to treatment as usual (TAU) improves the likelihood and timing of reliable recovery compared with TAU alone. Secondary objectives include evaluating sustained symptom improvement, relapse, and cost-effectiveness. Exploratory objectives include investigating the mechanisms of change and heterogeneity in treatment benefit. METHODS: This multicenter, pragmatic, 2-arm randomized controlled trial is being conducted across 10 tertiary hospitals in China. Eligible adults with emotional disorders are randomly assigned (1:1) to MIED plus TAU or TAU alone. The intervention includes an 8-week online group mindfulness course supported by self-guided practice through a WeChat mini-program, followed by maintenance sessions and additional individual counseling for nonresponders. The primary outcome is time from randomization to reliable recovery, defined by both reliable symptom improvement (a reduction of at least 6 points on the Patient Health Questionnaire-9 or 4 points on the Generalized Anxiety Disorder-7) and symptom scores below clinical thresholds on both scales. Participants will be followed for 24 months after the intervention phase. The primary outcome will be analyzed using the Kaplan-Meier method and Cox proportional hazards regression under the intention-to-treat principle. Secondary outcomes include depressive symptoms, anxiety symptoms, insomnia, somatic symptoms, reliable improvement, deterioration, relapse, and health-related quality of life. Cost-effectiveness and cost-utility analyses will assess the intervention's economic value. Exploratory analyses will investigate mechanisms and treatment-effect heterogeneity using structural equation modeling, longitudinal network analysis, and machine learning approaches. RESULTS: The trial was prospectively registered on March 6, 2026, and enrollment began on April 15, 2026. As of October 19, 2026, 1456 clinician-referred patients had completed screening questionnaires, and of these, 962 met the eligibility criteria. Among eligible patients, 538 had been enrolled and randomized, 52 were awaiting allocation, and 372 had not proceeded to enrollment. Of those enrolled, 93 (17.3%) had withdrawn from the study and ceased follow-up. Recruitment is expected to conclude in November 2026, with final follow-up anticipated in February 2029. Primary outcome analyses have not yet been conducted. CONCLUSIONS: This trial will evaluate whether a stepped-care, blended mindfulness intervention can accelerate reliable recovery and improve long-term outcomes for adults with emotional disorders while providing evidence on its economic value. The findings may inform recovery-oriented, scalable mental health care in routine clinical settings.",
+      "journal": "JMIR research protocols",
       "year": 2026,
       "source_name": null,
       "excerpt": null,
@@ -40,22 +70,42 @@
       "matched_keywords": []
     },
     {
-      "title": "Medit\u2010ageing Intervention: Can Meditation Reduce Negative Psychoaffective Burden and Enhance Protective Factors in Aging?",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43215460/",
+      "title": "Comparative Efficacy of Multiple Mind-Body Exercise Interventions for Axial Spondyloarthritis: A Systematic Review and Network Meta-Analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223332/",
       "item_type": "paper",
       "source_type": "pubmed",
-      "date_published": "2026-12-01T00:00:00",
-      "date_fetched": "2026-12-21T20:32:46.150046",
-      "doi": "10.1002/alz71970_001156",
+      "date_published": "2026-12-21T00:00:00",
+      "date_fetched": "2026-12-22T18:27:59.076014",
+      "doi": "10.1016/j.ctim.2026.103530",
       "authors": [
         {
-          "name": "Ga\u00ebl Chetelat",
+          "name": "Yuying Yang",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Hanlin Cai",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Kaili Liu",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Junhong Lian",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Lei Lei",
           "author_id": null,
           "affiliation": null
         }
       ],
-      "abstract": "Late\u2010life psychoaffective factors (e.g. high anxiety, depression, loneliness, or low well\u2010being and optimism) are modifiable contributors to Alzheimer\u2019s disease (AD) risk. The Medit\u2010Ageing model proposes that mindfulness\u2010 and compassion\u2010based meditation exerts a dual impact, reducing negative psychoaffective burden and strengthening positive resources through attentional, deconstructive and constructive mechanisms. With longer and more intensive practice, these effects are hypothesized to extend from proximal psychoaffective targets to more distal outcomes such as cognition, brain structure and function, and biomarkers of aging. We present two Inserm\u2010sponsored randomized controlled trials. SCD\u2010Well tested an 8\u2010week meditation program versus health education in 147 older adults with subjective cognitive decline. Age\u2010Well combined a cross\u2010sectional study of 25 expert meditators and an 18\u2010month three\u2010arm (meditation, foreign\u2010language training, passive control) trial in 137 cognitively unimpaired adults with rich behavioral, blood, sleep and neuroimaging assessments. Novel analyses include dynamic functional connectivity, AI\u2010based \u201cbrain age\u201d models and mediation analyses linking psychoaffective change to brain markers. Across trials, meditation consistently improved psychological outcomes such as well\u2010being, quality of life, compassion, socio\u2010emotional regulation and attention, relative to active and passive controls. Anxiety and cognitive performance improved similarly across intervention arms. Effects were modest (trends) on brain function (perfusion and dynamic functional connectivity), while we found no effects on brain structure, NfL or telomere length, although individual response was related to telomere change. In expert meditators, long\u2010term meditation was associated with a younger brain\u2010age index and more resilient connectivity. Moreover, the dual impact of meditation in reducing negative psychological outcomes and reinforcing positive ones was confirmed, and mediation analyses highlighted the respective roles of attentional, constructive and deconstructive mechanisms. These trials show that contemplative training is feasible in late life and reliably improves key psychoaffective targets, with more nuanced effects on cognition and brain/biological markers. The overall pattern supports core predictions of the Medit\u2010Ageing model (dual impact and a graded cascade from proximal to more outcomes), and highlights potential mechanisms linking psychoaffective change to brain function. While the data encourage continued development of meditation\u2010based interventions within prevention frameworks, additional adequately powered studies are required to determine the magnitude and clinical significance of distal effects.",
-      "journal": "Alzheimer's & Dementia",
+      "abstract": "OBJECTIVE: To compare the efficacy of various mind-body exercises for axial spondyloarthritis (axSpA) through a network meta-analysis (NMA). METHODS: Eight databases were searched from inception to July 2, 2025. Inclusion criteria were adult axSpA patients meeting the diagnostic criteria. Outcome measures included Bath Axial Spondyloarthritis Disease Activity Index (BASDAI), Bath Axial Spondyloarthritis Functional Index (BASFI), Bath Axial Spondyloarthritis Metrology Index (BASMI), High-sensitivity C-reactive protein (hs-CRP), High-sensitivity erythrocyte sedimentation rate (hs-ESR), Chest Expansion (CE), Visual Analogue Scale for Pain (VAS-pain), and Axial Spondyloarthritis Quality of Life Questionnaire (ASQoL). R 4.5.1 and Stata 15.0 were used for NMA. Funnel plots were used to assess publication bias. RESULTS: Thirty studies involving 1614 axSpA patients were included. NMA revealed that reformer pilates was the best intervention for improving BASDAI (SUCRA: 95.28%), Baduanjin showed the best efficacy in improving BASFI (87.0%), and Baduanjin combined with qigong ranked first in improving BASMI (95.9%). Tai Chi ranked first in improving CE, but showed no statistical difference compared to other interventions. Meditation was the most effective in reducing hs-CRP (90.7%). Baduanjin ranked first in reducing hs-ESR (83.6%). Spinal Five-Animal Exercise ranked first in reducing VAS-pain (92.9%). Tai Chi ranked first in improving ASQOL (88.7%). CONCLUSION: This study shows that Baduanjin combined with other interventions is more effective in multiple outcome indicators and can be considered a priority non-pharmacological intervention for axSpA.",
+      "journal": "Complementary therapies in medicine",
       "year": 2026,
       "source_name": null,
       "excerpt": null,
@@ -63,87 +113,37 @@
       "matched_keywords": []
     },
     {
-      "title": "Feasibility of a Multimodal Sleep Intervention for Community\u2010dwelling Dyads of People Living with Dementia and Their Caregivers.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43211095/",
+      "title": "Improving concussion recognition and return-to-work practices through the Concussion Awareness Training Tool.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225949/",
       "item_type": "paper",
       "source_type": "pubmed",
-      "date_published": "2026-12-01T00:00:00",
-      "date_fetched": "2026-12-21T20:32:46.150223",
-      "doi": "10.1002/alz71968_007306",
+      "date_published": "2026-12-22T00:00:00",
+      "date_fetched": "2026-12-22T18:27:59.076099",
+      "doi": "10.1177/10519815261516853",
       "authors": [
         {
-          "name": "Melinda L. Jackson",
+          "name": "Ainsley M Robertson",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Sumedha Verma",
+          "name": "Shazya Karmali",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Aimee Brown",
+          "name": "Kate Turcotte",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Eleni Kavaliotis",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Prerna Varma",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Jingling Huang",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Rosemary Gibson",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Ly Nguyen",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Bei Bei",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Tom Valenta",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Ann Pietsch",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Marina Cavuoto",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Michael Woodward",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Susan McCurry",
+          "name": "Shelina Babul",
           "author_id": null,
           "affiliation": null
         }
       ],
-      "abstract": "BACKGROUND: People living with dementia frequently experience sleep disturbances, and their informal caregivers are also at high risk of poor sleep. Few sleep interventions consider the unique sleep interplay and challenges within caregiver\u2010care\u2010recipient dyads. This study evaluated the feasibility and preliminary efficacy of a multimodal intervention to address sleep disturbances in dyads of people living with dementia and their caregivers in Australia and New Zealand. METHODS: Community\u2010dwelling dyads (caregivers Pittsburgh Sleep Quality Index (PSQI) score >4, providing care >3 nights/week) were recruited via social media and dementia support services. Eligible dyads completed the Dementia, Sleep and Wellbeing Program, a six\u2010week online sleep intervention, co\u2010developed with people with lived experience. The program included group\u2010based and personalised sessions, combining Cognitive Behavioural Therapy for Insomnia, mindfulness, physical activity, and light, delivered by psychologists. Feasibility was evaluated by attrition, attendance and satisfaction. Sleep (PSQI, Insomnia Severity Index, PROMIS Sleep\u2010Related Impairment\u20108a) and wellbeing (Depression Anxiety Stress Scale\u201021, Quality of Life in Alzheimer\u2019s Disease) were assessed at baseline, post\u2010program and 10\u2010week follow\u2010up. Feasibility outcomes were summarised using descriptive statistics; sleep and wellbeing outcomes were analysed using linear mixed models. RESULTS: Twenty\u2010three dyads enrolled in the study. Four dyads withdrew before the program, and one dyad withdrew during, resulting in 18 dyads completing the study ( CONCLUSION: These findings support multimodal, dyadic approaches to address sleep disturbances among community\u2010dwelling people with dementia and their caregivers, demonstrating high engagement and satisfaction, and early indications of improved sleep and wellbeing. Results highlight the potential efficacy of digital interventions to improve sleep and quality of life in this population.",
-      "journal": "Alzheimer's & Dementia",
+      "abstract": "BackgroundConcussions have a significant impact on the wellbeing and productivity of workers and workplaces, but there is a lack of concussion awareness and resources within the workplace to help adults manage their symptoms and return to work safely.ObjectiveThis commentary aims to: a) underscore the importance of concussion education for workers and workplaces, b) provide an overview of a successful collaboration with a province-based retail corporation and its health and safety representatives to deliver concussion education to employees through two virtual group training sessions and tailored workplace resources, and c) highlight the Concussion Awareness Training Tool for Workers and Workplaces (CATT WW) as a resource to address existing concussion knowledge gaps for working adults.MethodsIn partnership with WorkSafeBC and BC Children's Hospital Research Institute, we coordinated and facilitated the delivery of CATT WW to London Drugs employees, a large retailer based in British Columbia, Canada, in a virtual group training setting. Feedback was collected from participants through Q&A periods and surveys following each session. Tailored concussion resources and social media posts for workers and workplaces were also created.ResultsSelf-reported concussion knowledge increased following the training sessions, and most participants found the sessions to be informative, engaging, and relevant.ConclusionsThese findings suggest that CATT WW shows promise as a retail health and safety tool to address gaps in concussion knowledge and awareness.",
+      "journal": "Work (Reading, Mass.)",
       "year": 2026,
       "source_name": null,
       "excerpt": null,
@@ -151,37 +151,32 @@
       "matched_keywords": []
     },
     {
-      "title": "\u201cDancing Together Online\u201d: Digital Pathways to Connection and Empowerment in Dementia Care.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43212448/",
+      "title": "The effects of mindfulness-based interventions on depressive symptoms in older adults: a meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222654/",
       "item_type": "paper",
       "source_type": "pubmed",
-      "date_published": "2026-12-01T00:00:00",
-      "date_fetched": "2026-12-21T20:32:46.150349",
-      "doi": "10.1002/alz71968_005285",
+      "date_published": "2026-12-21T00:00:00",
+      "date_fetched": "2026-12-22T18:27:59.076320",
+      "doi": "10.1080/13607863.2026.2778102",
       "authors": [
         {
-          "name": "Maria Gialama",
+          "name": "Zhenyi Zhou",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Joanne McVeigh",
+          "name": "Xinjie Chen",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Mac MacLachlan",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Georgios M. Hadjigeorgiou",
+          "name": "Ocean Mak",
           "author_id": null,
           "affiliation": null
         }
       ],
-      "abstract": "BACKGROUND: The Covid\u201019 pandemic, which disproportionately affected people with dementia (PwD), exposed the need for innovation, flexibility and adaptability in dementia care. Lockdowns and social restrictions limited physical and social contact, leading to increased behavioural and psychological symptoms of dementia (BPSD), loneliness, and loss of routine among PwD. Caregivers similarly experienced heightened stress, isolation, and challenges in managing BPSD without structured support. Sustaining access to holistic, high\u2010quality support became imperative, accelerating the adoption of digital and community\u2010based interventions to preserve well\u2010being, meaningful engagement and social connection. METHODS: A mixed focus group was conducted with an international sample of PwD, caregivers, artists, arts therapists, researchers and community practitioners ( RESULTS: Participants emphasised the flexibility and adaptability of digital and hybrid programs in supporting meaningful engagement, social inclusion and well\u2010being while reducing loneliness and maintaining continuity of care. Creative adaptations encouraged movement and self\u2010expression, underscoring the symbolic and relational power of \u201cdancing together online.\u201d Intergenerational sessions were especially energising, with PwD mirroring children\u2019s movements, demonstrating increased vitality, joy, and responsiveness. Virtual formats also enhanced accessibility for individuals unable to attend in\u2010person due to mobility difficulties, distance, or caregiving responsibilities, providing opportunities for public education, reducing stigma, and promoting dementia visibility. CONCLUSION: Digital and hybrid mindfulness and arts\u2010based interventions represent an equitable, person\u2010centred model of dementia care that extends beyond clinical boundaries. By integrating creativity, technology and community/intergenerational participation, such approaches foster autonomy, inclusivity, and social understanding while promoting accessibility and diversity. As dementia care evolves post\u2010pandemic, virtual and hybrid psychosocial interventions should be recognised as essential complements to biomedical approaches, embedded within rights\u2010based and community care, and rooted in human connection.",
-      "journal": "Alzheimer's & Dementia",
+      "abstract": "OBJECTIVES: Although previous studies showed that mindfulness-based interventions (MBIs) to alleviate depression symptoms was promising and feasible, research exclusively targeting older adults in clinical and non-clinical conditions is relatively scarce. METHOD: Databases were searched through July 2025. Dependency-adjusted three-level meta-analyses and GRADE ratings were conducted. RESULTS: This meta-analysis included 40 studies. The post-treatment synthesis comprised 44 effect sizes representing 2,825 participants, whereas 16 studies reported follow-up data, yielding 17 effect sizes representing 1,046 participants. MBIs were associated with a small reduction in depressive symptoms at post-treatment (Hedges'  CONCLUSION: These findings support a modest immediate benefit of MBIs for some older-adult populations, while evidence for sustained benefits remains uncertain. Further well-designed studies with longer follow-up periods are needed.",
+      "journal": "Aging & mental health",
       "year": 2026,
       "source_name": null,
       "excerpt": null,
@@ -189,37 +184,37 @@
       "matched_keywords": []
     },
     {
-      "title": "Resilience as a Buffer Against Dementia: Systematic Review of Interventions to Foster Resilience in Older Adults.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43209945/",
+      "title": "Digital Health-Based Psychological Interventions for Fear of Cancer Recurrence in Patients With Breast Cancer: A Scoping Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223876/",
       "item_type": "paper",
       "source_type": "pubmed",
-      "date_published": "2026-12-01T00:00:00",
-      "date_fetched": "2026-12-21T20:32:46.150544",
-      "doi": "10.1002/alz71968_007378",
+      "date_published": "2026-12-21T00:00:00",
+      "date_fetched": "2026-12-22T18:27:59.076449",
+      "doi": "10.1111/jocn.70693",
       "authors": [
         {
-          "name": "Marion Ferrandez y Montesinos",
+          "name": "Yu Dong",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Zampeta\u2010Sofia Alexopoulou",
+          "name": "Kaiyue Wang",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Valeria Manera",
+          "name": "Xiaoxu Wang",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Xavier Corveleyn",
+          "name": "Nan Qin",
           "author_id": null,
           "affiliation": null
         }
       ],
-      "abstract": "BACKGROUND: As a dynamic process, resilience enables individuals to adapt to adversity, maintain psychological well\u2010being, and preserve quality of life in later years. Importantly, higher resilience has been associated with better cognitive functioning and a reduced risk of developing neurocognitive disorders, suggesting a potential protective role against dementia. Beyond prevention, resilience may also buffer the functional and psychological impact of neurocognitive disorders, facilitating adaptation and coping in affected individuals. Despite its relevance for both dementia prevention and care, no systematic review to date has comprehensively examined resilience\u2010enhancing interventions specifically in older adults across the full range of existing approaches. The aim of this systematic review is to address this gap and thus identify key prevention interventions, as well as determining which approaches are feasible and beneficial for individuals with neurocognitive disorders. METHODS: A systematic review was conducted in accordance with PRISMA guidelines. PubMed, ProQuest, Web of Science, PsycINFO, Cochrane library and Dimensions were consulted without date restrictions until 2025. We included all studies that tested an intervention designed to specifically improve resilience in people aged 60 and over, regardless of the type of intervention, and that used valid and specific measures of resilience. RESULTS: A total of twenty\u2010six studies met inclusion criteria. Study designs were heterogeneous, including controlled and uncontrolled trials with variable sample sizes, typically including pre\u2010 and post\u2010intervention assessments, while long\u2010term follow\u2010up was inconsistently reported. Interventions primarily consisted of either multicomponent programs combining positive psychology, cognitive\u2010behavioral strategies, and mind\u2010body practices, or single\u2010component approaches such as psychotherapy (mainly positive psychology\u2010based), psychosocial interventions, physical activity programs, and mind\u2010body therapies (e.g., yoga\u2010based interventions, tai chi, mindfulness\u2010based stress reduction). Most studies have reported improvements in resilience and psychological well\u2010being, although the magnitude and robustness of the effects may vary. CONCLUSION: Despite some methodological limitations that will need to be addressed in future studies, the findings consistently suggest that resilience in adults aged 60 years and older can be enhanced through diverse interventions, supporting resilience\u2010based approaches as a promising and encouraging preventive strategy for promoting healthy aging and reducing dementia risk.",
-      "journal": "Alzheimer's & Dementia",
+      "abstract": "PURPOSE: Fear of cancer recurrence (FCR) is a common and persistent psychological concern among patients with breast cancer. Although digital health-based psychological interventions have been increasingly investigated, their therapeutic approaches, delivery modalities, intervention components and outcome assessments vary considerably. This scoping review aimed to map the available evidence on digital psychological interventions for FCR, characterise their implementation and evaluation, and identify gaps in the existing literature. METHODS: This scoping review was conducted using the framework proposed by Arksey and O'Malley and further developed by Levac et\u00a0al. The review was reported in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses Extension for Scoping Reviews (PRISMA-ScR). Relevant studies were identified through comprehensive database searches, screened against predefined eligibility criteria and synthesised using descriptive summaries and narrative evidence mapping. RESULTS: Fifteen studies were included, comprising 12 randomised controlled trials and 3 pilot studies. The interventions incorporated cognitive behavioural therapy, mindfulness-based approaches, acceptance and commitment therapy, problem-solving therapy combined with behavioural activation and CALM-based interventions. Digital delivery modalities included web-based platforms, mobile applications, online communication technologies and virtual reality. Intervention durations ranged from 4 to 16\u2009weeks. FCR outcomes were assessed using different instruments and at varying time points. Although several studies reported statistically significant improvements in FCR, differences in study design, intervention components and outcome assessment limited direct comparisons. CONCLUSION: Digital health-based psychological interventions for FCR in patients with breast cancer encompass diverse therapeutic approaches and delivery modalities. However, inconsistencies in participant characterisation, intervention reporting and FCR outcome assessment limit the comparability of existing evidence. Future studies should improve reporting of disease status, participant age, intervention components, digital engagement and FCR-specific outcomes to support more consistent evaluation and clinical application.",
+      "journal": "Journal of clinical nursing",
       "year": 2026,
       "source_name": null,
       "excerpt": null,
@@ -227,62 +222,42 @@
       "matched_keywords": []
     },
     {
-      "title": "Brief self-compassion writing reduces adolescent anxiety with gender-specific effects: A randomized controlled trial.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43218025/",
+      "title": "Digital addiction, healthy living skills, and mindfulness among nursing students: A multicenter cross-sectional path analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222942/",
       "item_type": "paper",
       "source_type": "pubmed",
-      "date_published": "2026-12-20T00:00:00",
-      "date_fetched": "2026-12-21T20:32:46.150906",
-      "doi": "10.1016/j.jad.2026.122898",
+      "date_published": "2026-12-21T00:00:00",
+      "date_fetched": "2026-12-22T18:27:59.076612",
+      "doi": "10.1016/j.nedt.2026.107579",
       "authors": [
         {
-          "name": "Yiwen Qiu",
+          "name": "Zehra Gok Metin",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Junjie Peng",
+          "name": "Elmas Ertem",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Qingfeng Peng",
+          "name": "Nesibe Nur \u015eanl\u0131t\u00fcrk",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Haoran Dou",
+          "name": "Ay\u00e7a Asel Kefli",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Jia Liu",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Weixuan Zhang",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Chao He",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Hong Li",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Yi Lei",
+          "name": "Damla Arslan",
           "author_id": null,
           "affiliation": null
         }
       ],
-      "abstract": "BACKGROUND: Self-compassion interventions have shown promise for reducing anxiety in adults, yet their effectiveness and mechanisms in adolescent populations remain understudied. This study examined whether a brief self-compassion writing intervention reduces state anxiety in adolescents and explored underlying mechanisms using natural language processing (NLP). METHODS: In a randomized controlled trial, 722 adolescents aged 10-16 were randomized to a self-compassion writing intervention or an active control writing task. Pre- and post-intervention measures included state anxiety, trait anxiety, state self-compassion, and affect. Gender was examined as a moderator. Exploratory analyses using dictionary-based emotional vocabulary indices and Bidirectional Encoder Representations from Transformers (BERT) examined emotional language patterns in participants' writing. RESULTS: Of 722 randomized participants, 571 completed the intervention and compliance check (n\u202f=\u202f293 self-compassion; n\u202f=\u202f278 control). The self-compassion writing intervention significantly increased state self-compassion and reduced state anxiety, but did not change trait anxiety. The indirect effect via changes in state self-compassion differed significantly by gender and was significant among females but not males. Exploratory analyses showed the self-compassion group used more emotional vocabulary, particularly in mindfulness and common humanity texts. Increased use of negative emotional vocabulary within common humanity writing mediated improvements in state self-compassion for both genders. CONCLUSIONS: Brief self-compassion writing may reduce state anxiety in adolescents, with stronger effects among females. Facilitating emotional expression within a context of common humanity appears associated with self-compassion gains. Further research is needed to examine whether these effects persist beyond the immediate post-intervention assessment.",
-      "journal": "Journal of affective disorders",
+      "abstract": "BACKGROUND: Problematic digital engagement has been associated with difficulties in attention and the maintenance of daily routines among university students. AIM: To examine associations among digital addiction, healthy living skills, and mindfulness in undergraduate nursing students and assess an indirect cross-sectional pathway through healthy living skills within an SDT-informed framework. DESIGN: Multicenter cross-sectional correlational study. SETTINGS: Five public universities in Ankara, T\u00fcrkiye. PARTICIPANTS: 1168 undergraduate nursing students; analyses involving the Digital Addiction Scale were restricted to participants aged \u226519\u202fyears (n\u202f=\u202f1080). METHODS: Validated self-report scales were used. Pearson correlations and observed-variable path analysis were conducted with HC3 heteroskedasticity-consistent standard errors. Indirect associations were evaluated using 5000 BCa bootstrap resamples. RESULTS: Digital addiction was negatively correlated with mindfulness (r\u202f=\u202f-0.443, 95% CI [-0.489, -0.393], p\u202f<\u202f.001) and healthy living skills (r\u202f=\u202f-0.221, 95% CI [-0.277, -0.164], p\u202f<\u202f.001); healthy living skills were positively correlated with mindfulness (r\u202f=\u202f0.223, 95% CI [0.166, 0.279], p\u202f<\u202f.001). In the path model, digital addiction was negatively associated with mindfulness (\u03b2\u202f=\u202f-0.414, 95% CI [-0.471, -0.356], p\u202f<\u202f.001) and healthy living skills (\u03b2\u202f=\u202f-0.221, 95% CI [-0.289, -0.154], p\u202f<\u202f.001), while healthy living skills were positively associated with mindfulness (\u03b2\u202f=\u202f0.132, 95% CI [0.069, 0.195], p\u202f<\u202f.001). The standardized indirect cross-sectional association was \u03b2\u202f=\u202f-0.029 (95% BCa bootstrap CI [-0.048, -0.014]); 21.2% of the variance in mindfulness was explained. CONCLUSIONS: Higher Digital Addiction Scale scores were associated with lower mindfulness and poorer healthy living skills. A small indirect cross-sectional association between digital addiction and mindfulness through healthy living skills was observed. Longitudinal and intervention studies are needed to clarify temporal relationships and potential mechanisms.",
+      "journal": "Nurse education today",
       "year": 2026,
       "source_name": null,
       "excerpt": null,
@@ -290,169 +265,37 @@
       "matched_keywords": []
     },
     {
-      "title": "\u201cIt Gives Us Freedom to be Ourselves\u201d: How Mindfulness and Arts\u2010based Interventions Promote Meaningful Engagement in Dementia Care.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43216206/",
+      "title": "Digital Meditation Training for Stress Reduction with Parent-Child Dyads: Protocol for a Four-Arm Randomized Controlled Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222473/",
       "item_type": "paper",
       "source_type": "pubmed",
-      "date_published": "2026-12-01T00:00:00",
-      "date_fetched": "2026-12-21T20:32:46.151056",
-      "doi": "10.1002/alz71968_005077",
+      "date_published": "2026-12-21T00:00:00",
+      "date_fetched": "2026-12-22T18:27:59.076838",
+      "doi": "10.1097/PSY.0000000000001558",
       "authors": [
         {
-          "name": "Maria Gialama",
+          "name": "Joanna Guan",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Joanne McVeigh",
+          "name": "Nicolas Barbieri-Low",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Mac MacLachlan",
+          "name": "Philippe Goldin",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Georgios M. Hadjigeorgiou",
+          "name": "Camelia E Hostinar",
           "author_id": null,
           "affiliation": null
         }
       ],
-      "abstract": "BACKGROUND: People with dementia (PwD) frequently encounter discriminatory behaviours arising from societal misconceptions of lost or diminished personhood. As autonomy and opportunities for engagement and self\u2010expression decline, PwD may experience stigma, discrimination and exclusion from social and creative activities, further contributing to feelings of loneliness and social isolation. Arts\u2010based programs that emphasise mindful presence and creative expression offer promising pathways to restore agency, affirm identity and promote connection and engagement. By engaging body and senses, such approaches encourage participation \u201cfrom the inside out\u201d, allowing PwD to reconnect with themselves and others through dance, music, movement and shared experience. METHODS: This work draws on \u201cThe Mind your Next Dance\u201d (MYND) program, developed using an exploratory, multiphase sequential mixed methods design. International perspectives of people with lived experience of dementia, caregivers and dementia experts were incorporated through qualitative interviews ( RESULTS: Integrating mindfulness within arts\u2010based programs can foster positive outcomes for both PwD and caregivers. Mindful attention to movement, breath, and multi\u2010sensory experience enabled PwD to reconnect with their bodies and interact with others, transforming internal experiences into expressive movement, facilitating emotional release and meaning\u2010making. Participants described improved communication, mutual understanding and relational closeness alongside greater confidence in expressing themselves. By emphasizing sensory engagement over verbal instruction, modelling behaviour, and reassuring participants that there is no \u201cright\u201d or \u201cwrong\u201d way to engage, minimizing performance pressure, PwD felt empowered to engage on their own terms, based on their interests, remaining abilities and sense of meaning. CONCLUSION: Mindfulness and arts\u2010based programs can transform cultural narratives that frame dementia negatively by affirming personhood, autonomy and social inclusion. Safe, non\u2010 judgemental spaces enable PwD to explore and express suppressed emotions, that might otherwise manifest as behavioural or psychological disturbances. Person\u2010centred, strengths \u2010based approaches grounded in individual preferences and remaining abilities provide avenues for self\u2010expression, social connection, and identity reclamation, improving mood, well\u2010being and quality of life for PwD and their caregivers",
-      "journal": "Alzheimer's & Dementia",
-      "year": 2026,
-      "source_name": null,
-      "excerpt": null,
-      "relevance_score": 0.0,
-      "matched_keywords": []
-    },
-    {
-      "title": "Memory, Dementia, & Consciousness: Theoretical Framework and Empirical Data.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43210441/",
-      "item_type": "paper",
-      "source_type": "pubmed",
-      "date_published": "2026-12-01T00:00:00",
-      "date_fetched": "2026-12-21T20:32:46.151217",
-      "doi": "10.1002/alz71968_001593",
-      "authors": [
-        {
-          "name": "Andrew E. Budson",
-          "author_id": null,
-          "affiliation": null
-        }
-      ],
-      "abstract": "This talk provides a unifying theoretical framework for understanding dementia as a disorder of consciousness in addition to presenting new empirical data. Major issues in consciousness science are briefly reviewed, including the mystery of the purpose and evolution of consciousness and that it is difficult to control (mindfulness is hard). Postdictive effects demonstrate that although consciousness appears to flow linearly with time, it does not at sub\u2010second timescales. Consciousness is argued to be an intrinsic function of explicit memory, enabling encoding and retrieval of episodic memory. The purpose of consciousness is therefore identical to the purpose of explicit memory: to understand the present moment and flexibly, creatively plan for the future. The neuroanatomy of consciousness is also that of explicit memory (sensory, working, episodic, and semantic), which is the entire cerebral cortex, with the thalamus acting as the hub. Alzheimer\u2019s disease as a disorder of consciousness is then discussed, including the loss of self, memory, and future planning. Personality and character are generally preserved, as these are governed by unconscious processes. The continuity of consciousness across sleep is reviewed and how this mechanism is faulty in dementia. Next other disorders and syndromes are discussed including posterior cortical atrophy, primary progressive aphasia, semantic dementia, behavioral variant frontotemporal dementia, and corticobasal degeneration. In each, the aspects of consciousness that are primarily disrupted are reviewed. Delirium is considered as an awake but primarily unconscious state. Lastly, new experimental data are presented showing that an empirical measure of consciousness (the perturbation complexity index\u2010state transitions) is reduced in Alzheimer\u2019s disease compared with healthy older adults.",
-      "journal": "Alzheimer's & Dementia",
-      "year": 2026,
-      "source_name": null,
-      "excerpt": null,
-      "relevance_score": 0.0,
-      "matched_keywords": []
-    },
-    {
-      "title": "Mindfulness and Rumination: Uncovering Stress Pathways in Caregivers of Persons Living with Dementia.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43209994/",
-      "item_type": "paper",
-      "source_type": "pubmed",
-      "date_published": "2026-12-01T00:00:00",
-      "date_fetched": "2026-12-21T20:32:46.151323",
-      "doi": "10.1002/alz71968_003122",
-      "authors": [
-        {
-          "name": "Mamta Sapra",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "J. Tina Savla",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Lauren Hagemann",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Katherine Luci",
-          "author_id": null,
-          "affiliation": null
-        }
-      ],
-      "abstract": "BACKGROUND: Mindfulness techniques, which encourage focusing on the present moment, have been shown to reduce stress. However, the mechanisms through which mindfulness\u2010based interventions alleviate stress in family caregivers, particularly those caring for individuals living with dementia, remain less understood. This study aimed to determine whether a mindfulness\u2010enhanced psychoeducational intervention could lower stress among caregivers of persons living with dementia by reducing rumination \u2010 a repetitive pattern of negative thinking. METHODS: Data were drawn from a randomized controlled trial involving 142 family caregivers of veterans living with dementia (Mage\u00a0=\u00a067.2, SD\u00a0=\u00a09.8; 85% women; 82% White; 70% spouse caregivers; 90% co\u2010residing). Participants were randomly assigned to either a standard REACH\u2010VA multi\u2010component skill\u2010building intervention ( RESULTS: Rumination and caregiver reaction in response to cognitive and behavioral changes due to dementia predicted higher depressive symptoms (using the Patient Health Questionnaire) and perceived stress (using the Perceived Stress Scale). In a multiple linear regression analysis, higher baseline levels of caregiver distress on revised memory and behavior checklist and rumination scores were each significantly associated with higher perceived stress with the overall model accounting for approximately 16% of the variance in perceived stress ( CONCLUSION: These findings suggest that the mindfulness\u2010enhanced intervention may be particularly beneficial for caregivers with higher anxiety levels by interrupting the cycle of negative, repetitive thinking, thereby reducing emotional stress. Incorporating mindfulness techniques may, therefore, provide meaningful benefits for caregivers by specifically targeting anxiety\u2010driven rumination and improving emotional well\u2010being.",
-      "journal": "Alzheimer's & Dementia",
-      "year": 2026,
-      "source_name": null,
-      "excerpt": null,
-      "relevance_score": 0.0,
-      "matched_keywords": []
-    },
-    {
-      "title": "Africa\u2010FINGERS: an Innovative Community\u2010Grounded Precision Health Strategy for Dementia Risk Reduction in Africa.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43209891/",
-      "item_type": "paper",
-      "source_type": "pubmed",
-      "date_published": "2026-12-01T00:00:00",
-      "date_fetched": "2026-12-21T20:32:46.151450",
-      "doi": "10.1002/alz71968_006737",
-      "authors": [
-        {
-          "name": "Chinedu T Udeh\u2010Momoh",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Miia Kivipelto",
-          "author_id": null,
-          "affiliation": null
-        }
-      ],
-      "abstract": "BACKGROUND: Most dementia prevention evidence derives from Western populations, limiting relevance to African contexts with distinct sociocultural and life\u2010course exposures. Africa\u2010FINGERS is the first multinational African adaptation of the FINGER model, integrating precision risk profiling with community\u2010grounded, co\u2010created, multimodal strategies to advance equitable dementia prevention. METHODS: Africa\u2010FINGERS is implemented across six sites in Kenya (Nairobi, Kilifi) and Nigeria (Lagos, Ibadan, Awka, Yobe) using a community\u2010based participatory research approach. Intervention components were co\u2010created through focus group discussions, community advisory board meetings, and interviews with older adults, carepartners, clinicians, and community leaders, involving over 200 participants. Qualitative analyses informed adaptation of core FINGER domains and development of context\u2010specific components. Dementia risk was quantified using validated composite scores incorporating cardiometabolic, lifestyle, and sociodemographic factors, previously shown to predict incident dementia, cognitive resilience, and Alzheimer\u2019s disease pathology using amyloid\u2010PET and blood\u2010based biomarkers in African populations. RESULTS: Across all sites, co\u2010creation consistently identified chronic psychosocial stress, financial insecurity, and early\u2010life adversity as key drivers of cognitive vulnerability. Participants frequently described stress as a persistent cognitive burden (e.g., \u201cthinking too much about money and family problems makes it hard to concentrate or remember\u201d), while CAB members emphasized financial strain as a barrier to sustained cognitive engagement. These insights directly informed the integration of mindfulness\u2010based stress reduction as a core intervention component, guiding development of an innvoative financial literacy and empowerment intervention to enhance cognitive enrichment and resilience. Quantitative risk profiling demonstrated that up to 25% of participants across Kenya and Nigeria were classified as having moderate to high dementia risk, with the highest burden observed in socioeconomically disadvantaged communities. Higher dementia risk was associated with lower cognitive resilience, while early\u2010childhood malnutrition emerged as a significant predictor of later\u2010life cognitive vulnerability (all  CONCLUSION: Africa\u2010FINGERS demonstrates the feasibility and scientific value of integrating biomarker\u2010informed dementia risk prediction with community\u2010grounded, co\u2010created intervention design. The program embeds local knowledge, life\u2010course context, and precision health tools to advance an equitable and scalable model for dementia prevention that is directly responsive to African populations and adaptable to other underserved global settings.",
-      "journal": "Alzheimer's & Dementia",
-      "year": 2026,
-      "source_name": null,
-      "excerpt": null,
-      "relevance_score": 0.0,
-      "matched_keywords": []
-    },
-    {
-      "title": "A Systematic Review of Lifestyle Interventions Aiming to Reduce Dementia Risk Through Behaviour Change in Older People with MCI or SCD.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43215387/",
-      "item_type": "paper",
-      "source_type": "pubmed",
-      "date_published": "2026-12-01T00:00:00",
-      "date_fetched": "2026-12-21T20:32:46.151745",
-      "doi": "10.1002/alz71970_006944",
-      "authors": [
-        {
-          "name": "Hannah M. Chapman",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Rosario I. Espinoza Jeraldo",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Yolanda Lau",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Claudia Cooper",
-          "author_id": null,
-          "affiliation": null
-        },
-        {
-          "name": "Harriet Demnitz\u2010King",
-          "author_id": null,
-          "affiliation": null
-        }
-      ],
-      "abstract": "BACKGROUND: Older adults with mild cognitive impairment (MCI) or subjective cognitive decline (SCD) are at greater risk of dementia, particularly those from minority ethnic or socioeconomically disadvantaged backgrounds, who face additional health inequalities. Psychosocial and lifestyle interventions represent a promising approach for reducing dementia risk by targeting potentially modifiable risk factors. Although many interventions aim to improve cognitive health by supporting positive lifestyle change, mechanisms of action remain unclear. We explored the putative mechanisms of action of interventions associated with behaviour and cognitive change in randomised controlled trials, and how social determinants might influence these mechanisms. METHODS: Once PROSPERO registration was complete (ID CRD420250654192), five databases were searched for randomised controlled trials of interventions aimed at reducing cognitive decline in older adults with MCI or SCD, whereby the primary mechanism was behaviour change (i.e., addressing risk factors associated with psychosocial and/or physical health), and behavioural and cognitive outcomes were measured. Intervention effectiveness, including for those from underserved groups, was assessed, and behavioural mechanisms using the COM\u2010B model explored. Cochrane ROB 2 was used to assess risk of bias. RESULTS: 23 studies (see Figure 1 for PRISMA diagram) reported on 20 interventions (13 multidomain; 7 single domain). Seven largely multidomain ( CONCLUSION: Our findings highlight the value of helping individuals simultaneously feel capable, equipped and motivated to make positive lifestyle changes, and underline that careful intervention design and implementation to achieve this is crucial to effectiveness. They also reveal a scarce evidence base on how social determinants impact effectiveness. Future research should explore this, and the experiences of participants from underserved groups, to inform tailored interventions and equitable strategies for dementia prevention.",
-      "journal": "Alzheimer's & Dementia",
+      "abstract": "BACKGROUND: A 2024 U.S. Surgeon General's Advisory on the Mental Health and Well-being of Parents (Office of the Surgeon General, 2024) raised the alarm about the ongoing mental health crisis among parents and children, emphasizing the interrelatedness of parents' and children's stress and emotional well-being. METHODS: Building on robust digital mindfulness research in adults and developing avenues in the child and adolescent population, this protocol describes a four-arm randomized controlled trial that will test the mental health and well-being effects of a commercially available digital mindfulness platform with parents practicing alone, children (13-17 years old) practicing alone, parents and children practicing together, and a waitlist control condition. DISCUSSION: Intervention effects will be examined using multilevel models to examine group differences and changes in emotion regulation, perceived stress, and mental health (depressive symptoms and generalized anxiety) at the end of the 8-week trial period. Longitudinal structural equation model analyses will examine bidirectional spillover effects between parents and children (in the child-only and parent-only conditions). We will additionally explore whether improvements in attention regulation, psychological flexibility, and self-compassion at week 4 mediate intervention effects on week 8 emotion regulation, stress, and mental health outcomes. We hypothesize that engaging both parents and children in mindfulness practices together will maximize the benefits of stress reduction and improved mental health for the parent-child dyad relative to the other conditions.",
+      "journal": "Biopsychosocial science and medicine",
       "year": 2026,
       "source_name": null,
       "excerpt": null,
@@ -460,5 +303,31 @@
       "matched_keywords": []
     }
   ],
-  "articles": []
+  "articles": [
+    {
+      "title": "The Sweet Spot for Screen Time",
+      "url": "https://www.theatlantic.com/culture/2026/12/screen-time-vhs-players-flicker-low-stim/689891/?utm_source=feed",
+      "item_type": "article",
+      "source_type": "rss",
+      "date_published": "2026-12-22T12:30:00",
+      "date_fetched": "2026-12-22T18:27:59.582978",
+      "doi": null,
+      "authors": [
+        {
+          "name": "Sophia Nguyen",
+          "author_id": null,
+          "affiliation": null
+        }
+      ],
+      "abstract": null,
+      "journal": null,
+      "year": null,
+      "source_name": "The Atlantic",
+      "excerpt": "The \u201cslow media\u201d movement aims to find a middle ground in the battle for a child\u2019s attention span.",
+      "relevance_score": 1,
+      "matched_keywords": [
+        "attention"
+      ]
+    }
+  ]
 }
