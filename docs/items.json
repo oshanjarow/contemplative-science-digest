@@ -1,58 +1,153 @@
 {
-  "generated_at": "2026-12-30T18:51:09.130835",
+  "generated_at": "2026-12-31T19:12:54.598688",
   "papers": [
     {
-      "title": "Psychological, behavioral, and mind-body interventions and the gut microbiome: A systematic review.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43253875/",
+      "title": "Meditation styles are highly discriminable from EEG at the subject level with limited generalization across the population: a machine-learning study",
+      "url": "https://www.semanticscholar.org/paper/a136de4a12052e131898eedff62e0c7398635f93",
       "item_type": "paper",
-      "source_type": "pubmed",
-      "date_published": "2026-12-25T00:00:00",
-      "date_fetched": "2026-12-30T18:51:08.510057",
-      "doi": "10.1016/j.psyneuen.2026.108136",
+      "source_type": "semantic_scholar",
+      "date_published": "2026-05-19T00:00:00",
+      "date_fetched": "2026-12-31T19:12:14.904316",
+      "doi": "10.3389/frai.2026.1876322",
       "authors": [
         {
-          "name": "Tiffany A Moore",
+          "name": "Saqib Hayat",
+          "author_id": "2088634704",
+          "affiliation": null
+        },
+        {
+          "name": "Francesco Goretti",
+          "author_id": "2300959661",
+          "affiliation": null
+        },
+        {
+          "name": "Rachele Fabbri",
+          "author_id": "1820762479",
+          "affiliation": null
+        },
+        {
+          "name": "C. Noferini",
+          "author_id": "2198248369",
+          "affiliation": null
+        },
+        {
+          "name": "Elena Cravero",
+          "author_id": "2308364702",
+          "affiliation": null
+        },
+        {
+          "name": "Paolo Mori",
+          "author_id": "2555728395",
+          "affiliation": null
+        },
+        {
+          "name": "A. Scaglione",
+          "author_id": "152150043",
+          "affiliation": null
+        },
+        {
+          "name": "F. Pavone",
+          "author_id": "145791663",
+          "affiliation": null
+        }
+      ],
+      "abstract": "Meditation has been associated with improvements in attention, emotional regulation, and mental well-being, motivating increasing interest in objective methods for assessing meditative states. In this study, we investigate whether EEG-based machine learning can reliably distinguish between multiple meditation styles and mind-wandering states. EEG data were recorded from experienced meditators performing three meditation styles, Shamatha, Vipassana, and Metta, together with an eyes-closed mind-wandering condition. EEG signals were preprocessed to remove artifacts, and features were extracted from frequency, time-frequency, and time domains. Classification was evaluated using both intra-subject and inter-subject strategies with multiple machine learning classifiers. Results demonstrate high intra-subject classification accuracy across meditation-versus-mind-wandering and meditation-style comparisons, indicating strongly discriminative subject-specific neural signatures. In contrast, inter-subject performance decreased substantially, particularly for distinguishing meditation styles, suggesting considerable inter-individual variability in meditation-related EEG patterns. Furthermore, temporal analysis revealed that classification performance increase over time, indicating that the neural distinctions between meditation states become increasingly pronounced over time. Additionally, t-SNE visualization showed clear within-subject clustering but increased overlap across subjects, explaining the reduced inter-subject generalization. Overall, these findings highlight the potential of EEG-based machine learning for personalized assessment and monitoring of meditative states while emphasizing the challenges of developing subject-independent meditation classification systems.",
+      "journal": "bioRxiv",
+      "year": 2026,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": [
+        "shamatha"
+      ]
+    },
+    {
+      "title": "Three Stages of Understanding: Assimilation as a Way of Comprehending Buddhist Thought",
+      "url": "https://www.semanticscholar.org/paper/c2bd9109c032fce13079f7c32aa5e70cb2c6e3ed",
+      "item_type": "paper",
+      "source_type": "semantic_scholar",
+      "date_published": "2026-01-21T00:00:00",
+      "date_fetched": "2026-12-31T19:12:14.904381",
+      "doi": "10.21146/0042-8744-2026-1-158-163",
+      "authors": [
+        {
+          "name": "P. Anuchin",
+          "author_id": "2348411029",
+          "affiliation": null
+        }
+      ],
+      "abstract": "The paper suggests to consider the three-stage scheme of understanding, praj\u00f1\u0101, proposed by Buddhists in the Digha-nikaya: \u015brutamay\u012b \u2013 cint\u0101may\u012b \u2013 bh\u0101van\u0101\u00admay\u012b. We find it in Vasubandhu\u2019s Abhidharmako\u015ba (4th century) and Ka\u00admalashila\u2019s Bhavanakrama (8th century). Having a place in the mainstreams of Buddhism (Shravakayana and Mahayana), this scheme largely retained its sig\u00adnificance and played a fundamental role as a methodology for mastering know\u00adledge. Passing through the three stages is a necessary condition for a person to function in the role of a Buddhist, which is conditioned by the need to under\u00adstand the logical structure of the teachings proposed by the Buddha and master this material as part of the ontological picture. The study of Buddhist philosophy thus points not only to the need to understand the content of the teaching, but also to a special activity whose task is to remove the linguistic mediation from the content and assimilate it as the reality of the researcher. Special attention is paid to the third stage \u2013 bh\u0101van\u0101may\u012b. A study on a related term was done by Vladimir P. Ivanov, where he comes to understand bhavana as \u2018an urge to being\u2019 or cultivation. Consideration of the constituent parts of the content of this con\u00adcept \u2013 shamatha and vipashyana \u2013 leads us to the connection of bhavana with the third stage of understanding.",
+      "journal": "Voprosy filosofii",
+      "year": 2026,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": [
+        "shamatha"
+      ]
+    },
+    {
+      "title": "The Role of Stress in Alopecia.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43251013/",
+      "item_type": "paper",
+      "source_type": "pubmed",
+      "date_published": "2026-12-28T00:00:00",
+      "date_fetched": "2026-12-31T19:12:53.844554",
+      "doi": "10.1016/j.clindermatol.2026.12.028",
+      "authors": [
+        {
+          "name": "Yaniel Ramirez Sanchez",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Ashley Blount",
+          "name": "Richard Li",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Alyson E Hanish",
+          "name": "Lauren Stone",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Danielle Krauel",
+          "name": "Grace Rachko",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Troy E Scheer",
+          "name": "Christin Drake",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Kara Schneider",
+          "name": "Aakaash Varma",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Kirsten Hepburn",
+          "name": "Alexandra Flamm",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Cynthia M Schmidt",
+          "name": "Ian W Tattersall",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Jerry Shapiro",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Kristen I Lo Sicco",
           "author_id": null,
           "affiliation": null
         }
       ],
-      "abstract": "Psychological stress can influence microbial composition through complex interactions within the gut-brain axis. Although research examining the effects of psychological, behavioral, and mind-body interventions on the gut microbiome has expanded, the evidence remains fragmented, limiting understanding of whether these interventions can modify gut microbial composition and diversity. This systematic review provides a narrative synthesis of published studies examining the effects of psychological, behavioral, and mind-body interventions on the gut microbiome, as assessed using 16S rRNA gene sequencing. A systematic review was prospectively registered with PROSPERO (ID#1231098) and is reported in accordance with PRISMA guidelines. Comprehensive database searches (MEDLINE, CINAHL, APA PsycINFO, and EMBASE) conducted in October 2025 and updated in October 2026, identified 1764 records. After independent screening and critical appraisal, 17 studies met inclusion criteria and were included in the final analysis. Most studies employed nonrandomized designs, with sample sizes ranging from 13 to 288 participants; the majority enrolled fewer than 55 participants. Overall, methodological quality was limited, with most studies assessed as having a serious risk of bias or some concerns. Interventions primarily involved mind-body approaches, including meditation, mindfulness-based practices, and relaxation techniques, although psychological and multicomponent behavioral interventions were also represented. Most studies reported changes in gut microbial composition following intervention; however, findings varied considerably across studies in the specific taxa affected, direction of change, and measures of microbial diversity. Substantial heterogeneity in intervention characteristics, study populations, sequencing methodologies, bioinformatics pipelines, and outcome reporting further limited comparability and precluded quantitative synthesis. Findings suggest that psychological, behavioral, and mind-body interventions may be associated with alterations in gut microbial composition, but current evidence is insufficient to establish their effectiveness as microbiome-modulating interventions or determine the mechanisms underlying these relationships. Larger, rigorously designed randomized controlled trials with standardized microbiome assessments are needed to clarify intervention-specific effects and their potential implications for health outcomes.",
-      "journal": "Psychoneuroendocrinology",
+      "abstract": "The psychologic burden of hair loss extends beyond changes in physical appearance, as uncertainty surrounding disease progression and the potential for regrowth can substantially impair the patient's quality of life. This burden may be further exacerbated by a self-perpetuating cycle in which psychologic stress contributes to the onset or exacerbation of alopecia. Concurrently, the experience of hair loss itself generates additional distress. Given this complex, bidirectional relationship, which may vary considerably across alopecia subtypes, we have synthesized the current literature examining psychologic stress as a potential trigger, modifier, and consequence of both scarring and nonscarring alopecia. Although direct causal evidence remains limited, psychologic interventions, including mindfulness-based approaches, may offer additional support through improving emotional well-being and strengthening coping strategies. Clinical evaluation should consider not only the severity of hair loss but also its psychologic impact and an appropriate referral to mental health professionals when indicated. Further prospective studies are warranted to clarify the underlying relationship between stress and alopecia and determine whether targeted stress-reduction interventions can improve objective hair outcomes.",
+      "journal": "Clinics in dermatology",
       "year": 2026,
       "source_name": null,
       "excerpt": null,
@@ -60,42 +155,388 @@
       "matched_keywords": []
     },
     {
-      "title": "Photothermal Therapy for Cardiovascular Disease: Targeting Strategies, Nanomaterial Functionalization and Translational Challenges.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43257564/",
+      "title": "The Stress-Psoriasis Loop.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43251012/",
       "item_type": "paper",
       "source_type": "pubmed",
-      "date_published": "2026-12-30T00:00:00",
-      "date_fetched": "2026-12-30T18:51:08.510083",
-      "doi": "10.1021/acs.langmuir.6c05032",
+      "date_published": "2026-12-28T00:00:00",
+      "date_fetched": "2026-12-31T19:12:53.844703",
+      "doi": "10.1016/j.clindermatol.2026.12.036",
       "authors": [
         {
-          "name": "Robyn Lawless",
+          "name": "Stephanie Humen",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Callum Hay",
+          "name": "Sunaina Advani",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Gavin W Lambert",
+          "name": "Joshua K Morales",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Paul R Stoddart",
+          "name": "Gustavo Freitas",
           "author_id": null,
           "affiliation": null
         },
         {
-          "name": "Simon E Moulton",
+          "name": "Ekaterina Korytnikova",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Caro Sabogal",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Velez Figueroa",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Jun Lu",
           "author_id": null,
           "affiliation": null
         }
       ],
-      "abstract": "Cardiovascular disease remains the leading cause of global mortality worldwide. Current management strategies, including lifestyle modification, pharmacotherapy, catheter-based interventions and surgical procedures, have significantly improved patient outcomes; however, limitations in treatment specificity, efficacy and safety persist in many cardiovascular conditions. The use of optically active nanomaterials for photothermal therapy has emerged as a promising alternative, exploiting near-infrared light absorption by photothermal agents to generate controlled, localized heating at target sites. In oncology, for example, gold nanoshells have been assessed in a pilot clinical device study of catheter-meditated photothermal therapy. However, while considerable attention has been directed toward oncology, translation into cardiovascular therapy is less developed despite the regular use of light-based therapies in oncological therapeutic settings. Critically, clinical translation of these systems depends not only on photothermal performance but also on the photothermal agents' ability to reach, accumulate and remain at the target. Surface functionalization strategies represent a critical and less discussed area of nanoparticle design that directly impacts biodistribution, targeting precision and therapeutic efficacy, which are essential for bridging the gap between proof-of-concept findings and clinical applications. This Review examines the photothermal conversion mechanisms behind the nanomaterials which have been explored in this field to date, with particular focus on surface functionalization strategies, current photothermal therapy development for cardiovascular diseases and implications within the standard of care. Finally, the limitations of current platforms, including the absence of irradiation protocols, over-reliance on surface thermal camera imaging for deep-tissue dosimetry and a lack of long-term safety data, are discussed, as well as future progress that is necessary for translation into clinical practice of photothermal nanomaterials for cardiovascular disease.",
-      "journal": "Langmuir : the ACS journal of surfaces and colloids",
+      "abstract": "Psoriasis and psychologic stress appear to be interconnected through a bidirectional feedback loop in which stress contributes to disease onset and exacerbation, while psoriasis itself generates significant psychologic distress. This narrative review traces this loop across its afferent and efferent limbs. In the afferent limb, patient surveys, epidemiologic cohorts, and preclinical models link stressful life events and altered neuroendocrine and neuroimmune signaling to psoriatic flaring. Continuing down the efferent limb, psoriasis imposes a considerable psychosocial burden driven by stigma, visible lesions, and impaired functioning. Objective measures of severity utilized in dermatology correlate inconsistently with psychologic burden, indicating that skin disease alone cannot quantify psychologic distress. Recognition requires careful attention and employment of validated screening tools. The loop may ultimately be interrupted via several mechanisms including such effective therapy as biologics and such behavioral interventions as cognitive behavioral therapy and mindfulness-based approaches. Key gaps include retrospective study design and the need for standardized stress assessments. Recognizing and addressing the stress-psoriasis loop support a more comprehensive, patient-centered approach to psoriasis management.",
+      "journal": "Clinics in dermatology",
+      "year": 2026,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": []
+    },
+    {
+      "title": "Psychological interventions to improve maternal mental health and resilience during pregnancy in the COVID-19 pandemic: a systematic review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42578412/",
+      "item_type": "paper",
+      "source_type": "pubmed",
+      "date_published": "2026-12-31T00:00:00",
+      "date_fetched": "2026-12-31T19:12:53.844736",
+      "doi": "10.1080/0167482X.2026.2714888",
+      "authors": [
+        {
+          "name": "Georgios C Soultanopoulos",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Judith J Idzenga",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Astrid M Kamperman",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Maria G van Pampus",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Johannes C F Ket",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Jens Henrichs",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Corine J M Verhoeven",
+          "author_id": null,
+          "affiliation": null
+        }
+      ],
+      "abstract": "BACKGROUND: During the COVID-19 pandemic, pregnant women experienced increased psychological distress, while access to routine mental health care was often disrupted. Psychological interventions may provide an effective strategy to support maternal mental health under these circumstances. OBJECTIVE: This systematic review aimed to provide an overview of psychological interventions for pregnant women during the COVID-19 pandemic and to evaluate their effectiveness in reducing distress and enhancing resilience. METHODS: A systematic search of four databases was conducted up to 3 September 2025. Randomised and non-randomised studies evaluating psychological interventions during pregnancy were included. RESULTS: Sixteen studies met the inclusion criteria. Interventions included cognitive behavioural therapy, mindfulness-based interventions, psychoeducation, and other psychological approaches delivered through individual, group, digital, or hybrid formats. Most studies reported reductions in depression, anxiety, or stress, and some found improvements in resilience-related factors. However, the methodological quality was modest; with heterogeneous outcome measures and limited follow-up. CONCLUSIONS: Overall, psychological interventions adapted for digital or hybrid delivery show promise for improving maternal emotional well-being in times of crises. The findings suggest that accessible and scalable psychological interventions may support maternal mental health during crisis situations when routine care is disrupted. Future research should prioritize larger, methodologically rigorous trials with standardized outcomes, and longer follow-up periods.",
+      "journal": "Journal of psychosomatic obstetrics and gynaecology",
+      "year": 2026,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": []
+    },
+    {
+      "title": "Comments on \"efficacy of mindfulness-based interventions on perinatal mood disorders and neonatal outcomes: a systematic review and meta-analysis\".",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41460604/",
+      "item_type": "paper",
+      "source_type": "pubmed",
+      "date_published": "2026-12-31T00:00:00",
+      "date_fetched": "2026-12-31T19:12:53.844903",
+      "doi": "10.1080/0167482X.2025.2611110",
+      "authors": [
+        {
+          "name": "Archana Mehta",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Sushma Narsing Katkuri",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Varshini Vadhithala",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Arun Kumar",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Sushma Verma",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Dhanya Dedeepya",
+          "author_id": null,
+          "affiliation": null
+        }
+      ],
+      "abstract": null,
+      "journal": "Journal of psychosomatic obstetrics and gynaecology",
+      "year": 2026,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": []
+    },
+    {
+      "title": "Stress and Wound Healing.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43251020/",
+      "item_type": "paper",
+      "source_type": "pubmed",
+      "date_published": "2026-12-28T00:00:00",
+      "date_fetched": "2026-12-31T19:12:53.844930",
+      "doi": "10.1016/j.clindermatol.2026.12.030",
+      "authors": [
+        {
+          "name": "Lindsey Sydnor",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Amber Alberici",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Marisol Harrington",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Ruby H Barghini",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Campbell L Stewart",
+          "author_id": null,
+          "affiliation": null
+        }
+      ],
+      "abstract": "Delayed healing and chronic wounds are common clinical scenarios which challenge experienced clinicians. Delayed wound healing is multifactorial and is commonly impacted by anatomic location, age, as well as underlying comorbidities such as diabetes and cardiovascular disease. Stress plays a significant yet understudied role in delayed wound healing by altering hypothalmic-pituitary-adrenal axis/glucocorticoid signaling, catecholemine signaling, and downstream inflammatory mediators of wound repair. Despite clear evidence showing the negative impact of stress on wound healing, most studies are animal models with rarer human trials. We describe normal wound healing and the stress induced biologic changes that may affect its progress, the bi-directional relationship of stress and wound healing, the psychologic consequences of scarring and delayed wound healing, as well as behavioral and pharmacologic interventions which specifically concern stress to improve wound healing.",
+      "journal": "Clinics in dermatology",
+      "year": 2026,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": []
+    },
+    {
+      "title": "Plants as silent teachers: bridging plant biology, human physiology, and eastern traditional practices through molecular insights.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41925375/",
+      "item_type": "paper",
+      "source_type": "pubmed",
+      "date_published": "2026-12-31T00:00:00",
+      "date_fetched": "2026-12-31T19:12:53.844955",
+      "doi": "10.1080/15592324.2026.2654822",
+      "authors": [
+        {
+          "name": "Anil Sharma",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Taj Pratap",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Koustuv Dalal",
+          "author_id": null,
+          "affiliation": null
+        }
+      ],
+      "abstract": "Plants lack a centralized nervous system, yet they exhibit sophisticated capacities for environmental perception, communication, stress adaptation, and forms of physiological memory. Increasing experimental evidence indicates that many of the molecular mechanisms underlying these processes-such as reactive oxygen species (ROS) signalling, calcium fluxes (Ca",
+      "journal": "Plant signaling & behavior",
+      "year": 2026,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": []
+    },
+    {
+      "title": "Feasibility of an 8-Week Virtual Mindfulness Intervention for Stroke Survivors: Mixed Methods Pilot Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43253616/",
+      "item_type": "paper",
+      "source_type": "pubmed",
+      "date_published": "2026-12-29T00:00:00",
+      "date_fetched": "2026-12-31T19:12:53.845110",
+      "doi": "10.2196/93505",
+      "authors": [
+        {
+          "name": "Kari Dunning",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Chalee Engelhard",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Erin Wagner",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Meriden McGraw",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Emily Zawadzki",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Barbara Walker",
+          "author_id": null,
+          "affiliation": null
+        }
+      ],
+      "abstract": "BACKGROUND: Mindfulness has the potential to improve life after stroke; however, survivors often face barriers to attending in-person programs. Few virtual mindfulness interventions have focused on stroke survivors, and earlier studies combined stroke and traumatic brain injury with high fatigue, limiting generalizability. Furthermore, prior research emphasized depression, anxiety, and fatigue, with little attention to perceived stress, acceptance, and self-compassion, which are key factors tied to poststroke psychological and functional outcomes. Because a recent randomized trial found no advantage over an active online control, benefits may stem from social intervention rather than mindfulness training alone, underscoring the need for feasibility and exploratory work on virtual programs. OBJECTIVE: The study aims to evaluate the feasibility of an 8-week synchronous virtual mindfulness intervention for stroke survivors, estimate exploratory within-group effect sizes, and integrate survivors' experiences with quantitative outcomes. METHODS: This single-group, convergent parallel mixed methods feasibility pilot enrolled 8 stroke survivors. Feasibility outcomes included enrollment, retention, and session attendance. Quantitative outcomes assessed at baseline (pre), after the intervention (post), and 2 months after intervention (post2) included the Illness Cognition Questionnaire, Acceptance of Illness Questionnaire, Perceived Stress Scale (PSS), Self-Compassion Scale (SCS), Freiburg Mindfulness Inventory, Mental Fatigue Scale, and PROMIS (Patient-Reported Outcomes Measurement Information System) Short Forms (depression, anxiety, fatigue, and sleep disturbance). Analyses focused on descriptive feasibility metrics and pre-to-post effect sizes. Semistructured postintervention interviews explored participants' experiences, and data were integrated through a side-by-side joint display. RESULTS: Of 11 eligible stroke survivors, 8 (73%) were enrolled (mean age 55.3, SD 9.3 years; 75% [6/8] were female), with 100% retention (8/8) at post and post2 (2 months after intervention). All participants attended greater than or equal to 6 of 8 sessions, and 7 (88%) attended all sessions. Additionally, 7 (88%) reported enjoying the program, and 6 (75%) preferred virtual over in-person delivery, citing fatigue and transportation barriers. The SCS total score showed a large pre-to-post effect size ( CONCLUSIONS: An 8-week synchronous virtual mindfulness program for stroke survivors was feasible, acceptable, and associated with promising exploratory improvements, particularly in self-compassion and perceived stress. These preliminary mixed methods findings can inform the design and sample size of future randomized controlled trials and should be interpreted with caution, given the small sample.",
+      "journal": "JMIR rehabilitation and assistive technologies",
+      "year": 2026,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": []
+    },
+    {
+      "title": "Restorative virtual reality interventions to support healthcare professionals in care settings: A scoping review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43252567/",
+      "item_type": "paper",
+      "source_type": "pubmed",
+      "date_published": "2026-12-29T00:00:00",
+      "date_fetched": "2026-12-31T19:12:53.845136",
+      "doi": "10.1177/09287329261516975",
+      "authors": [
+        {
+          "name": "Kamilla Carvalho",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Raquel Sim\u00f5es de Almeida",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Gisele O'Dwyer",
+          "author_id": null,
+          "affiliation": null
+        }
+      ],
+      "abstract": "BackgroundHealthcare professionals face high levels of burnout and psychological distress. Virtual Reality (VR) has emerged as a promising tool for mental health support, yet its specific application as a restorative intervention in clinical settings requires comprehensive mapping.ObjectiveThis scoping review aimed to map the scientific evidence on VR-based interventions designed to support the mental health and well-being of healthcare workers within their work environments.MethodsFollowing the Arksey and O'Malley framework and PRISMA-ScR guidelines, a systematic search was conducted across seven databases between 2020 and 2026.ResultsThirteen studies met the inclusion criteria. The technological delivery primarily utilized Head-Mounted Displays (HMDs) and immersive \"Recharge Rooms.\" Interventions focused on mindfulness-based practices and nature-themed content to facilitate attention restoration and cognitive detachment. Findings indicate that brief VR sessions (10-15\u2005min) significantly reduce stress, anxiety, and fatigue. High levels of user acceptability and clinical safety were reported, supported by both self-reported scales and biometric indicators.ConclusionsVR is a strategic and viable technological solution for preserving the mental well-being of healthcare teams. While effective in the short term, the heterogeneity of current protocols suggests that future research should focus on longitudinal studies to establish standardized guidelines for long-term organizational implementation.",
+      "journal": "Technology and health care : official journal of the European Society for Engineering and Medicine",
+      "year": 2026,
+      "source_name": null,
+      "excerpt": null,
+      "relevance_score": 0.0,
+      "matched_keywords": []
+    },
+    {
+      "title": "Effect of Preoperative Immersive Virtual Reality Psychological Intervention on Anxiety and Postoperative Recovery Quality in Elderly Patients Undergoing Unicompartmental Knee Arthroplasty: A Randomized Clinical Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43250738/",
+      "item_type": "paper",
+      "source_type": "pubmed",
+      "date_published": "2026-12-28T00:00:00",
+      "date_fetched": "2026-12-31T19:12:53.845168",
+      "doi": "10.1016/j.arth.2026.12.071",
+      "authors": [
+        {
+          "name": "Xiaohui Zhou",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Yiwei Liu",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Fei Gao",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Li Zhang",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Weiwei Gao",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Huijun Li",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Kaizhi Ma",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Zhigenuo Song",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Weiran Tan",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Xin Wang",
+          "author_id": null,
+          "affiliation": null
+        },
+        {
+          "name": "Li Wang",
+          "author_id": null,
+          "affiliation": null
+        }
+      ],
+      "abstract": "BACKGROUND: Older knee arthroplasty patients often experience preoperative anxiety, and sedative anxiolytics may delay recovery or cause adverse effects. We evaluated multicomponent immersive virtual reality (VR)-guided relaxation for anxiety immediately before unicompartmental knee arthroplasty (UKA) and explored early postoperative recovery. METHODS: This single-center, parallel-group, open-label trial randomized 68 patients who had American Society of Anesthesiologists (ASA) physical status II to III scheduled for UKA 1:1 to 15 minutes of immersive VR or usual care. In the preanesthesia room, VR combined nature scenes, audio, breathing exercises, progressive muscle relaxation, and guided mindfulness. The primary outcome was immediate preoperative anxiety, measured with the Amsterdam Preoperative Anxiety and Information Scale (APAIS) and analyzed in 60 participants with complete data (30 per group). The secondary outcomes included the Self-Rating Anxiety Scale (SAS), the 15-item Quality of Recovery Scale (QoR-15), movement pain, sleep quality, C-reactive protein (CRP), hemodynamics, and anesthetic consumption. Enrollment began March 12, 2025, and the trial was retrospectively registered on June 12, 2025 (ChiCTR2500104196). RESULTS: The VR group had lower post-intervention APAIS scores than controls (15.6 \u00b1 2.7 versus 21.4 \u00b1 3.4; adjusted mean difference, -5.80; 95% CI, -7.46 to -4.14; P < 0.001; Cohen's d = -1.90). Exploratory analyses showed that the VR group had better SAS scores (P = 0.006), QoR-15 scores (P < 0.001), movement Visual Analog Scale (VAS) scores (P < 0.001), and CRP levels (P < 0.001) at 48 hours. The mean arterial pressure was lower before induction and after extubation, and heart rate was lower after extubation, without differences in anesthetic consumption. CONCLUSIONS: Compared with usual care, a 15-minute multicomponent immersive VR-guided relaxation program was associated with lower immediate preoperative anxiety. Findings on postoperative recovery, pain, hemodynamics, and CRP were exploratory, with uncertain reproducibility and clinical relevance. The specific contribution of immersion remains unclear.",
+      "journal": "The Journal of arthroplasty",
       "year": 2026,
       "source_name": null,
       "excerpt": null,
